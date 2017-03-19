@@ -185,3 +185,52 @@ Most crafting recipes are _shaped recipes_. If not noted otherwise, it is assume
 </table>
 
 And many more...
+
+### Recipes
+
+<table>
+  <tr>
+    <th></th><th>Input</th><th></th><th>Output</th><th>Smelting time</th><th>Description</th>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Flour.png"></td><td>Flour</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Bread.png"></td><td>Bread</td><td>15s</td><td>Can be eaten to restore health.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Cobblestone.png"></td><td>Cobblestone</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Stone.png"></td><td>Stone</td><td>3s</td><td>Used as decoration.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Mossy_Cobblestone.png"></td><td>Mossy Cobblestone</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Stone.png"></td><td>Stone</td><td>3s</td><td>Used as decoration.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Desert_Cobblestone.png"></td><td>Desert Cobblestone</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Desert_stone.png"></td><td>Desert Stone</td><td>3s</td><td>Used as decoration.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Clay_Lump.png"></td><td>Clay Lump</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Clay_Brick.png"></td><td>Clay Brick</td><td>3s</td><td>Used to craft bricks.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Copper_lump.png"></td><td>Copper Lump</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Copper_Ingot.png"></td><td>Copper Ingot</td><td>3s</td><td>Can be combined with a steel ingot to make a bronze ingot.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Gold_lump.png"></td><td>Gold Lump</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Gold_ingot.png"></td><td>Gold Ingot</td><td>3s</td><td>Used for crafting Gold Block and Skeleton Key.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/Skeleton_Key.png"></td><td>Skeleton Key</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Gold_ingot.png"></td><td>Gold Ingot</td><td>5s</td><td>Used for crafting Gold Block and Skeleton Key.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Iron_lump.png"></td><td>Iron Lump</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Steel_Ingot.png"></td><td>Steel Ingot</td><td>3s</td><td>Used for crafting several items.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Steel_bottle.png"></td><td>Heavy Steel Bottle</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Steel_Ingot.png"></td><td>Steel Ingot</td><td>3s</td><td>Used for crafting several items.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Group_sand.png"></td><td>Sand/Desert sand</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Glass.png"></td><td>Glass</td><td>3s</td><td>Used as decoration or a building material.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Pile_of_Glass_Fragments.png"></td><td>Pile of Glass Fragments</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Glass.png"></td><td>Glass</td><td>3s</td><td>Used as decoration or a building material.</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Obsidian_shard.png"></td><td>Obsidian Shard</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Obsidian_glass.png"></td><td>Obsidian Glass</td><td>3s</td><td>Used as decoration or a building material.</td>
+  </tr>
+</table>
+
+And many more…
