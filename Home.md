@@ -132,8 +132,17 @@ Most crafting recipes are //shaped recipes//. If not noted otherwise, it is assu
 
 ### Shaped recipes
 
-| Item | Ingredients | Grid |
-| ------------- | ------------- |
-| Paper | Papyrus | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped1.jpg) |
-| Paper | Papyrus | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped2.jpg) |
-| Paper | Papyrus | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped3.jpg) |
+<table>
+  <tr>
+    <th>Item</th><th>Ingredients</th><th>Grid</th>
+  </tr>
+  <tr>
+    <td>Paper</td><td>Papyrus</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped1.jpg"></td>
+  </tr>
+  <tr>
+    <td>Paper</td><td>Papyrus</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped2.jpg"></td>
+  </tr>
+  <tr>
+    <td>Paper</td><td>Papyrus</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped3.jpg"></td>
+  </tr>
+</table>
