@@ -120,13 +120,13 @@ Most crafting recipes are //shaped recipes//. If not noted otherwise, it is assu
     <th>Item</th><th>Ingredients</th><th>Grid</th>
   </tr>
   <tr>
-    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless1.jpg)</td>
+    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless1.jpg"></td>
   </tr>
   <tr>
-    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless2.jpg)</td>
+    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless2.jpg"></td>
   </tr>
   <tr>
-    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless3.jpg)</td>
+    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless3.jpg"></td>
   </tr>
 </table>
 
