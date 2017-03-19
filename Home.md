@@ -253,35 +253,25 @@ A public message is a message which is visible to all connected players.
 
 Your chat message is a normal public message if it doesn’t begin with a “/”. It appears like this in the chat log:
 
-<code>
-<player> message
-</code>
+`<player> message`
 
 Example: If you enter “Hello, how are you?” as MrCerealGuy, then this will appear in the chat log:
 
-<code>
-<MrCerealGuy> Hello, how are you?
-</code>
+`<MrCerealGuy> Hello, how are you?`
 
 **/me messages**
 
 This function is more like a gimmick than anything else. A /me message is a special case of a public message. The only real difference from the ordinary one is its appearance in the chat log. A /me message can be entered with:
 
-<code>
-/me <message>
-</code>
+`/me <message>`
 
 Replace “<message>” with the actual message. You will get a message in the chat log which looks like this:
 
-<code>
-* <player> <message>
-</code>
+`* <player> <message>`
 
 Example: Assume you want to say that you think that Stonecraft is awesome, in the third person. If you enter “/me thinks Stonecraft is awesome.”, you get:
 
-<code>
-* MrCerealGuy thinks Stonecraft is awesome.
-</code>
+`* MrCerealGuy thinks Stonecraft is awesome.`
 
 **Private messages**
 
@@ -289,9 +279,7 @@ A private message is a chat message which appears only on the chat logs of the s
 
 You can send a private message (PM) to someone by using the “/msg” server command. Say something in the form of:
 
-<code>
-/msg <player> <message>
-</code>
+`/msg <player> <message>`
 
 Replace “<message>” by your actual message and “<player>” by the name of the player you want to send the message to. The message won’t be publicly visible in the chatlog and only appears to you and the other player. Be aware that the messages are not encrypted, so do not transfer really sensitive information using the private message feature.
 
