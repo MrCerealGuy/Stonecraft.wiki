@@ -281,7 +281,7 @@ You can send a private message (PM) to someone by using the “/msg” server co
 
 `/msg <player> <message>`
 
-Replace “<message>” by your actual message and “<player>” by the name of the player you want to send the message to. The message won’t be publicly visible in the chatlog and only appears to you and the other player. Be aware that the messages are not encrypted, so do not transfer really sensitive information using the private message feature.
+Replace “\<message\>” by your actual message and “<player>” by the name of the player you want to send the message to. The message won’t be publicly visible in the chatlog and only appears to you and the other player. Be aware that the messages are not encrypted, so do not transfer really sensitive information using the private message feature.
 
 Example: If your name is “MrCerealGuy” and you entered “/msg MrFr33maN I want to show you my hidden chest.”, then this will appear in the chat log of MrFr33maN:
 
@@ -297,7 +297,7 @@ To protect your area from griefing by other player, choose the first corner on t
 
 Now select the second corner in opposite direction of the first corner above the ground and set the marker with the command **/area_pos2**.
 
-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/areapos2)
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/areapos2.jpg)
 
 Now it's time to protect your area with **/protect <description>**, eg. /protect "My Home".
 
