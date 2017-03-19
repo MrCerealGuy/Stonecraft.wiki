@@ -103,13 +103,13 @@ Crafting grids generally work like inventories. So a crafting grid found in your
 
 ## Shaped and shapeless recipes
 
-There are are two kinds of crafting recipes, //shaped ones// and //shapeless ones//.
+There are are two kinds of crafting recipes, _shaped ones_ and _shapeless ones_.
 
 For a shaped recipe, the items have to be arranged into an exact pattern. If a crafting recipe takes up a smaller rectangle than the crafting grid, it can be moved on any part of the crafting grid. For example, a 2×2 recipe can be arranged on the top left, top right, bottom left or bottom right on a 3×3 crafting grid. If a crafting recipe uses more space than available in the crafting grid, you are unable to craft this item with it. You need a larger one.
 
-For a //shapeless recipe//, the necessary items just have to be placed on any available slots of the crafting grid. Stacking items does not work, however.
+For a _shapeless recipe_, the necessary items just have to be placed on any available slots of the crafting grid. Stacking items does not work, however.
 
-Most crafting recipes are //shaped recipes//. If not noted otherwise, it is assumed that a crafting recipe is shaped.
+Most crafting recipes are _shaped recipes_. If not noted otherwise, it is assumed that a crafting recipe is shaped.
 
 ## Example recipes
 
