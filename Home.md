@@ -573,9 +573,9 @@ For easy use you can create an file named stonecraftserver.sh, add the lines bel
 
 `#!/bin/bash -e`
 
-`until ./stonecraftserver --worldname ../worlds/<YOUR-WORLD>; do`
-    `echo "Server 'stonecraftserver' crashed with exit code $?. Respawning.." >&2`
-    `sleep 1`
+`until ./stonecraftserver --worldname ../worlds/<YOUR-WORLD>; do`  
+    `echo "Server 'stonecraftserver' crashed with exit code $?. Respawning.." >&2`  
+    `sleep 1`  
 `done`
 
 ### Windows
