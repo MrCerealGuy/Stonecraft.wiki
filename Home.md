@@ -293,11 +293,11 @@ Example: If your name is “MrCerealGuy” and you entered “/msg MrFr33maN I w
 
 To protect your area from griefing by other player, choose the first corner on the ground of your area you want to protect. Then open the console with F10 and set the marker with **/area_pos1**.
 
-{{::areapos1.jpg?300|}}
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/areapos1.jpg)
 
 Now select the second corner in opposite direction of the first corner above the ground and set the marker with the command **/area_pos2**.
 
-{{::areapos2.jpg?300|}}
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/areapos2)
 
 Now it's time to protect your area with **/protect <description>**, eg. /protect "My Home".
 
@@ -309,29 +309,30 @@ Example:
 
 If you find an interesting location, then you can place a receiver pad.
 
-{{::teleporter1.jpg?300|}}
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/teleporter1.jpg)
 
 Do a right-click on the pad. You have enter a name and a optional description for your receiver pad. For servers you can make your receiver pad public for other players.
 
-{{::teleporter2.jpg?300|}}
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/teleporter2.jpg)
 
 Now your receiver pad is placed. At home you can place a teleporter pad.
 
-{{::teleporter3.jpg?300|}}
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/teleporter3.jpg)
 
 Do a right-click on the pad and select your receiver pad.
 
-{{::teleporter4.jpg?300|}}
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/teleporter4.jpg)
 
 Now you have linked the teleporter with the receiver pad.
 
-{{::teleporter5.jpg?300|}}
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/teleporter5.jpg)
 
 ## Special Controls
 
 You don't need these controls to play, but in special situations these controls can be useful.
 
-^ Control ^ Description ^
+| Control | Description |
+| ------------- | ------------- |
 |**Z**| Zoom|
 |**/**| Command|
 |**R**| Enable/disable full range view|
@@ -353,11 +354,11 @@ You don't need these controls to play, but in special situations these controls 
 
 ## Server commands
 
-Server commands are special commands to the server that can be entered by any player via the chat to cause the server to do something. There are a few commands which can be issued by everyone, but some commands only work if you have certain privileges granted on the server. Use //“/privs”// to see your own privileges. If not noted otherwise, the commands in this article are assumed to require no privileges.
+Server commands are special commands to the server that can be entered by any player via the chat to cause the server to do something. There are a few commands which can be issued by everyone, but some commands only work if you have certain privileges granted on the server. Use _“/privs”_ to see your own privileges. If not noted otherwise, the commands in this article are assumed to require no privileges.
 
 ### Issuing a command
 
-To issue a command, simply type it like a chat message or use the console. Alternatively, you can just press the “/” key (only in default controls) which simply opens a chat window where the “/” has already been typed for you and then type the command right away. The command itself will not appear in the chat. Since every command starts with “/”, this means that ordinary chat messages can’t start with “/”; they will be interpreted as a command instead, even if such a command does not exist. You can tell whether or not a command was successful by the server’s response. If you see something //“-!- Invalid command: /blargh”// in the chat, you probably misspelled something. The most commands will cause the server to write you something else on the chat log for you, if successful.
+To issue a command, simply type it like a chat message or use the console. Alternatively, you can just press the “/” key (only in default controls) which simply opens a chat window where the “/” has already been typed for you and then type the command right away. The command itself will not appear in the chat. Since every command starts with “/”, this means that ordinary chat messages can’t start with “/”; they will be interpreted as a command instead, even if such a command does not exist. You can tell whether or not a command was successful by the server’s response. If you see something _“-!- Invalid command: /blargh”_ in the chat, you probably misspelled something. The most commands will cause the server to write you something else on the chat log for you, if successful.
 
 ### General syntax
 
@@ -517,11 +518,10 @@ Using the server’s configuration files, a lot of privilege-related stuff can b
 
 There is an option in the configuration file for setting the default privileges for new players. //default_privs = interact, shout, zoom//
 
-The player having the name in the //“name” field// of the configuration has all the privileges.
-Privileges are stored in the //auth.txt// file. The format of every line in that file is //name:hashed_password:privs//. A real example: //mrcerealguy:CcCUjNUDVJxmXmTHj+7WKHvA9Ds:interact,shout,zoom//
+The player having the name in the _“name” field_ of the configuration has all the privileges.
+Privileges are stored in the //auth.txt// file. The format of every line in that file is _name:hashed_password:privs_. A real example: _mrcerealguy:CcCUjNUDVJxmXmTHj+7WKHvA9Ds:interact,shout,zoom_
 
-The //auth.txt// file is written periodically and at shutdown, so you should edit it only when the server is not running.
-
+The _auth.txt_ file is written periodically and at shutdown, so you should edit it only when the server is not running.
 
 ## Create and import a schematic file (.mts)
 
@@ -556,43 +556,39 @@ How to import a schematic file:
   * In addition, alter any firewalls you may have to pass the traffic at that port
 4. To see how to run a server, please read the section below\\
 5. Let your friends know your external IP\\
-6. Add //server_announce = 1// to your //stonecraft.conf// to announce it to a public server list.
+6. Add _server_announce = 1_ to your _stonecraft.conf_ to announce it to a public server list.
 
 ## Running a Server
 
 ### Linux
 
 1. Open a terminal.\\
-2. Type in //YOUR/STONECRAFT/DIRECTORY/bin/stonecraftserver// or just drop the stonecraftserver executable (located in ///Stonecraft/bin///) into the terminal **(PLEASE READ THE NOTES BELOW!)**\\
-  * If you want to specify a specific game ID, the game ID choices are located in ///Stonecraft/games///. Add in //--gameid thegameid// to the end of the command.
-  * If you get the error “Multiple worlds are available.”, the world choices are located in ///Stonecraft/worlds///. Add in //--worldname theWorld// to the end of the command.
-3. If your server crashes, then look at the debug.txt in /Stonecraft/bin/\\
+2. Type in _YOUR/STONECRAFT/DIRECTORY/bin/stonecraftserver_ or just drop the stonecraftserver executable (located in ///Stonecraft/bin///) into the terminal **(PLEASE READ THE NOTES BELOW!)**\\
+  * If you want to specify a specific game ID, the game ID choices are located in _/Stonecraft/games/_. Add in _--gameid thegameid_ to the end of the command.
+  * If you get the error “Multiple worlds are available.”, the world choices are located in _/Stonecraft/worlds/_. Add in _--worldname theWorld_ to the end of the command.
+3. If your server crashes, then look at the debug.txt in _/Stonecraft/bin/_\\
 4. Enjoy running a Stonecraft server!\\
 
-For easy use you can create an file named stonecraftserver.sh, add the lines below and put it in your ///Stonecraft/bin/// folder. To run the server, just run the file in a terminal.
+For easy use you can create an file named stonecraftserver.sh, add the lines below and put it in your _/Stonecraft/bin/_ folder. To run the server, just run the file in a terminal.
 
-<code>
-#!/bin/bash -e
+`#!/bin/bash -e`
 
-until ./stonecraftserver --worldname ../worlds/<YOUR-WORLD>; do
-    echo "Server 'stonecraftserver' crashed with exit code $?. Respawning.." >&2
-    sleep 1
-done
-</code>
+`until ./stonecraftserver --worldname ../worlds/<YOUR-WORLD>; do`
+    `echo "Server 'stonecraftserver' crashed with exit code $?. Respawning.." >&2`
+    `sleep 1`
+`done`
 
 ### Windows
 
-1. Open command prompt by going in the ///Stonecraft/bin/// folder, hold Shift, do a right click on //bin// and click “Open command window here”.\\
-2. Type this: //stonecraft.exe --server//.\\
-  * If you get the error “Multiple worlds are available.”, use //stonecraft.exe --server --worldname world_name// instead, where world_name is the name of the world.
-3. If your server crashes, then look at the debug.txt in ///Stonecraft/bin///\\
+1. Open command prompt by going in the _/Stonecraft/bin/_ folder, hold Shift, do a right click on _bin_ and click “Open command window here”.\\
+2. Type this: _stonecraft.exe --server_.\\
+  * If you get the error “Multiple worlds are available.”, use _stonecraft.exe --server --worldname world_name_ instead, where world_name is the name of the world.
+3. If your server crashes, then look at the debug.txt in _/Stonecraft/bin/_\\
 4. Enjoy running a Stonecraft server!\\
 
 If you don't like to start the crashed server, simply start the server out of a batch file which contains the following code:
 
-<code>
-@echo off
-:crash
-stonecraft.exe --server --worldname world_name
-goto crash
-</code>
+`@echo off`
+`:crash`
+`stonecraft.exe --server --worldname world_name`
+`goto crash`
