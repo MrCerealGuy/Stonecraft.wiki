@@ -115,11 +115,20 @@ Most crafting recipes are //shaped recipes//. If not noted otherwise, it is assu
 
 ### Shapeless recipes
 
-| Item | Ingredients | Grid |
-| ------------- | ------------- |
-| Bronze Ingot | Steel Ingot + Copper ingot | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless1.jpg) |
-| Bronze Ingot | Steel Ingot + Copper ingot | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless2.jpg) |
-| Bronze Ingot | Steel Ingot + Copper ingot | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless3.jpg) |
+<table>
+  <tr>
+    <th>Item</th><th>Ingredients</th><th>Grid</th>
+  </tr>
+  <tr>
+    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless1.jpg)</td>
+  </tr>
+  <tr>
+    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless2.jpg)</td>
+  </tr>
+  <tr>
+    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless3.jpg)</td>
+  </tr>
+</table>
 
 ### Shaped recipes
 
