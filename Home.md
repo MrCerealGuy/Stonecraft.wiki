@@ -588,7 +588,7 @@ For easy use you can create an file named stonecraftserver.sh, add the lines bel
 
 If you don't like to start the crashed server, simply start the server out of a batch file which contains the following code:
 
-`@echo off  
-:crash  
-stonecraft.exe --server --worldname world_name  
-goto crash`
+`@echo off`  
+`:crash`  
+`stonecraft.exe --server --worldname world_name`  
+`goto crash`
