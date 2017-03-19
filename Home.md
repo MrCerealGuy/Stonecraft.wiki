@@ -253,25 +253,35 @@ A public message is a message which is visible to all connected players.
 
 Your chat message is a normal public message if it doesn’t begin with a “/”. It appears like this in the chat log:
 
-`<player> message`
+```
+<player> message
+```
 
 Example: If you enter “Hello, how are you?” as MrCerealGuy, then this will appear in the chat log:
 
-`<MrCerealGuy> Hello, how are you?`
+```
+<MrCerealGuy> Hello, how are you?
+```
 
 **/me messages**
 
 This function is more like a gimmick than anything else. A /me message is a special case of a public message. The only real difference from the ordinary one is its appearance in the chat log. A /me message can be entered with:
 
-`/me <message>`
+```
+/me <message>
+```
 
 Replace “\<message\>” with the actual message. You will get a message in the chat log which looks like this:
 
-`* <player> <message>`
+```
+* <player> <message>
+```
 
 Example: Assume you want to say that you think that Stonecraft is awesome, in the third person. If you enter “/me thinks Stonecraft is awesome.”, you get:
 
-`* MrCerealGuy thinks Stonecraft is awesome.`
+```
+* MrCerealGuy thinks Stonecraft is awesome.
+```
 
 **Private messages**
 
@@ -279,13 +289,17 @@ A private message is a chat message which appears only on the chat logs of the s
 
 You can send a private message (PM) to someone by using the “/msg” server command. Say something in the form of:
 
-`/msg <player> <message>`
+```
+/msg <player> <message>
+```
 
 Replace “\<message\>” by your actual message and “\<player\>” by the name of the player you want to send the message to. The message won’t be publicly visible in the chatlog and only appears to you and the other player. Be aware that the messages are not encrypted, so do not transfer really sensitive information using the private message feature.
 
 Example: If your name is “MrCerealGuy” and you entered “/msg MrFr33maN I want to show you my hidden chest.”, then this will appear in the chat log of MrFr33maN:
 
-`PM from MrCerealGuy: I want to show you my hidden chest.`
+```
+PM from MrCerealGuy: I want to show you my hidden chest.
+```
 
 # Experienced players
 
@@ -571,12 +585,14 @@ How to import a schematic file:
 
 For easy use you can create an file named stonecraftserver.sh, add the lines below and put it in your _/Stonecraft/bin/_ folder. To run the server, just run the file in a terminal.
 
-`#!/bin/bash -e`
+```
+#!/bin/bash -e
 
-`until ./stonecraftserver --worldname ../worlds/<YOUR-WORLD>; do`  
-    `echo "Server 'stonecraftserver' crashed with exit code $?. Respawning.." >&2`  
-    `sleep 1`  
-`done`
+until ./stonecraftserver --worldname ../worlds/<YOUR-WORLD>; do
+    echo "Server 'stonecraftserver' crashed with exit code $?. Respawning.." >&2
+    sleep 1
+done
+```
 
 ### Windows
 
