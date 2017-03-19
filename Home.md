@@ -297,6 +297,4 @@ Replace “<message>” by your actual message and “<player>” by the name of
 
 Example: If your name is “MrCerealGuy” and you entered “/msg MrFr33maN I want to show you my hidden chest.”, then this will appear in the chat log of MrFr33maN:
 
-<code>
-PM from MrCerealGuy: I want to show you my hidden chest.
-</code>
+`PM from MrCerealGuy: I want to show you my hidden chest.`
