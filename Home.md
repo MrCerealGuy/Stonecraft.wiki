@@ -146,3 +146,42 @@ Most crafting recipes are _shaped recipes_. If not noted otherwise, it is assume
     <td>Paper</td><td>Papyrus</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped3.jpg"></td>
   </tr>
 </table>
+
+## Smelting
+
+### Fuel
+
+<table>
+  <tr>
+    <th></th><th>Block</th><th>Burning time in seconds</th><th>Items smelted for fuel</th>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Coal_block.png"></td><td>Coal Block</td><td>370</td><td>123​⅓</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Bucket_lava.png"></td><td>Lava Bucket</td><td>60</td><td>20</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Coal.png"></td><td>Coal Lump</td><td>40</td><td>13​⅓</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Jungle_Tree.png"></td><td>Jungle Tree</td><td>38</td><td>12​⅔</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Acacia_Tree.png"></td><td>Acacia Tree</td><td>34</td><td>11​⅓</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Tree.png"></td><td>Tree</td><td>30</td><td>10</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Pine_Tree.png"></td><td>Pine Tree</td><td>26</td><td>8​⅔</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Aspen_Tree.png"></td><td>Aspen Tree</td><td>22</td><td>7​⅓</td>
+  </tr>
+  <tr>
+    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Cactus.png"></td><td>Cactus</td><td>15</td><td>5</td>
+  </tr>
+</table>
+
+And many more...
