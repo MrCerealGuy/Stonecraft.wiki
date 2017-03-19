@@ -530,8 +530,8 @@ How to create a schematic file:
 1. Enter in your world (with WorldEdit enabled).\\
 2. Grant yourself all privileges : **/grant singleplayer all**. \\
 3. Press F5 to display the coordinates.\\
-4. Select the area to export with : **%%//%%pos1** and **%%//%%pos2**.\\
-5. Create your schematic file with : **%%//%%mtschemcreate \<name of your schematic file\>**. Without extension .mts.
+4. Select the area to export with : **//pos1** and **//pos2**.\\
+5. Create your schematic file with : **//mtschemcreate \<name of your schematic file\>**. Without extension .mts.
 
 Your schematic will appears into the **worlds/\<my_world\>/schems** folder.
 
@@ -541,8 +541,8 @@ How to import a schematic file:
 2. Grant yourself all privileges : **/grant singleplayer all**. \\
 3. Move a schematic file into the **worlds/\<my_world\>/schems** folder.\\
 4. Press F5 to display the coordinates.\\
-5. Select a position with : **%%//%%pos1**\\
-6. Import your schematic file from the chosen position with : **%%//%%mtschemplace \<name of your schematic file\>**. Without extension .mts.
+5. Select a position with : **//pos1**\\
+6. Import your schematic file from the chosen position with : **//mtschemplace \<name of your schematic file\>**. Without extension .mts.
 
 # Setting up a server
 
@@ -563,7 +563,7 @@ How to import a schematic file:
 ### Linux
 
 1. Open a terminal.\\
-2. Type in _YOUR/STONECRAFT/DIRECTORY/bin/stonecraftserver_ or just drop the stonecraftserver executable (located in ///Stonecraft/bin///) into the terminal **(PLEASE READ THE NOTES BELOW!)**\\
+2. Type in _YOUR/STONECRAFT/DIRECTORY/bin/stonecraftserver_ or just drop the stonecraftserver executable (located in _/Stonecraft/bin/_) into the terminal **(PLEASE READ THE NOTES BELOW!)**\\
   * If you want to specify a specific game ID, the game ID choices are located in _/Stonecraft/games/_. Add in _--gameid thegameid_ to the end of the command.
   * If you get the error “Multiple worlds are available.”, the world choices are located in _/Stonecraft/worlds/_. Add in _--worldname theWorld_ to the end of the command.
 3. If your server crashes, then look at the debug.txt in _/Stonecraft/bin/_\\
