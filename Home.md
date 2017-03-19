@@ -286,3 +286,313 @@ Replace “<message>” by your actual message and “<player>” by the name of
 Example: If your name is “MrCerealGuy” and you entered “/msg MrFr33maN I want to show you my hidden chest.”, then this will appear in the chat log of MrFr33maN:
 
 `PM from MrCerealGuy: I want to show you my hidden chest.`
+
+# Experienced players
+
+## Area protection
+
+To protect your area from griefing by other player, choose the first corner on the ground of your area you want to protect. Then open the console with F10 and set the marker with **/area_pos1**.
+
+{{::areapos1.jpg?300|}}
+
+Now select the second corner in opposite direction of the first corner above the ground and set the marker with the command **/area_pos2**.
+
+{{::areapos2.jpg?300|}}
+
+Now it's time to protect your area with **/protect <description>**, eg. /protect "My Home".
+
+## Teleporters
+
+A teleporter pad teleports players, or items to the linked receiver pad. A teleporter must be linked to a receiver first, before you can use it. One teleporter pad can only be linked to one receiver pad, you have to unlink it first, before using a new receiver. A receiver pad can accessed by many teleporter pads.
+
+Example:
+
+If you find an interesting location, then you can place a receiver pad.
+
+{{::teleporter1.jpg?300|}}
+
+Do a right-click on the pad. You have enter a name and a optional description for your receiver pad. For servers you can make your receiver pad public for other players.
+
+{{::teleporter2.jpg?300|}}
+
+Now your receiver pad is placed. At home you can place a teleporter pad.
+
+{{::teleporter3.jpg?300|}}
+
+Do a right-click on the pad and select your receiver pad.
+
+{{::teleporter4.jpg?300|}}
+
+Now you have linked the teleporter with the receiver pad.
+
+{{::teleporter5.jpg?300|}}
+
+## Special Controls
+
+You don't need these controls to play, but in special situations these controls can be useful.
+
+^ Control ^ Description ^
+|**Z**| Zoom|
+|**/**| Command|
+|**R**| Enable/disable full range view|
+|**+**| Increase view range|
+|**-**| Decrease view range|
+|**K**| Enable/disable fly mode (needs fly privilege)|
+|**J**| Enable/disable fast mode (needs fast privilege)|
+|**H**| Enable/disable noclip mode (needs noclip privilege)|
+|**F1**| Hide/show HUD|
+|**F2**| Hide/show chat|
+|**F3**| Disable/enable fog|
+|**F4**| Disable/enable camera update (Mapblocks are not updated anymore when disabled, disabled in release builds)|
+|**F5**| Cycle through debug info screens|
+|**F6**| Cycle through profiler info screens|
+|**F7**| Cycle through camera modes|
+|**F8**| Toggle cinematic mode|
+|**F10**| Show/hide console|
+|**P**| Write stack traces into debug.txt|
+
+## Server commands
+
+Server commands are special commands to the server that can be entered by any player via the chat to cause the server to do something. There are a few commands which can be issued by everyone, but some commands only work if you have certain privileges granted on the server. Use //“/privs”// to see your own privileges. If not noted otherwise, the commands in this article are assumed to require no privileges.
+
+### Issuing a command
+
+To issue a command, simply type it like a chat message or use the console. Alternatively, you can just press the “/” key (only in default controls) which simply opens a chat window where the “/” has already been typed for you and then type the command right away. The command itself will not appear in the chat. Since every command starts with “/”, this means that ordinary chat messages can’t start with “/”; they will be interpreted as a command instead, even if such a command does not exist. You can tell whether or not a command was successful by the server’s response. If you see something //“-!- Invalid command: /blargh”// in the chat, you probably misspelled something. The most commands will cause the server to write you something else on the chat log for you, if successful.
+
+### General syntax
+
+All commands start with “/”. After that, one word follows which is itself followed by some or none arguments. You’ll find the exact syntax in the command reference. In the following command reference, text enclosed in <> is a placeholder for an actual value. Anything written in [] can be omitted.
+
+### Command reference of built-in commands
+
+**Quick documentation**
+
+Show short documentation of server commands and privileges; it will appear in the chat log, too. In case the help is too long, you can open the console with F10 to view everything again.
+
+  * **/help** - Shows a list of the available commands - depending on your privileges - on the server
+  * **/help <command>** - Shows short description about the given command. You can view the help of a command even if you do   not have the privilege to issue it
+  * **/help all** - Lists the available commands - depending on your privileges - on the server and a short description and syntax reference to each one
+  * **/help privs** - Lists all privileges on the server that could possibly be granted to players and shows a short description about each of them
+
+**Player-related**
+**Informational**
+
+  * **/privs [<player>]** - List of privileges granted to <player>, if not specified, your own privileges
+  * **/last-login [<player>]** - Show the date and time when <player> has logged in the last time into this server (UTC time zone, ISO 8601 format). If not specified, shows your own last login time
+
+**Chat**
+
+These commands require the “shout” privilege to work.
+
+  * **/msg <player> <message>** - Send a private message <message> to <player>
+  * **/me <action>** - Makes a text in the format “* <your name> <action>” appear in the chat log. E.g. “/me eats pizza.” leads to “* Alfred eats pizza.” (if your name is “Alfred”)
+
+**Items**
+
+For the /give and /giveme commands, a negative count will count down from 65536. This means for example that giving -1 of an itemstring will give 65535 items of that itemstring, which is also the hard size limit of a stack.
+
+  * **/giveme <itemstring> [<count>]** - Give certain item <count> times (default: 1) to yourself. For a list of items to use this with, see the Itemstrings page. Requires the “give” privilege
+  * **/give <player> <itemstring> [<count>]** - Give certain item <count> times (default: 1) to the player. Requires the “give” privilege
+  * **/pulverize** - Destroys the wielded item. Can be used by any player
+
+**Teleportation**
+
+Teleportation is the immediate displacement of any player to a given position. All of the following commands require the “teleport” privilege
+
+  * **/teleport <x>,<y>,<z>** - Teleports yourself to given coordinates
+  * **/teleport <target_player>** - Teleports yourself to the player with the name <target_player>
+  * **/teleport <player> <x>,<y>,<z>** - Teleports <player> to given coordinates. Also requires the “bring” privilege
+  * **/teleport <player1> <player2>** - Teleports <player1> to <player2>. Also requires the “bring” privilege
+
+**Moderation**
+
+**Password manipulation**
+
+These commands allow to set and reset the passwords of any player and require the “password” privilege to work.
+
+  * **/setpassword <player> <password>** - Sets password of <player> to <password>
+  * **/clearpassword <player>** - Makes password of <player> empty
+ 
+**Privilege manipulation**
+
+All these commands require you to have the “privs” (to manipulate all privileges) or “basic_privs” (to manipulate “interact” and “shout” privileges) privilege.
+
+  * **/grant <player> <privilege>** - Gives the <privilege> to <player>
+  * **/grant <player> all** - Give all available privileges to <player>
+  * **/grantme <privilege>** - Give <privilege> to yourself
+  * **/grantme all** - Gives all privilege to yourself
+  * **/revoke <player> <privilege>** - Takes away a <privilege> from <player>
+  * **/revoke <player> all** - Takes away as many privileges as possible from <player>
+
+**Excluding players from server**
+
+These commands allow the user to kick, ban and unban players. Kicking a player means to remove a connected player from the server. This requires the “kick” privilege. Banning a player prevents him/her to connect to the server again. The player does not need to be connected at this time. Unbanning means to remove a ban from a player, allowing him/her to connect to the server again. The ban and unban commands require the “ban” privilege.
+
+  * **/kick <player name> [<reason>]** – Kicks the player with the name <player name>. Optionally a <reason> can be provided in text-form. This text is also shown to the kicked player.
+  * **/ban** - show list of banned players
+  * **/ban <player name>** - Ban IP of player
+  * **/unban <player name>** - Remove ban of player with the specified name
+  * **/unban <IP address>** - Remove ban of player with the specified IP address
+
+**Server-related**
+**Informational**
+
+Request some information from the server; the answer from the server will also be written into the chatlog.
+
+  * **/admin** - Player name of the administrator / server operator of the server you're connected to.
+  * **/status** - Server’s Stonecraft version, time the server is running in seconds (called “uptime”), list of connected   * players and the message of the day (if it exists).
+  * **/mods** - List of mods installed on the server.
+  * **/days** - Current game day (counting starts at 0)
+  * **/time** - Current game time (24h clock)
+
+**World manipulation**
+
+  * **/time <hours>:<minutes>** - Sets the time of day in the 24-hour format (0:00-23:59). Requires the “settime” privilege
+  * **/time <time_of_day>** - Sets the time of day (tod) (number between 0 and 24000). 0 tod and 24000 tod are midnight, 12000 tod is noon, 18600 tod is sunset, 4750 tod is sunrise. (time of day = hour * 1000). Requires the “settime” privilege
+  * **/set -n time_speed <speed>** - Sets the speed of day/night cycle where <speed> is the time speed (read as “<speed> times faster than in real life”). 72 is the default, which means a day-night cycle lasts 20 minutes by default. Requires the “server” privilege
+  * **/spawnentity <entity> [<X>,<Y>,<Z>]** - Spawns an entity of type <entity> (see List of entity names) near your position or at the X,Y,Z coordinates, if specified. Requires “give” and “interact” privileges
+
+**Server maintenance**
+
+All of these commands require the “server” privilege.
+
+  * **/shutdown** - Shuts down the server
+  * **/set <variable>** - Shows the value of the given server <variable>
+  * **/set <variable> <new value>** - Sets the existing server <variable> to the given <new value>
+  * **/set -n <variable> <initial value>** - Creates a new server variable named <variable> and sets it to <initial value>
+  * **/clearobjects [full|quick]** - Clears all objects/entities (removes all dropped items, mobs and possibly more). Note this may crash the server or slow it down to a crawl for 10 to more than 60 seconds
+  * **/auth_reload** - Reloads auth.txt, which is the authentication data, containing privileges and Base64-scrambled passwords
+  * **/deleteblocks here [<radius>]** - Removes the MapBlock the player is in, from the database. As this triggers mapgen, this might start mechanisms like mud reflow or cavegen which very likely affect mapblocks outside the specified range. 113 blocks are a safe-distance for a server with no interfering mods. <radius> is an optional argument to specify the range in which MapBlocks are deleted
+  * **/deleteblocks <pos1> <pos2>** - Removes the MapBlock containing blocks inside the area from pos1 to pos2 from the database. May crash for larger areas. Warnings from above apply
+
+**Rollback**
+
+Allows to use Rollback. Requires the “rollback” privilege.
+
+  * **/rollback_check [<range>] [<seconds>]** - Checks who has last touched a node or near it, max. <seconds> ago (default <range>=0, default <seconds>=86400, which equals 24 hours in real time).
+  * **/rollback <player name> [<seconds>]** - Reverts actions of a player; default for <seconds> is 60
+  * **/rollback :<actor name> [<seconds>]** - Reverts actions of an actor (not a player); default for <seconds> is 60
+
+## Privileges
+
+Every player has a set of privileges, which differ from server to server. Roughly spoken, one’s privileges determine what one is able to do and what not. Each privilege has a name (the meaning is described below). Privileges can be granted and revoked from other players by any player who has the privilege called //“privs”//. On a multiplayer server with a default configuration, new players start with the privileges called “interact, shout” and “zoom”. To view one’s own privileges, one can issue the server command //“/privs”//.
+
+### Built-in privileges
+
+gameplay-related:
+  * **interact** - build, mine or use blocks
+  * **give** - can use the /give and /giveme commands
+  * **zoom** - can zoom (Z key by default)
+  * **teleport** - can use the /teleport command to teleport oneself to certain coordinates or to another player
+  * **bring** - in combination with teleport, can use the /teleport command to teleport any player to certain coordinates or to yet another player
+  * **fast** - allows the player to activate fast mode
+  * **fly** - allows the player to activate fly mode
+  * **noclip** - allows the player to activate “noclip” mode, which allows them to fly through walls
+
+chat-related:
+  * **shout** - can chat with other people
+
+world–manipulation-related:
+  * **settime** - can set time of day using /time
+
+moderation-related:
+  * **privs** - can set any privileges of players using /grant and /revoke
+  * **basic_privs** - can set “interact” and “shout” privileges using /grant and /revoke
+  * **kick** - can kick players with /kick
+  * **ban** - can ban/unban IPs and names using /ban and /unban
+  * **rollback** - can use the rollback functionality
+  * **protection_bypass** - can bypass protection of blocks (e.g. can open locked chests or steel doors of everyone)
+
+administration-related:
+  * **server** - can do server maintenance stuff such as /shutdown, /clearobjects, /set, …
+  * **debug** - can access advanced debug features and informations, such as the wirewrame in the debug screens (F5)
+
+### Privileges from mods
+
+Mods may make additional privileges available on the server. Issue the server command ///help privs// to receive a full list (and short descriptions) of all possible privileges on the server.
+
+### Server configuration
+
+Using the server’s configuration files, a lot of privilege-related stuff can be manipulated.
+
+There is an option in the configuration file for setting the default privileges for new players. //default_privs = interact, shout, zoom//
+
+The player having the name in the //“name” field// of the configuration has all the privileges.
+Privileges are stored in the //auth.txt// file. The format of every line in that file is //name:hashed_password:privs//. A real example: //mrcerealguy:CcCUjNUDVJxmXmTHj+7WKHvA9Ds:interact,shout,zoom//
+
+The //auth.txt// file is written periodically and at shutdown, so you should edit it only when the server is not running.
+
+
+## Create and import a schematic file (.mts)
+
+How to create a schematic file: 
+
+1. Enter in your world (with WorldEdit enabled).\\
+2. Grant yourself all privileges : **/grant singleplayer all**. \\
+3. Press F5 to display the coordinates.\\
+4. Select the area to export with : **%%//%%pos1** and **%%//%%pos2**.\\
+5. Create your schematic file with : **%%//%%mtschemcreate <name of your schematic file>**. Without extension .mts.
+
+Your schematic will appears into the **worlds/<my_world>/schems** folder.
+
+How to import a schematic file: 
+
+1. Enter in your world (with WorldEdit enabled).\\
+2. Grant yourself all privileges : **/grant singleplayer all**. \\
+3. Move a schematic file into the **worlds/<my_world>/schems** folder.\\
+4. Press F5 to display the coordinates.\\
+5. Select a position with : **%%//%%pos1**\\
+6. Import your schematic file from the chosen position with : **%%//%%mtschemplace <name of your schematic file>**. Without extension .mts.
+
+# Setting up a server
+
+1. Start your server on your desired port\\
+  * **Note**: It is recommended to leave the port at the default (30000)
+2. Find out your internal IP of the computer you are running the server on\\
+  * **Linux**: open a terminal and type ifconfig and hit enter
+  * **Windows**: //Start → Run … → cmd.exe → ipconfig//
+3. Check the port forwarding settings on your router\\
+  * forward your chosen port for UDP (30000 if you left it default) to the internal IP
+  * In addition, alter any firewalls you may have to pass the traffic at that port
+4. To see how to run a server, please read the section below\\
+5. Let your friends know your external IP\\
+6. Add //server_announce = 1// to your //stonecraft.conf// to announce it to a public server list.
+
+## Running a Server
+
+### Linux
+
+1. Open a terminal.\\
+2. Type in //YOUR/STONECRAFT/DIRECTORY/bin/stonecraftserver// or just drop the stonecraftserver executable (located in ///Stonecraft/bin///) into the terminal **(PLEASE READ THE NOTES BELOW!)**\\
+  * If you want to specify a specific game ID, the game ID choices are located in ///Stonecraft/games///. Add in //--gameid thegameid// to the end of the command.
+  * If you get the error “Multiple worlds are available.”, the world choices are located in ///Stonecraft/worlds///. Add in //--worldname theWorld// to the end of the command.
+3. If your server crashes, then look at the debug.txt in /Stonecraft/bin/\\
+4. Enjoy running a Stonecraft server!\\
+
+For easy use you can create an file named stonecraftserver.sh, add the lines below and put it in your ///Stonecraft/bin/// folder. To run the server, just run the file in a terminal.
+
+<code>
+#!/bin/bash -e
+
+until ./stonecraftserver --worldname ../worlds/<YOUR-WORLD>; do
+    echo "Server 'stonecraftserver' crashed with exit code $?. Respawning.." >&2
+    sleep 1
+done
+</code>
+
+### Windows
+
+1. Open command prompt by going in the ///Stonecraft/bin/// folder, hold Shift, do a right click on //bin// and click “Open command window here”.\\
+2. Type this: //stonecraft.exe --server//.\\
+  * If you get the error “Multiple worlds are available.”, use //stonecraft.exe --server --worldname world_name// instead, where world_name is the name of the world.
+3. If your server crashes, then look at the debug.txt in ///Stonecraft/bin///\\
+4. Enjoy running a Stonecraft server!\\
+
+If you don't like to start the crashed server, simply start the server out of a batch file which contains the following code:
+
+<code>
+@echo off
+:crash
+stonecraft.exe --server --worldname world_name
+goto crash
+</code>
