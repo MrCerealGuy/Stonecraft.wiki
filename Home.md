@@ -476,7 +476,7 @@ Allows to use Rollback. Requires the “rollback” privilege.
 
 ## Privileges
 
-Every player has a set of privileges, which differ from server to server. Roughly spoken, one’s privileges determine what one is able to do and what not. Each privilege has a name (the meaning is described below). Privileges can be granted and revoked from other players by any player who has the privilege called //“privs”//. On a multiplayer server with a default configuration, new players start with the privileges called “interact, shout” and “zoom”. To view one’s own privileges, one can issue the server command //“/privs”//.
+Every player has a set of privileges, which differ from server to server. Roughly spoken, one’s privileges determine what one is able to do and what not. Each privilege has a name (the meaning is described below). Privileges can be granted and revoked from other players by any player who has the privilege called _“privs”_. On a multiplayer server with a default configuration, new players start with the privileges called “interact, shout” and “zoom”. To view one’s own privileges, one can issue the server command _“/privs”_.
 
 ### Built-in privileges
 
@@ -510,16 +510,16 @@ administration-related:
 
 ### Privileges from mods
 
-Mods may make additional privileges available on the server. Issue the server command ///help privs// to receive a full list (and short descriptions) of all possible privileges on the server.
+Mods may make additional privileges available on the server. Issue the server command _/help privs_ to receive a full list (and short descriptions) of all possible privileges on the server.
 
 ### Server configuration
 
 Using the server’s configuration files, a lot of privilege-related stuff can be manipulated.
 
-There is an option in the configuration file for setting the default privileges for new players. //default_privs = interact, shout, zoom//
+There is an option in the configuration file for setting the default privileges for new players. _default_privs = interact, shout, zoom_
 
 The player having the name in the _“name” field_ of the configuration has all the privileges.
-Privileges are stored in the //auth.txt// file. The format of every line in that file is _name:hashed_password:privs_. A real example: _mrcerealguy:CcCUjNUDVJxmXmTHj+7WKHvA9Ds:interact,shout,zoom_
+Privileges are stored in the _auth.txt_ file. The format of every line in that file is _name:hashed_password:privs_. A real example: _mrcerealguy:CcCUjNUDVJxmXmTHj+7WKHvA9Ds:interact,shout,zoom_
 
 The _auth.txt_ file is written periodically and at shutdown, so you should edit it only when the server is not running.
 
