@@ -40,3 +40,63 @@ Most of these can be changed in the “Change Keys” menu. The default and most
 |**Shift + F9**| Change minimap orientation|
 |**F12**| Take screenshot|
 |**Esc**| Pause menu/abort/exit (pauses only singleplayer game)|
+
+## Using blocks/items
+
+Using refers to a specific activity with a block. The kind of activity depends on the block. Not all blocks can be used. By default, using is done by clicking with the right mouse button on the block that shall be used. 
+
+By using, you can:
+
+  * open and close Doors, Trapdoors and Fence Gates,
+  * access a Chest’s, Locked Chest’s or Bones’ inventory,
+  * access a Furnace’s menu,
+  * access a Sign’s menu to edit its text,
+  * access a Book’s menu to edit its text,
+  * access the inventory of a Bookshelf or Vessels Shelf,
+  * skip the night by sleeping in a Simple Bed or Fancy Bed,
+  * make fire with Flint and Steel,
+  * eat food, such as Apples or Bread.
+
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/inventory.png)
+
+### Taking
+
+You can take items from an occupied slot if the cursor holds nothing.
+
+  * Left click: take entire item stack
+  * Right click: take half from the item stack (rounding up if uneven)
+  * Middle click: take 10 items from the item stack
+
+### Dropping
+
+You can drop items onto a slot if the cursor holds 1 or more items and the slot is either empty or contains an item stack of the same item type.
+
+  * Left click: drop entire item stack
+  * Right click: drop 1 item of the item stack
+  * Middle click: drop 10 items of the item stack
+
+### Exchanging
+
+You can exchange items if the cursor holds 1 or more items and the destination slot is occupied by a different item type.
+
+  * Left, middle and right click: exchange item stacks from cursor and from selected item slot
+
+### Throwing away
+
+If you hold an item stack and click with it somewhere outside the menu, the item stack gets thrown away into the environment.
+
+### Automatic Transfer
+
+You can automatically transfer an item stack to/from the player inventory to/from another item's inventory slot like a furnace, chest, or any other item with an inventory slot when that item's inventory is accessed. When transferring items to/from the furnace, items that can be smelted will automatically go to the input slot. Items in the furnace output slot will automatically go to the player inventory.
+
+  * Shift+Left click: Automatically transfer item stack.
+
+# Crafting
+
+## Crafting grid and output slot
+
+To be able to craft anything at all, you need a crafting grid. A crafting grid consists of a number of inventory slots and you can place and move and remove items from it like you can with an inventory. To craft, the items have to be arranged somehow in the crafting grid. Next to a crafting grid there is one output slot, in which the craft appears if you arranged the items in a valid way. Click on this symbol with the left mouse button to make this craft once. The needed items in the crafting grid will be used up. Click on the output slot with the middle mouse button to make this craft up to ten times (depending on how much items are left in the crafting grid). Crafting generally takes no time and you can use the resulting items immediately.
+
+Crafting grids generally work like inventories. So a crafting grid found in your inventory menu can be used/abused as an extension of the player inventory.
+
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/craftingslot.png)
