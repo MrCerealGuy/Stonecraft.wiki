@@ -265,7 +265,7 @@ This function is more like a gimmick than anything else. A /me message is a spec
 
 `/me <message>`
 
-Replace “<message>” with the actual message. You will get a message in the chat log which looks like this:
+Replace “\<message\>” with the actual message. You will get a message in the chat log which looks like this:
 
 `* <player> <message>`
 
@@ -281,7 +281,7 @@ You can send a private message (PM) to someone by using the “/msg” server co
 
 `/msg <player> <message>`
 
-Replace “\<message\>” by your actual message and “<player>” by the name of the player you want to send the message to. The message won’t be publicly visible in the chatlog and only appears to you and the other player. Be aware that the messages are not encrypted, so do not transfer really sensitive information using the private message feature.
+Replace “\<message\>” by your actual message and “\<player\>” by the name of the player you want to send the message to. The message won’t be publicly visible in the chatlog and only appears to you and the other player. Be aware that the messages are not encrypted, so do not transfer really sensitive information using the private message feature.
 
 Example: If your name is “MrCerealGuy” and you entered “/msg MrFr33maN I want to show you my hidden chest.”, then this will appear in the chat log of MrFr33maN:
 
@@ -299,7 +299,7 @@ Now select the second corner in opposite direction of the first corner above the
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/areapos2.jpg)
 
-Now it's time to protect your area with **/protect <description>**, eg. /protect "My Home".
+Now it's time to protect your area with **/protect \<description\>**, eg. /protect "My Home".
 
 ## Teleporters
 
@@ -362,7 +362,7 @@ To issue a command, simply type it like a chat message or use the console. Alter
 
 ### General syntax
 
-All commands start with “/”. After that, one word follows which is itself followed by some or none arguments. You’ll find the exact syntax in the command reference. In the following command reference, text enclosed in <> is a placeholder for an actual value. Anything written in [] can be omitted.
+All commands start with “/”. After that, one word follows which is itself followed by some or none arguments. You’ll find the exact syntax in the command reference. In the following command reference, text enclosed in \<\> is a placeholder for an actual value. Anything written in [] can be omitted.
 
 ### Command reference of built-in commands
 
@@ -371,39 +371,39 @@ All commands start with “/”. After that, one word follows which is itself fo
 Show short documentation of server commands and privileges; it will appear in the chat log, too. In case the help is too long, you can open the console with F10 to view everything again.
 
   * **/help** - Shows a list of the available commands - depending on your privileges - on the server
-  * **/help <command>** - Shows short description about the given command. You can view the help of a command even if you do   not have the privilege to issue it
+  * **/help \<command\>** - Shows short description about the given command. You can view the help of a command even if you do   not have the privilege to issue it
   * **/help all** - Lists the available commands - depending on your privileges - on the server and a short description and syntax reference to each one
   * **/help privs** - Lists all privileges on the server that could possibly be granted to players and shows a short description about each of them
 
 **Player-related**
 **Informational**
 
-  * **/privs [<player>]** - List of privileges granted to <player>, if not specified, your own privileges
-  * **/last-login [<player>]** - Show the date and time when <player> has logged in the last time into this server (UTC time zone, ISO 8601 format). If not specified, shows your own last login time
+  * **/privs [\<player\>]** - List of privileges granted to \<player\>, if not specified, your own privileges
+  * **/last-login [\<player\>]** - Show the date and time when \<player\> has logged in the last time into this server (UTC time zone, ISO 8601 format). If not specified, shows your own last login time
 
 **Chat**
 
 These commands require the “shout” privilege to work.
 
-  * **/msg <player> <message>** - Send a private message <message> to <player>
-  * **/me <action>** - Makes a text in the format “* <your name> <action>” appear in the chat log. E.g. “/me eats pizza.” leads to “* Alfred eats pizza.” (if your name is “Alfred”)
+  * **/msg \<player\> \<message\>** - Send a private message \<message\> to \<player\>
+  * **/me \<action\>** - Makes a text in the format “* \<your name\> \<action\>” appear in the chat log. E.g. “/me eats pizza.” leads to “* Alfred eats pizza.” (if your name is “Alfred”)
 
 **Items**
 
 For the /give and /giveme commands, a negative count will count down from 65536. This means for example that giving -1 of an itemstring will give 65535 items of that itemstring, which is also the hard size limit of a stack.
 
-  * **/giveme <itemstring> [<count>]** - Give certain item <count> times (default: 1) to yourself. For a list of items to use this with, see the Itemstrings page. Requires the “give” privilege
-  * **/give <player> <itemstring> [<count>]** - Give certain item <count> times (default: 1) to the player. Requires the “give” privilege
+  * **/giveme \<itemstring\> [\<count\>]** - Give certain item \<count\> times (default: 1) to yourself. For a list of items to use this with, see the Itemstrings page. Requires the “give” privilege
+  * **/give \<player\> \<itemstring\> [\<count\>]** - Give certain item \<count\> times (default: 1) to the player. Requires the “give” privilege
   * **/pulverize** - Destroys the wielded item. Can be used by any player
 
 **Teleportation**
 
 Teleportation is the immediate displacement of any player to a given position. All of the following commands require the “teleport” privilege
 
-  * **/teleport <x>,<y>,<z>** - Teleports yourself to given coordinates
-  * **/teleport <target_player>** - Teleports yourself to the player with the name <target_player>
-  * **/teleport <player> <x>,<y>,<z>** - Teleports <player> to given coordinates. Also requires the “bring” privilege
-  * **/teleport <player1> <player2>** - Teleports <player1> to <player2>. Also requires the “bring” privilege
+  * **/teleport \<x\>,\<y\>,\<z\>** - Teleports yourself to given coordinates
+  * **/teleport \<target_player\>** - Teleports yourself to the player with the name \<target_player\>
+  * **/teleport \<player\> \<x\>,\<y\>,\<z\>** - Teleports \<player\> to given coordinates. Also requires the “bring” privilege
+  * **/teleport \<player1\> \<player2\>** - Teleports \<player1\> to \<player2\>. Also requires the “bring” privilege
 
 **Moderation**
 
@@ -411,29 +411,29 @@ Teleportation is the immediate displacement of any player to a given position. A
 
 These commands allow to set and reset the passwords of any player and require the “password” privilege to work.
 
-  * **/setpassword <player> <password>** - Sets password of <player> to <password>
-  * **/clearpassword <player>** - Makes password of <player> empty
+  * **/setpassword \<player\> \<password\>** - Sets password of \<player\> to \<password\>
+  * **/clearpassword \<player\>** - Makes password of \<player\> empty
  
 **Privilege manipulation**
 
 All these commands require you to have the “privs” (to manipulate all privileges) or “basic_privs” (to manipulate “interact” and “shout” privileges) privilege.
 
-  * **/grant <player> <privilege>** - Gives the <privilege> to <player>
-  * **/grant <player> all** - Give all available privileges to <player>
-  * **/grantme <privilege>** - Give <privilege> to yourself
+  * **/grant \<player\> \<privilege\>** - Gives the \<privilege\> to \<player\>
+  * **/grant \<player\> all** - Give all available privileges to \<player\>
+  * **/grantme \<privilege\>** - Give \<privilege\> to yourself
   * **/grantme all** - Gives all privilege to yourself
-  * **/revoke <player> <privilege>** - Takes away a <privilege> from <player>
-  * **/revoke <player> all** - Takes away as many privileges as possible from <player>
+  * **/revoke \<player\> \<privilege\>** - Takes away a \<privilege\> from \<player\>
+  * **/revoke \<player\> all** - Takes away as many privileges as possible from \<player\>
 
 **Excluding players from server**
 
 These commands allow the user to kick, ban and unban players. Kicking a player means to remove a connected player from the server. This requires the “kick” privilege. Banning a player prevents him/her to connect to the server again. The player does not need to be connected at this time. Unbanning means to remove a ban from a player, allowing him/her to connect to the server again. The ban and unban commands require the “ban” privilege.
 
-  * **/kick <player name> [<reason>]** – Kicks the player with the name <player name>. Optionally a <reason> can be provided in text-form. This text is also shown to the kicked player.
+  * **/kick \<player name\> [\<reason\>]** – Kicks the player with the name \<player name\>. Optionally a \<reason\> can be provided in text-form. This text is also shown to the kicked player.
   * **/ban** - show list of banned players
-  * **/ban <player name>** - Ban IP of player
-  * **/unban <player name>** - Remove ban of player with the specified name
-  * **/unban <IP address>** - Remove ban of player with the specified IP address
+  * **/ban \<player name\>** - Ban IP of player
+  * **/unban \<player name\>** - Remove ban of player with the specified name
+  * **/unban \<IP address\>** - Remove ban of player with the specified IP address
 
 **Server-related**
 **Informational**
@@ -448,31 +448,31 @@ Request some information from the server; the answer from the server will also b
 
 **World manipulation**
 
-  * **/time <hours>:<minutes>** - Sets the time of day in the 24-hour format (0:00-23:59). Requires the “settime” privilege
-  * **/time <time_of_day>** - Sets the time of day (tod) (number between 0 and 24000). 0 tod and 24000 tod are midnight, 12000 tod is noon, 18600 tod is sunset, 4750 tod is sunrise. (time of day = hour * 1000). Requires the “settime” privilege
-  * **/set -n time_speed <speed>** - Sets the speed of day/night cycle where <speed> is the time speed (read as “<speed> times faster than in real life”). 72 is the default, which means a day-night cycle lasts 20 minutes by default. Requires the “server” privilege
-  * **/spawnentity <entity> [<X>,<Y>,<Z>]** - Spawns an entity of type <entity> (see List of entity names) near your position or at the X,Y,Z coordinates, if specified. Requires “give” and “interact” privileges
+  * **/time \<hours\>:\<minutes\>** - Sets the time of day in the 24-hour format (0:00-23:59). Requires the “settime” privilege
+  * **/time \<time_of_day\>** - Sets the time of day (tod) (number between 0 and 24000). 0 tod and 24000 tod are midnight, 12000 tod is noon, 18600 tod is sunset, 4750 tod is sunrise. (time of day = hour * 1000). Requires the “settime” privilege
+  * **/set -n time_speed \<speed\>** - Sets the speed of day/night cycle where \<speed\> is the time speed (read as “\<speed\> times faster than in real life”). 72 is the default, which means a day-night cycle lasts 20 minutes by default. Requires the “server” privilege
+  * **/spawnentity \<entity\> [\<X\>,\<Y\>,\<Z\>]** - Spawns an entity of type \<entity\> (see List of entity names) near your position or at the X,Y,Z coordinates, if specified. Requires “give” and “interact” privileges
 
 **Server maintenance**
 
 All of these commands require the “server” privilege.
 
   * **/shutdown** - Shuts down the server
-  * **/set <variable>** - Shows the value of the given server <variable>
-  * **/set <variable> <new value>** - Sets the existing server <variable> to the given <new value>
-  * **/set -n <variable> <initial value>** - Creates a new server variable named <variable> and sets it to <initial value>
+  * **/set \<variable\>** - Shows the value of the given server \<variable\>
+  * **/set \<variable\> \<new value\>** - Sets the existing server \<variable\> to the given \<new value\>
+  * **/set -n \<variable\> \<initial value\>** - Creates a new server variable named \<variable\> and sets it to \<initial value\>
   * **/clearobjects [full|quick]** - Clears all objects/entities (removes all dropped items, mobs and possibly more). Note this may crash the server or slow it down to a crawl for 10 to more than 60 seconds
   * **/auth_reload** - Reloads auth.txt, which is the authentication data, containing privileges and Base64-scrambled passwords
-  * **/deleteblocks here [<radius>]** - Removes the MapBlock the player is in, from the database. As this triggers mapgen, this might start mechanisms like mud reflow or cavegen which very likely affect mapblocks outside the specified range. 113 blocks are a safe-distance for a server with no interfering mods. <radius> is an optional argument to specify the range in which MapBlocks are deleted
-  * **/deleteblocks <pos1> <pos2>** - Removes the MapBlock containing blocks inside the area from pos1 to pos2 from the database. May crash for larger areas. Warnings from above apply
+  * **/deleteblocks here [\<radius\>]** - Removes the MapBlock the player is in, from the database. As this triggers mapgen, this might start mechanisms like mud reflow or cavegen which very likely affect mapblocks outside the specified range. 113 blocks are a safe-distance for a server with no interfering mods. \<radius\> is an optional argument to specify the range in which MapBlocks are deleted
+  * **/deleteblocks \<pos1\> \<pos2\>** - Removes the MapBlock containing blocks inside the area from pos1 to pos2 from the database. May crash for larger areas. Warnings from above apply
 
 **Rollback**
 
 Allows to use Rollback. Requires the “rollback” privilege.
 
-  * **/rollback_check [<range>] [<seconds>]** - Checks who has last touched a node or near it, max. <seconds> ago (default <range>=0, default <seconds>=86400, which equals 24 hours in real time).
-  * **/rollback <player name> [<seconds>]** - Reverts actions of a player; default for <seconds> is 60
-  * **/rollback :<actor name> [<seconds>]** - Reverts actions of an actor (not a player); default for <seconds> is 60
+  * **/rollback_check [\<range\>] [\<seconds\>]** - Checks who has last touched a node or near it, max. \<seconds\> ago (default \<range\>=0, default \<seconds\>=86400, which equals 24 hours in real time).
+  * **/rollback \<player name\> [\<seconds\>]** - Reverts actions of a player; default for \<seconds\> is 60
+  * **/rollback :\<actor name\> [\<seconds\>]** - Reverts actions of an actor (not a player); default for \<seconds\> is 60
 
 ## Privileges
 
@@ -531,18 +531,18 @@ How to create a schematic file:
 2. Grant yourself all privileges : **/grant singleplayer all**. \\
 3. Press F5 to display the coordinates.\\
 4. Select the area to export with : **%%//%%pos1** and **%%//%%pos2**.\\
-5. Create your schematic file with : **%%//%%mtschemcreate <name of your schematic file>**. Without extension .mts.
+5. Create your schematic file with : **%%//%%mtschemcreate \<name of your schematic file\>**. Without extension .mts.
 
-Your schematic will appears into the **worlds/<my_world>/schems** folder.
+Your schematic will appears into the **worlds/\<my_world\>/schems** folder.
 
 How to import a schematic file: 
 
 1. Enter in your world (with WorldEdit enabled).\\
 2. Grant yourself all privileges : **/grant singleplayer all**. \\
-3. Move a schematic file into the **worlds/<my_world>/schems** folder.\\
+3. Move a schematic file into the **worlds/\<my_world\>/schems** folder.\\
 4. Press F5 to display the coordinates.\\
 5. Select a position with : **%%//%%pos1**\\
-6. Import your schematic file from the chosen position with : **%%//%%mtschemplace <name of your schematic file>**. Without extension .mts.
+6. Import your schematic file from the chosen position with : **%%//%%mtschemplace \<name of your schematic file\>**. Without extension .mts.
 
 # Setting up a server
 
