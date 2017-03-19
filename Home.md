@@ -546,16 +546,16 @@ How to import a schematic file:
 
 # Setting up a server
 
-1. Start your server on your desired port\\
+1. Start your server on your desired port
   * **Note**: It is recommended to leave the port at the default (30000)
-2. Find out your internal IP of the computer you are running the server on\\
+2. Find out your internal IP of the computer you are running the server on
   * **Linux**: open a terminal and type ifconfig and hit enter
-  * **Windows**: //Start → Run … → cmd.exe → ipconfig//
-3. Check the port forwarding settings on your router\\
+  * **Windows**: _Start → Run … → cmd.exe → ipconfig_
+3. Check the port forwarding settings on your router
   * forward your chosen port for UDP (30000 if you left it default) to the internal IP
   * In addition, alter any firewalls you may have to pass the traffic at that port
-4. To see how to run a server, please read the section below\\
-5. Let your friends know your external IP\\
+4. To see how to run a server, please read the section below
+5. Let your friends know your external IP
 6. Add _server_announce = 1_ to your _stonecraft.conf_ to announce it to a public server list.
 
 ## Running a Server
