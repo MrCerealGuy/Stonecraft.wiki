@@ -115,16 +115,16 @@ Most crafting recipes are //shaped recipes//. If not noted otherwise, it is assu
 
 ### Shapeless recipes
 
-| Item      | Ingredients       | Grid          |
+| Item | Ingredients | Grid |
 | ------------- | ------------- |
-| Bronze Ingot    | Steel Ingot + Copper ingot     | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless1.jpg)        |
-| Bronze Ingot    | Steel Ingot + Copper ingot     | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless2.jpg)        |
-| Bronze Ingot    | Steel Ingot + Copper ingot     | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless3.jpg)        |
+| Bronze Ingot | Steel Ingot + Copper ingot | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless1.jpg) |
+| Bronze Ingot | Steel Ingot + Copper ingot | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless2.jpg) |
+| Bronze Ingot | Steel Ingot + Copper ingot | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless3.jpg) |
 
 ### Shaped recipes
 
-| Item      | Ingredients       | Grid          |
+| Item | Ingredients | Grid |
 | ------------- | ------------- |
-| Paper    | Papyrus     | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped1.jpg)       |
-| Paper    | Papyrus     | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped2.jpg)        |
-| Paper    | Papyrus     | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped3.jpg)        |
+| Paper | Papyrus | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped1.jpg) |
+| Paper | Papyrus | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped2.jpg) |
+| Paper | Papyrus | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped3.jpg) |
