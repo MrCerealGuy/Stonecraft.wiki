@@ -2,7 +2,7 @@
 
 An InfiniMiner/Minecraft inspired game.
 
-Copyright © 2016-2017 Andreas “MrCerealGuy” Zahnleiter [mrcerealguy@gmx.de](mailto:mrcerealguy@gmx.de)
+Copyright © 2016-2017 Andreas "MrCerealGuy" Zahnleiter [mrcerealguy@gmx.de](mailto:mrcerealguy@gmx.de)
 
 Like in other block sandbox games, you can build and destroy blocks everywhere in a near infinite world. There are two game modes, in survival mode you can loose your life, so you have to fight against many creatures and hunger in a dangerous world with many dungeons and woods of spiders. In creative mode you have access to all blocks, items and tools to build all you can imagine. Choose if you want to play either as singleplayer or multiplayer on servers with your friends. If you like, you can run your own Stonecraft server.
 
@@ -20,7 +20,7 @@ Note: Some settings need huge cpu consumption so it can be laggy for most player
 
 ## Basic Controls
 
-Most of these can be changed in the “Change Keys” menu. The default and most important controls are:
+Most of these can be changed in the "Change Keys" menu. The default and most important controls are:
 
 | Control | Description |
 | ------------- | ------------- |
@@ -48,10 +48,10 @@ Using refers to a specific activity with a block. The kind of activity depends o
 By using, you can:
 
   * open and close Doors, Trapdoors and Fence Gates,
-  * access a Chest’s, Locked Chest’s or Bones’ inventory,
-  * access a Furnace’s menu,
-  * access a Sign’s menu to edit its text,
-  * access a Book’s menu to edit its text,
+  * access a Chest's, Locked Chest's or Bones' inventory,
+  * access a Furnace's menu,
+  * access a Sign's menu to edit its text,
+  * access a Book's menu to edit its text,
   * access the inventory of a Bookshelf or Vessels Shelf,
   * skip the night by sleeping in a Simple Bed or Fancy Bed,
   * make fire with Flint and Steel,
@@ -105,7 +105,7 @@ Crafting grids generally work like inventories. So a crafting grid found in your
 
 There are are two kinds of crafting recipes, _shaped ones_ and _shapeless ones_.
 
-For a shaped recipe, the items have to be arranged into an exact pattern. If a crafting recipe takes up a smaller rectangle than the crafting grid, it can be moved on any part of the crafting grid. For example, a 2×2 recipe can be arranged on the top left, top right, bottom left or bottom right on a 3×3 crafting grid. If a crafting recipe uses more space than available in the crafting grid, you are unable to craft this item with it. You need a larger one.
+For a shaped recipe, the items have to be arranged into an exact pattern. If a crafting recipe takes up a smaller rectangle than the crafting grid, it can be moved on any part of the crafting grid. For example, a 2x2 recipe can be arranged on the top left, top right, bottom left or bottom right on a 3x3 crafting grid. If a crafting recipe uses more space than available in the crafting grid, you are unable to craft this item with it. You need a larger one.
 
 For a _shapeless recipe_, the necessary items just have to be placed on any available slots of the crafting grid. Stacking items does not work, however.
 
@@ -115,124 +115,57 @@ Most crafting recipes are _shaped recipes_. If not noted otherwise, it is assume
 
 ### Shapeless recipes
 
-<table>
-  <tr>
-    <th>Item</th><th>Ingredients</th><th>Grid</th>
-  </tr>
-  <tr>
-    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless1.jpg"></td>
-  </tr>
-  <tr>
-    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless2.jpg"></td>
-  </tr>
-  <tr>
-    <td>Bronze Ingot</td><td>Steel Ingot + Copper ingot</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless3.jpg"></td>
-  </tr>
-</table>
+| Item | Ingredients | Grid |
+| ------------- | ------------- | ------------- |
+| Bronze Ingot | Steel Ingot + Copper ingot | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless1.jpg) |
+| Bronze Ingot | Steel Ingot + Copper ingot | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless2.jpg) |
+| Bronze Ingot | Steel Ingot + Copper ingot | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shapeless3.jpg) |
 
 ### Shaped recipes
 
-<table>
-  <tr>
-    <th>Item</th><th>Ingredients</th><th>Grid</th>
-  </tr>
-  <tr>
-    <td>Paper</td><td>Papyrus</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped1.jpg"></td>
-  </tr>
-  <tr>
-    <td>Paper</td><td>Papyrus</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped2.jpg"></td>
-  </tr>
-  <tr>
-    <td>Paper</td><td>Papyrus</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped3.jpg"></td>
-  </tr>
-</table>
-
+| Item | Ingredients | Grid |
+| ------------- | ------------- | ------------- |  
+| Paper | Papyrus | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped1.jpg) |
+| Paper | Papyrus | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped2.jpg) |
+| Paper | Papyrus | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/shaped3.jpg) |
+  
+ 
 ## Smelting
 
 ### Fuel
-
-<table>
-  <tr>
-    <th></th><th>Block</th><th>Burning time in seconds</th><th>Items smelted for fuel</th>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Coal_block.png"></td><td>Coal Block</td><td>370</td><td>123​⅓</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Bucket_lava.png"></td><td>Lava Bucket</td><td>60</td><td>20</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Coal.png"></td><td>Coal Lump</td><td>40</td><td>13​⅓</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Jungle_Tree.png"></td><td>Jungle Tree</td><td>38</td><td>12​⅔</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Acacia_Tree.png"></td><td>Acacia Tree</td><td>34</td><td>11​⅓</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Tree.png"></td><td>Tree</td><td>30</td><td>10</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Pine_Tree.png"></td><td>Pine Tree</td><td>26</td><td>8​⅔</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Aspen_Tree.png"></td><td>Aspen Tree</td><td>22</td><td>7​⅓</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Cactus.png"></td><td>Cactus</td><td>15</td><td>5</td>
-  </tr>
-</table>
-
-And many more...
+ 
+|  | Block | Burning time in seconds | Items smelted for fuel |
+| ------------- | ------------- | ------------- | ------------- |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Coal_block.png) | Coal Block | 370 | 123⅓ |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Bucket_lava.png) | Lava Bucket | 60 | 20 |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Coal.png) | Coal Lump | 40 | 13⅓ |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Jungle_Tree.png) | Jungle Tree | 38 | 12⅔​​ |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Acacia_Tree.png) | Acacia Tree | 34 | 11⅓ |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Tree.png) | Tree | 30 | 10 |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Pine_Tree.png) | Pine Tree | 26 | 8​⅔ |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Aspen_Tree.png) | Aspen Tree | 22 | 7​⅓ |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Cactus.png) | Cactus | 15 | 5 |
+  
+And many more…
 
 ### Recipes
 
-<table>
-  <tr>
-    <th></th><th>Input</th><th></th><th>Output</th><th>Smelting time</th><th>Description</th>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Flour.png"></td><td>Flour</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Bread.png"></td><td>Bread</td><td>15s</td><td>Can be eaten to restore health.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Cobblestone.png"></td><td>Cobblestone</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Stone.png"></td><td>Stone</td><td>3s</td><td>Used as decoration.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Mossy_Cobblestone.png"></td><td>Mossy Cobblestone</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Stone.png"></td><td>Stone</td><td>3s</td><td>Used as decoration.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Desert_Cobblestone.png"></td><td>Desert Cobblestone</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Desert_stone.png"></td><td>Desert Stone</td><td>3s</td><td>Used as decoration.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Clay_Lump.png"></td><td>Clay Lump</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Clay_Brick.png"></td><td>Clay Brick</td><td>3s</td><td>Used to craft bricks.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Copper_lump.png"></td><td>Copper Lump</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Copper_Ingot.png"></td><td>Copper Ingot</td><td>3s</td><td>Can be combined with a steel ingot to make a bronze ingot.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Gold_lump.png"></td><td>Gold Lump</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Gold_ingot.png"></td><td>Gold Ingot</td><td>3s</td><td>Used for crafting Gold Block and Skeleton Key.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/Skeleton_Key.png"></td><td>Skeleton Key</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Gold_ingot.png"></td><td>Gold Ingot</td><td>5s</td><td>Used for crafting Gold Block and Skeleton Key.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Iron_lump.png"></td><td>Iron Lump</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Steel_Ingot.png"></td><td>Steel Ingot</td><td>3s</td><td>Used for crafting several items.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Steel_bottle.png"></td><td>Heavy Steel Bottle</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Steel_Ingot.png"></td><td>Steel Ingot</td><td>3s</td><td>Used for crafting several items.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Group_sand.png"></td><td>Sand/Desert sand</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Glass.png"></td><td>Glass</td><td>3s</td><td>Used as decoration or a building material.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Pile_of_Glass_Fragments.png"></td><td>Pile of Glass Fragments</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Glass.png"></td><td>Glass</td><td>3s</td><td>Used as decoration or a building material.</td>
-  </tr>
-  <tr>
-    <td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Obsidian_shard.png"></td><td>Obsidian Shard</td><td><img src="https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Obsidian_glass.png"></td><td>Obsidian Glass</td><td>3s</td><td>Used as decoration or a building material.</td>
-  </tr>
-</table>
-
+|  | Input |  | Output | Smelting time | Description |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Flour.png) | Flour | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Bread.png) | Bread | 15s | Can be eaten to restore health. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Cobblestone.png) | Cobblestone | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Stone.png) | Stone | 3s | Used as decoration. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Mossy_Cobblestone.png) | Mossy Cobblestone | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Stone.png) | Stone | 3s | Used as decoration. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Desert_Cobblestone.png) | Desert Cobblestone | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Desert_stone.png) | Desert Stone | 3s | Used as decoration. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Clay_Lump.png) | Clay Lump | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Clay_Brick.png) | Clay Brick | 3s | Used to craft bricks. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Copper_lump.png) | Copper Lump | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Copper_Ingot.png) | Copper Ingot | 3s | Can be combined with a steel ingot to make a bronze ingot. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Gold_lump.png) | Gold Lump | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Gold_ingot.png) | Gold Ingot | 3s | Used for crafting Gold Block and Skeleton Key. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Skeleton_Key.png) | Skeleton Key | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Gold_ingot.png) | Gold Ingot | 5s | Used for crafting Gold Block and Skeleton Key. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Iron_lump.png) | Iron Lump | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Steel_Ingot.png) | Steel Ingot | 3s | Used for crafting several items. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Steel_bottle.png) | Heavy Steel Bottle | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Steel_Ingot.png) | Steel Ingot | 3s | Used for crafting several items. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Group_sand.png) | Sand/Desert sand | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Glass.png) | Glass | 3s | Used as decoration or a building material. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Pile_of_Glass_Fragments.png) | Pile of Glass Fragments | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Glass.png) | Glass | 3s | Used as decoration or a building material. |
+| ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Obsidian_shard.png) | Obsidian Shard | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Obsidian_glass.png) | Obsidian Glass | 3s | Used as decoration or a building material. |
+  
 And many more…
 
 ## Chat
@@ -241,7 +174,7 @@ The in-game chat functionality allows players to communicate with each other wit
 
 ### Sending messages
 
-First of all, before you can chat anything at all, you require the “shout” privilege. Don’t worry, most servers give you this privilege by default.
+First of all, before you can chat anything at all, you require the "shout" privilege. Don't worry, most servers give you this privilege by default.
 
 You can chat either by opening the chat window or the console which can be opened with the keys T or F10, respectively (assuming you use the default key bindings). Use the chat window or the console to enter a chat message. There are two kinds of chat messages, public ones and private ones.
 
@@ -251,13 +184,13 @@ A public message is a message which is visible to all connected players.
 
 **Ordinary public messages**
 
-Your chat message is a normal public message if it doesn’t begin with a “/”. It appears like this in the chat log:
+Your chat message is a normal public message if it doesn't begin with a "/". It appears like this in the chat log:
 
 ```
 <player> message
 ```
 
-Example: If you enter “Hello, how are you?” as MrCerealGuy, then this will appear in the chat log:
+Example: If you enter "Hello, how are you?" as MrCerealGuy, then this will appear in the chat log:
 
 ```
 <MrCerealGuy> Hello, how are you?
@@ -271,13 +204,13 @@ This function is more like a gimmick than anything else. A /me message is a spec
 /me <message>
 ```
 
-Replace “\<message\>” with the actual message. You will get a message in the chat log which looks like this:
+Replace "\<message\>" with the actual message. You will get a message in the chat log which looks like this:
 
 ```
 * <player> <message>
 ```
 
-Example: Assume you want to say that you think that Stonecraft is awesome, in the third person. If you enter “/me thinks Stonecraft is awesome.”, you get:
+Example: Assume you want to say that you think that Stonecraft is awesome, in the third person. If you enter "/me thinks Stonecraft is awesome.", you get:
 
 ```
 * MrCerealGuy thinks Stonecraft is awesome.
@@ -287,15 +220,15 @@ Example: Assume you want to say that you think that Stonecraft is awesome, in th
 
 A private message is a chat message which appears only on the chat logs of the sender and a chosen receiver of the message.
 
-You can send a private message (PM) to someone by using the “/msg” server command. Say something in the form of:
+You can send a private message (PM) to someone by using the "/msg" server command. Say something in the form of:
 
 ```
 /msg <player> <message>
 ```
 
-Replace “\<message\>” by your actual message and “\<player\>” by the name of the player you want to send the message to. The message won’t be publicly visible in the chatlog and only appears to you and the other player. Be aware that the messages are not encrypted, so do not transfer really sensitive information using the private message feature.
+Replace "\<message\>" by your actual message and "\<player\>" by the name of the player you want to send the message to. The message won't be publicly visible in the chatlog and only appears to you and the other player. Be aware that the messages are not encrypted, so do not transfer really sensitive information using the private message feature.
 
-Example: If your name is “MrCerealGuy” and you entered “/msg MrFr33maN I want to show you my hidden chest.”, then this will appear in the chat log of MrFr33maN:
+Example: If your name is "MrCerealGuy" and you entered "/msg MrFr33maN I want to show you my hidden chest.", then this will appear in the chat log of MrFr33maN:
 
 ```
 PM from MrCerealGuy: I want to show you my hidden chest.
@@ -368,15 +301,15 @@ You don't need these controls to play, but in special situations these controls 
 
 ## Server commands
 
-Server commands are special commands to the server that can be entered by any player via the chat to cause the server to do something. There are a few commands which can be issued by everyone, but some commands only work if you have certain privileges granted on the server. Use _“/privs”_ to see your own privileges. If not noted otherwise, the commands in this article are assumed to require no privileges.
+Server commands are special commands to the server that can be entered by any player via the chat to cause the server to do something. There are a few commands which can be issued by everyone, but some commands only work if you have certain privileges granted on the server. Use _"/privs"_ to see your own privileges. If not noted otherwise, the commands in this article are assumed to require no privileges.
 
 ### Issuing a command
 
-To issue a command, simply type it like a chat message or use the console. Alternatively, you can just press the “/” key (only in default controls) which simply opens a chat window where the “/” has already been typed for you and then type the command right away. The command itself will not appear in the chat. Since every command starts with “/”, this means that ordinary chat messages can’t start with “/”; they will be interpreted as a command instead, even if such a command does not exist. You can tell whether or not a command was successful by the server’s response. If you see something _“-!- Invalid command: /blargh”_ in the chat, you probably misspelled something. The most commands will cause the server to write you something else on the chat log for you, if successful.
+To issue a command, simply type it like a chat message or use the console. Alternatively, you can just press the "/" key (only in default controls) which simply opens a chat window where the "/" has already been typed for you and then type the command right away. The command itself will not appear in the chat. Since every command starts with "/", this means that ordinary chat messages can't start with "/"; they will be interpreted as a command instead, even if such a command does not exist. You can tell whether or not a command was successful by the server's response. If you see something _"-!- Invalid command: /blargh"_ in the chat, you probably misspelled something. The most commands will cause the server to write you something else on the chat log for you, if successful.
 
 ### General syntax
 
-All commands start with “/”. After that, one word follows which is itself followed by some or none arguments. You’ll find the exact syntax in the command reference. In the following command reference, text enclosed in \<\> is a placeholder for an actual value. Anything written in [] can be omitted.
+All commands start with "/". After that, one word follows which is itself followed by some or none arguments. You"ll find the exact syntax in the command reference. In the following command reference, text enclosed in \<\> is a placeholder for an actual value. Anything written in [] can be omitted.
 
 ### Command reference of built-in commands
 
@@ -397,40 +330,40 @@ Show short documentation of server commands and privileges; it will appear in th
 
 **Chat**
 
-These commands require the “shout” privilege to work.
+These commands require the "shout" privilege to work.
 
   * **/msg \<player\> \<message\>** - Send a private message \<message\> to \<player\>
-  * **/me \<action\>** - Makes a text in the format “* \<your name\> \<action\>” appear in the chat log. E.g. “/me eats pizza.” leads to “* Alfred eats pizza.” (if your name is “Alfred”)
+  * **/me \<action\>** - Makes a text in the format "* \<your name\> \<action\>" appear in the chat log. E.g. "/me eats pizza." leads to "* Alfred eats pizza." (if your name is "Alfred")
 
 **Items**
 
 For the /give and /giveme commands, a negative count will count down from 65536. This means for example that giving -1 of an itemstring will give 65535 items of that itemstring, which is also the hard size limit of a stack.
 
-  * **/giveme \<itemstring\> [\<count\>]** - Give certain item \<count\> times (default: 1) to yourself. For a list of items to use this with, see the Itemstrings page. Requires the “give” privilege
-  * **/give \<player\> \<itemstring\> [\<count\>]** - Give certain item \<count\> times (default: 1) to the player. Requires the “give” privilege
+  * **/giveme \<itemstring\> [\<count\>]** - Give certain item \<count\> times (default: 1) to yourself. For a list of items to use this with, see the Itemstrings page. Requires the "give" privilege
+  * **/give \<player\> \<itemstring\> [\<count\>]** - Give certain item \<count\> times (default: 1) to the player. Requires the "give" privilege
   * **/pulverize** - Destroys the wielded item. Can be used by any player
 
 **Teleportation**
 
-Teleportation is the immediate displacement of any player to a given position. All of the following commands require the “teleport” privilege
+Teleportation is the immediate displacement of any player to a given position. All of the following commands require the "teleport" privilege
 
   * **/teleport \<x\>,\<y\>,\<z\>** - Teleports yourself to given coordinates
   * **/teleport \<target_player\>** - Teleports yourself to the player with the name \<target_player\>
-  * **/teleport \<player\> \<x\>,\<y\>,\<z\>** - Teleports \<player\> to given coordinates. Also requires the “bring” privilege
-  * **/teleport \<player1\> \<player2\>** - Teleports \<player1\> to \<player2\>. Also requires the “bring” privilege
+  * **/teleport \<player\> \<x\>,\<y\>,\<z\>** - Teleports \<player\> to given coordinates. Also requires the "bring" privilege
+  * **/teleport \<player1\> \<player2\>** - Teleports \<player1\> to \<player2\>. Also requires the "bring" privilege
 
 **Moderation**
 
 **Password manipulation**
 
-These commands allow to set and reset the passwords of any player and require the “password” privilege to work.
+These commands allow to set and reset the passwords of any player and require the "password" privilege to work.
 
   * **/setpassword \<player\> \<password\>** - Sets password of \<player\> to \<password\>
   * **/clearpassword \<player\>** - Makes password of \<player\> empty
  
 **Privilege manipulation**
 
-All these commands require you to have the “privs” (to manipulate all privileges) or “basic_privs” (to manipulate “interact” and “shout” privileges) privilege.
+All these commands require you to have the "privs" (to manipulate all privileges) or "basic_privs" (to manipulate "interact" and "shout" privileges) privilege.
 
   * **/grant \<player\> \<privilege\>** - Gives the \<privilege\> to \<player\>
   * **/grant \<player\> all** - Give all available privileges to \<player\>
@@ -441,9 +374,9 @@ All these commands require you to have the “privs” (to manipulate all privil
 
 **Excluding players from server**
 
-These commands allow the user to kick, ban and unban players. Kicking a player means to remove a connected player from the server. This requires the “kick” privilege. Banning a player prevents him/her to connect to the server again. The player does not need to be connected at this time. Unbanning means to remove a ban from a player, allowing him/her to connect to the server again. The ban and unban commands require the “ban” privilege.
+These commands allow the user to kick, ban and unban players. Kicking a player means to remove a connected player from the server. This requires the "kick" privilege. Banning a player prevents him/her to connect to the server again. The player does not need to be connected at this time. Unbanning means to remove a ban from a player, allowing him/her to connect to the server again. The ban and unban commands require the "ban" privilege.
 
-  * **/kick \<player name\> [\<reason\>]** – Kicks the player with the name \<player name\>. Optionally a \<reason\> can be provided in text-form. This text is also shown to the kicked player.
+  * **/kick \<player name\> [\<reason\>]** - Kicks the player with the name \<player name\>. Optionally a \<reason\> can be provided in text-form. This text is also shown to the kicked player.
   * **/ban** - show list of banned players
   * **/ban \<player name\>** - Ban IP of player
   * **/unban \<player name\>** - Remove ban of player with the specified name
@@ -455,21 +388,21 @@ These commands allow the user to kick, ban and unban players. Kicking a player m
 Request some information from the server; the answer from the server will also be written into the chatlog.
 
   * **/admin** - Player name of the administrator / server operator of the server you're connected to.
-  * **/status** - Server’s Stonecraft version, time the server is running in seconds (called “uptime”), list of connected   * players and the message of the day (if it exists).
+  * **/status** - Server's Stonecraft version, time the server is running in seconds (called "uptime"), list of connected   * players and the message of the day (if it exists).
   * **/mods** - List of mods installed on the server.
   * **/days** - Current game day (counting starts at 0)
   * **/time** - Current game time (24h clock)
 
 **World manipulation**
 
-  * **/time \<hours\>:\<minutes\>** - Sets the time of day in the 24-hour format (0:00-23:59). Requires the “settime” privilege
-  * **/time \<time_of_day\>** - Sets the time of day (tod) (number between 0 and 24000). 0 tod and 24000 tod are midnight, 12000 tod is noon, 18600 tod is sunset, 4750 tod is sunrise. (time of day = hour * 1000). Requires the “settime” privilege
-  * **/set -n time_speed \<speed\>** - Sets the speed of day/night cycle where \<speed\> is the time speed (read as “\<speed\> times faster than in real life”). 72 is the default, which means a day-night cycle lasts 20 minutes by default. Requires the “server” privilege
-  * **/spawnentity \<entity\> [\<X\>,\<Y\>,\<Z\>]** - Spawns an entity of type \<entity\> (see List of entity names) near your position or at the X,Y,Z coordinates, if specified. Requires “give” and “interact” privileges
+  * **/time \<hours\>:\<minutes\>** - Sets the time of day in the 24-hour format (0:00-23:59). Requires the "settime" privilege
+  * **/time \<time_of_day\>** - Sets the time of day (tod) (number between 0 and 24000). 0 tod and 24000 tod are midnight, 12000 tod is noon, 18600 tod is sunset, 4750 tod is sunrise. (time of day = hour * 1000). Requires the "settime" privilege
+  * **/set -n time_speed \<speed\>** - Sets the speed of day/night cycle where \<speed\> is the time speed (read as "\<speed\> times faster than in real life"). 72 is the default, which means a day-night cycle lasts 20 minutes by default. Requires the "server" privilege
+  * **/spawnentity \<entity\> [\<X\>,\<Y\>,\<Z\>]** - Spawns an entity of type \<entity\> (see List of entity names) near your position or at the X,Y,Z coordinates, if specified. Requires "give" and "interact" privileges
 
 **Server maintenance**
 
-All of these commands require the “server” privilege.
+All of these commands require the "server" privilege.
 
   * **/shutdown** - Shuts down the server
   * **/set \<variable\>** - Shows the value of the given server \<variable\>
@@ -482,7 +415,7 @@ All of these commands require the “server” privilege.
 
 **Rollback**
 
-Allows to use Rollback. Requires the “rollback” privilege.
+Allows to use Rollback. Requires the "rollback" privilege.
 
   * **/rollback_check [\<range\>] [\<seconds\>]** - Checks who has last touched a node or near it, max. \<seconds\> ago (default \<range\>=0, default \<seconds\>=86400, which equals 24 hours in real time).
   * **/rollback \<player name\> [\<seconds\>]** - Reverts actions of a player; default for \<seconds\> is 60
@@ -490,7 +423,7 @@ Allows to use Rollback. Requires the “rollback” privilege.
 
 ## Privileges
 
-Every player has a set of privileges, which differ from server to server. Roughly spoken, one’s privileges determine what one is able to do and what not. Each privilege has a name (the meaning is described below). Privileges can be granted and revoked from other players by any player who has the privilege called _“privs”_. On a multiplayer server with a default configuration, new players start with the privileges called “interact, shout” and “zoom”. To view one’s own privileges, one can issue the server command _“/privs”_.
+Every player has a set of privileges, which differ from server to server. Roughly spoken, one's privileges determine what one is able to do and what not. Each privilege has a name (the meaning is described below). Privileges can be granted and revoked from other players by any player who has the privilege called _"privs"_. On a multiplayer server with a default configuration, new players start with the privileges called "interact, shout" and "zoom". To view one's own privileges, one can issue the server command _"/privs"_.
 
 ### Built-in privileges
 
@@ -502,17 +435,17 @@ gameplay-related:
   * **bring** - in combination with teleport, can use the /teleport command to teleport any player to certain coordinates or to yet another player
   * **fast** - allows the player to activate fast mode
   * **fly** - allows the player to activate fly mode
-  * **noclip** - allows the player to activate “noclip” mode, which allows them to fly through walls
+  * **noclip** - allows the player to activate "noclip" mode, which allows them to fly through walls
 
 chat-related:
   * **shout** - can chat with other people
 
-world–manipulation-related:
+world-manipulation-related:
   * **settime** - can set time of day using /time
 
 moderation-related:
   * **privs** - can set any privileges of players using /grant and /revoke
-  * **basic_privs** - can set “interact” and “shout” privileges using /grant and /revoke
+  * **basic_privs** - can set "interact" and "shout" privileges using /grant and /revoke
   * **kick** - can kick players with /kick
   * **ban** - can ban/unban IPs and names using /ban and /unban
   * **rollback** - can use the rollback functionality
@@ -528,11 +461,11 @@ Mods may make additional privileges available on the server. Issue the server co
 
 ### Server configuration
 
-Using the server’s configuration files, a lot of privilege-related stuff can be manipulated.
+Using the server's configuration files, a lot of privilege-related stuff can be manipulated.
 
 There is an option in the configuration file for setting the default privileges for new players. _default_privs = interact, shout, zoom_
 
-The player having the name in the _“name” field_ of the configuration has all the privileges.
+The player having the name in the _"name" field_ of the configuration has all the privileges.
 Privileges are stored in the _auth.txt_ file. The format of every line in that file is _name:hashed_password:privs_. A real example: _mrcerealguy:CcCUjNUDVJxmXmTHj+7WKHvA9Ds:interact,shout,zoom_
 
 The _auth.txt_ file is written periodically and at shutdown, so you should edit it only when the server is not running.
@@ -579,7 +512,7 @@ How to import a schematic file:
 1. Open a terminal.
 2. Type in _YOUR/STONECRAFT/DIRECTORY/bin/stonecraftserver_ or just drop the stonecraftserver executable (located in _/Stonecraft/bin/_) into the terminal **(PLEASE READ THE NOTES BELOW!)**
   * If you want to specify a specific game ID, the game ID choices are located in _/Stonecraft/games/_. Add in _--gameid thegameid_ to the end of the command.
-  * If you get the error “Multiple worlds are available.”, the world choices are located in _/Stonecraft/worlds/_. Add in _--worldname theWorld_ to the end of the command.
+  * If you get the error "Multiple worlds are available.", the world choices are located in _/Stonecraft/worlds/_. Add in _--worldname theWorld_ to the end of the command.
 3. If your server crashes, then look at the debug.txt in _/Stonecraft/bin/_
 4. Enjoy running a Stonecraft server!
 
@@ -596,9 +529,9 @@ done
 
 ### Windows
 
-1. Open command prompt by going in the _/Stonecraft/bin/_ folder, hold Shift, do a right click on _bin_ and click “Open command window here”.
+1. Open command prompt by going in the _/Stonecraft/bin/_ folder, hold Shift, do a right click on _bin_ and click "Open command window here".
 2. Type this: _stonecraft.exe --server_.
-  * If you get the error “Multiple worlds are available.”, use _stonecraft.exe --server --worldname world_name_ instead, where world_name is the name of the world.
+  * If you get the error "Multiple worlds are available.", use _stonecraft.exe --server --worldname world_name_ instead, where world_name is the name of the world.
 3. If your server crashes, then look at the debug.txt in _/Stonecraft/bin/_
 4. Enjoy running a Stonecraft server!
 
