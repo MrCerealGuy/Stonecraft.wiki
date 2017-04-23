@@ -543,3 +543,15 @@ If you don't like to start the crashed server, simply start the server out of a 
 stonecraft.exe --server --worldname world_name
 goto crash
 ```
+# Modding Stonecraft
+
+If you wish to make your own mod for Stonecraft, I recommend to learn how the engine works and to become familiar with the Lua API. The following links can be useful:
+
+1. Learn structure of the **Minetest engine**
+http://dev.minetest.net/Main_Page
+
+2. Learn the **Lua programming language**
+https://www.lua.org/pil/contents.html
+
+3. Learn the **Lua Mod API**
+http://rubenwardy.com/minetest_modding_book/
