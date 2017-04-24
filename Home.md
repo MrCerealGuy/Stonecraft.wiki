@@ -589,6 +589,14 @@ https://www.lua.org/pil/contents.html
 3. Learn the **Lua Mod API**
 http://rubenwardy.com/minetest_modding_book/
 
-## Install mods
+## Installing mods
+
+The mods are installed globally and enabled per world.
+
+The common place to install them is _YOUR/STONECRAFT/DIRECTORY/mods/_. After extracting the mod there you need to enable it for your world. This can either be done in the GUI by clicking on "Configure" in the world selection, or by adding _load_mod_<modname> = true_ in the _world.mt_ file in the world directory.
+
+Note that newly installed mods are disabled for all worlds by default, so you explicitly need to enable them.
+
+If you want to use a mod only in specified world, then you have to extract your mod in _YOUR/STONECRAFT/DIRECTORY/worlds/YOUR-WORLD/worldmods/_.
 
 ## Texture packs
