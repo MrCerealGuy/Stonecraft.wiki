@@ -527,19 +527,19 @@ until ./stonecraftserver --worldname ../worlds/<YOUR-WORLD>; do
 done
 ```
 
-You have to make the script executable with command
+You have to make the script executable with the command
 
 ```
 chmod +x start-stonecraft.sh
 ```
 
-To run the server, just run the script in a terminal with
+To run the server, just execute the script in a terminal with
 
 ```
 ./start-stonecraft.sh
 ```
 
-Tipp: Add the start script to your /etc/rc.local file, to run Stonecraft automatically if your system is rebooting.
+Tipp: Add the start script to your /etc/rc.local file to run Stonecraft automatically if your system is rebooting.
 
 ```
 #!/bin/sh -e
