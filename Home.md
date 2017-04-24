@@ -605,4 +605,10 @@ Note that newly installed mods are disabled for all worlds by default, so you ex
 
 If you want to use a mod only in a specified world, then you have to extract your mod in _YOUR/STONECRAFT/DIRECTORY/worlds/YOUR-WORLD/worldmods/_.
 
-## Texture packs
+## Installing texture packs
+
+You will find a folder called _textures_ in your Stonecraft base folder. Place the texture pack there. Start Stonecraft and select a new style in the _textures tab_.
+
+### Server texture pack
+
+If you create a server and want that the texture pack works not only for you, change the texture pack name to _server_.
