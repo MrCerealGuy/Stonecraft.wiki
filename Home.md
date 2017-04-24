@@ -516,7 +516,7 @@ How to import a schematic file:
 3. If your server crashes, then look at the debug.txt in _/Stonecraft/bin/_
 4. Enjoy running a Stonecraft server!
 
-For easy use you can create an file named stonecraftserver.sh, add the lines below and put it in your _/Stonecraft/bin/_ folder. To run the server, just run the file in a terminal.
+For easy use you can create an file named start-stonecraft.sh, add the lines below and put it in your _/Stonecraft/bin/_ folder. To run the server, just run the file in a terminal.
 
 ```
 #!/bin/bash -e
@@ -525,6 +525,26 @@ until ./stonecraftserver --worldname ../worlds/<YOUR-WORLD>; do
     echo "Server 'stonecraftserver' crashed with exit code $?. Respawning.." >&2
     sleep 1
 done
+```
+Tipp: Add the start script to your /etc/rc.local file, to run Stonecraft automatically if your system is rebooting.
+
+```
+#!/bin/sh -e
+#
+# rc.local
+#
+# This script is executed at the end of each multiuser runlevel.
+# Make sure that the script will "exit 0" on success or any other
+# value on error.
+#
+# In order to enable or disable this script just change the execution
+# bits.
+#
+# By default this script does nothing.
+
+YOUR/STONECRAFT/DIRECTORY/bin/start-stonecraft.sh
+
+exit 0
 ```
 
 ### Windows
