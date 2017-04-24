@@ -588,3 +588,7 @@ https://www.lua.org/pil/contents.html
 
 3. Learn the **Lua Mod API**
 http://rubenwardy.com/minetest_modding_book/
+
+## Install mods
+
+## Texture packs
