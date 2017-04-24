@@ -547,7 +547,7 @@ goto crash
 
 If you wish to make your own mod for Stonecraft, I recommend to learn how the engine works and to become familiar with the Lua API. The following links can be useful:
 
-1. Learn structure of the **Minetest engine**
+1. Learn the structure of the **Minetest engine**
 http://dev.minetest.net/Main_Page
 
 2. Learn the **Lua programming language**
