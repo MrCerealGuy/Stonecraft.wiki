@@ -591,7 +591,7 @@ http://rubenwardy.com/minetest_modding_book/
 
 ## Installing mods
 
-The mods are installed globally and enabled per world.
+You can get mods from the [Minetest community](http://www.minetest.net/customize/), I can give no warranties that they work with Stonecraft. The mods are installed globally and enabled per world.
 
 The common place to install them is _&lt;YOUR/STONECRAFT/DIRECTORY&gt;/mods/_. After extracting the mod there you need to enable it for your world. This can either be done in the GUI by clicking on "Configure" in the world selection, or by adding 
 
