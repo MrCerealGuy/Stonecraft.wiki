@@ -8,6 +8,8 @@ Like in other block sandbox games, you can build and destroy blocks everywhere i
 
 Stonecraft is open-source and free, released under the GNU Lesser General Public License (LGPL).
 
+**Table of contents**
+
 1. [First steps](#first-steps)
     1. [Creating a world](#creating-a-world)
     2. [Basic Controls](#basic-controls)
@@ -17,6 +19,38 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
         3. [Exchanging](#exchanging)
         4. [Throwing away](#throwing-away)
         5. [Automatic transfer](#automatic-transfer)
+2. [Crafting](#crafting)
+    1. [Crafting grid and output slot](#crafting-grid-and-output-slot)
+    2. [Shaped and shapeless recipes](#shaped-and-shapeless-recipes)
+    3. [Example recipes](#example-recipes)
+        1. [Shapeless recipes](#shapeless-recipes)
+        2. [Shaped recipes](#shaped-recipes)
+    4. [Smelting](#smelting)
+        1. [Fuel](#fuel)
+        2. [Recipeshttps](#recipes)
+3. [Chat](#chat)
+    1. [Sending messages](#sending-messages)
+4. [Experienced players](#experienced-players)
+    1. [Area protection](#area-protection)
+    2. [Teleporters](#teleporters)
+    3. [Special Controls](#special-controls)
+    4. [Server commands](#server-commands)
+        1. [Issuing a commands](#issuing-a-command)
+        2. [General syntax](#general-syntax)
+        3. [Command reference of built-in commands](#command-reference-of-built-in-commands)
+    5. [Privilegs](#privileges)
+        1. [Built-in privileges](#built-in-privileges)
+        2. [Privileges from mods](#privileges-from-mods)
+        3. [Server configuration](#server-configuration)
+    6. [Create and import a schematic file (.mts)](#create-and-import-a-schematic-file-mts)
+5. [Setting up a server](#setting-up-a-server)
+    1. [Running a Server](#running-a-server)
+        1. [Linux](#linux)
+        2. [Windows](#windows)
+6. [Modding Stonecraft](#modding-stonecraft)
+    1. [Installing mods](#installing-mods)
+    2. [Installing texture packs](#installing-texture-packs)
+        1. [Server texture pack](#server-texture-pack)
 
 # First steps
 
