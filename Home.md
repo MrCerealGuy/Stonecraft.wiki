@@ -168,11 +168,11 @@ And many more…
   
 And many more…
 
-## Chat
+# Chat
 
 The in-game chat functionality allows players to communicate with each other with short text messages inside a server.
 
-### Sending messages
+## Sending messages
 
 First of all, before you can chat anything at all, you require the "shout" privilege. Don't worry, most servers give you this privilege by default.
 
