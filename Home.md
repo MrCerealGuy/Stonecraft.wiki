@@ -10,6 +10,13 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
 
 1. [First steps](#first-steps)
     1. [Creating a world](#creating-a-world)
+    2. [Basic Controls](#basic-controls)
+    3. [Using blocks/items](#using-blocksitems)
+        1. [Taking](#taking)
+        2. [Dropping](#dropping)
+        3. [Exchanging](#exchanging)
+        4. [Throwing away](#throwing-away)
+        5. [Automatic transfer](#automatic-transfer)
 
 # First steps
 
