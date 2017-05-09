@@ -9,7 +9,7 @@ Like in other block sandbox games, you can build and destroy blocks everywhere i
 Stonecraft is open-source and free, released under the GNU Lesser General Public License (LGPL).
 
 1. [First steps](#first-steps)
-⋅⋅1 [Creating a world](#creating-a-world)
+* [Creating a world](#creating-a-world)
 
 # First steps
 
