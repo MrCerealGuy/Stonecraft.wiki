@@ -222,9 +222,9 @@ And many more…
 
 The mod also gives you many new objects, tools and special powerful weapons to defend yourself from the monsters.
 
-|  | Description | Health/Armor/Damage | Drops |
+| Mob | Description | Health/Armor/Damage | Drops |
 | ------------- | ------------- | ------------- | ------------- |
-| Black Widow<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/120px-Nssm_black_widow.png) | A black widow is a hostile medium sized spider with a big abdomen. They attack with small but powerful chelicerae. | 10/-/1½ | Life Energy<br>Spider Leg<br>Web |
+| Black Widow<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/120px-Nssm_black_widow.png) | A black widow is a hostile medium sized spider with a big abdomen. They attack with small but powerful chelicerae. | 10![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Armor.png)/1½![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png) | Life Energy<br>Spider Leg<br>Web |
 | Stone Bloco<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/120px-Nssm_Stone_bloco.png) | A Bloco is a hostile mob made of stone with a little head, short arms and legs. Bloco Is a little clumsy in walking and he chases his enemies rolling like a ball, a cubic ball obviously!<br><br>He is a true Rolling Stones fan. | 7½/4/1 | 	Life Energy<br>Stone |
 | Crab<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/120px-Nssm_crab.png) | Crab is a hostile mob that lives on the beach and they don't float in water, they prefer walking on the sand pinching their enemies with their powerful chelas. Crabs have two possible colors of their carapace, red and light orange. | 17/-/1½ | Life Energy (2)<br>Surimi (1)<br>Crab Chela (1) |
 | Crocodile<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/108px-Nssm_crocodile.png) | A Crocodile is a hostile mob. | 10/1/1½ | Life Energy<br>Crocodile Tail |
@@ -262,6 +262,7 @@ The mod also gives you many new objects, tools and special powerful weapons to d
 | Morlu<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/120px-Morlu_nssm.png) | Dont let it get to close to you or else it will steal your precious equipped armor. You can get your armor back by slaying Morlu.<br><br>With the Lustful Soul Fragment it is possible to craft strong Morlu armor and Cage Bomb | 28/5/4 | Life Energy<br>Wrathful Soul Fragment |
 | Morvy<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/120px-Morvy_nssm.png) | A Morvy is a hostile mob that likes summoning. | 19½/4/2 | Life Energy<br>Envious Soul Fragment |
 | Morwa<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/120px-Morwa_nssm.png) | A Morwa is a hostile mob that can either range you from afar or smash you when your close enough. | 28/5/4 | Life Energy<br>Wrathful Soul Fragment |
+
 
 # Chat
 
