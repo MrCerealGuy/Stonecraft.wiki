@@ -29,7 +29,7 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
         1. [Fuel](#fuel)
         2. [Recipeshttps](#recipes)
 3. [Mobs](#mobs)
-    1. [Creatures](#creatures)
+    1. [Simple mobs](#simple-mobs)
     2. [Not So Simple Mobs](#not-so-simple-mobs)
 4. [Chat](#chat)
     1. [Sending messages](#sending-messages)
@@ -217,7 +217,7 @@ And many more…
 
 # Mobs
 
-## Creatures
+## Simple mobs
 
 A few simple creatures in Stonecraft, not all are bad.
 
