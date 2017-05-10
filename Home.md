@@ -29,7 +29,8 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
         1. [Fuel](#fuel)
         2. [Recipeshttps](#recipes)
 3. [Mobs](#mobs)
-    1. [Not So Simple Mobs](#not-so-simple-mobs)
+    1. [Creatures](#creatures)
+    2. [Not So Simple Mobs](#not-so-simple-mobs)
 4. [Chat](#chat)
     1. [Sending messages](#sending-messages)
 5. [Experienced players](#experienced-players)
@@ -216,11 +217,21 @@ And many more…
 
 # Mobs
 
+## Creatures
+
+| Mob | Description | Health/Armor/Damage | Drops |
+| ------------- | ------------- | ------------- | ------------- |
+| Zombie<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/90px-CME_Zombie.png) | Zombies can spawn at every time of day in the world as long there is not too much light. So you will find some in caves, dark forests and of cause a lot at night. If they notice you they will attack. Zombies have 20 HP (like players) and drop sometimes rotten flesh on death. On day Zombies die because of the sunlight. | 20![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Armor.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png) | Rotten flesh |
+| Ghost<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/118px-CME_Ghost.png) | Ghosts only spawn at night-time and they don't spawn underground. They are flying in the world and attack you aswell if they notice you. Ghosts have 15 HP and don't drop any items atm (might be changed in future).They can't harm you in your house. If it becomes day Ghosts will take damage by the sunlight, so they will die after a while. | 15![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Armor.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png) | - |
+| Sheep<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/111px-CME_Sheep.png) | Sheep spawn only at day-time and are friendly mobs. They remain around 5 minutes in the world unless they are tamed with 5 wheat (rightclick). There are four different wool colors: white, grey, brown and black. If there is grass (dirt with grass) they eat the grass and make new wool that way. Sheep have 8 HP and drop 1-2 wool when punched or sheared with shears. They need to eat grass until they can give wool again. | 8![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Armor.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png) | 1-2 wool |
+| Chicken<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/120px-CME_Chicken.png) | Chicken are friendly and spawn only at day-time too. They drop randomly eggs and remain 5 minutes. Currently you can't tame or breed them. They drop chicken meat and feather(s) on death. Eggs can be thrown to spawn (rarely) new chicken, or cooked in furnace to gain fried eggs, which are eatable. | -![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Armor.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png) | Chicken meat<br>Feather(s) |
+| Oerrki<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/62px-CME_Oerki1.png) | Oerrki spawn only at night on stone or dirt like blocks. They attack players and make more damage than Zombies or Ghosts. Daylight can't harm them. | -![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Armor.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png) | - |
+
 ## Not So Simple Mobs
 
 **Not So Simple Mobs** are more complex mobs, for the purpose of increasing the difficulty of playing. There are more than 50 different mobs. They are divided in groups, each one who lives in a different biome.
 
-The mod also gives you many new objects, tools and special powerful weapons to defend yourself from the monsters.
+They all drop life energies. With life energies you can craft tools and special powerful weapons to defend yourself from the monsters.
 
 | Mob | Description | Health/Armor/Damage | Drops |
 | ------------- | ------------- | ------------- | ------------- |
