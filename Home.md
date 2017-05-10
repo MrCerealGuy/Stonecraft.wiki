@@ -219,6 +219,8 @@ And many more…
 
 ## Creatures
 
+A few simple creatures in Stonecraft, not all are bad.
+
 | Mob | Description | Health/Armor/Damage | Drops |
 | ------------- | ------------- | ------------- | ------------- |
 | Zombie<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/90px-CME_Zombie.png) | Zombies can spawn at every time of day in the world as long there is not too much light. So you will find some in caves, dark forests and of cause a lot at night. If they notice you they will attack. Zombies have 20 HP (like players) and drop sometimes rotten flesh on death. On day Zombies die because of the sunlight. | 20![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Armor.png)/-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/16px-Heart.png) | Rotten flesh |
@@ -229,7 +231,7 @@ And many more…
 
 ## Not So Simple Mobs
 
-**Not So Simple Mobs** are more complex mobs, for the purpose of increasing the difficulty of playing. There are more than 50 different mobs. They are divided in groups, each one who lives in a different biome.
+**Not So Simple Mobs** are more complex mobs in Stonecraft, for the purpose of increasing the difficulty of playing. There are more than 50 different mobs. They are divided in groups, each one who lives in a different biome.
 
 They all drop life energies. With life energies you can craft tools and special powerful weapons to defend yourself from the monsters.
 
