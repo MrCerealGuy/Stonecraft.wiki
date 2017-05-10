@@ -28,9 +28,11 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
     4. [Smelting](#smelting)
         1. [Fuel](#fuel)
         2. [Recipeshttps](#recipes)
-3. [Chat](#chat)
+3. [Mobs](#mobs)
+    1. [Not So Simple Mobs](#not-so-simple-mobs)
+4. [Chat](#chat)
     1. [Sending messages](#sending-messages)
-4. [Experienced players](#experienced-players)
+5. [Experienced players](#experienced-players)
     1. [Area protection](#area-protection)
     2. [Teleporters](#teleporters)
     3. [Special Controls](#special-controls)
@@ -43,11 +45,11 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
         2. [Privileges from mods](#privileges-from-mods)
         3. [Server configuration](#server-configuration)
     6. [Create and import a schematic file (.mts)](#create-and-import-a-schematic-file-mts)
-5. [Setting up a server](#setting-up-a-server)
+6. [Setting up a server](#setting-up-a-server)
     1. [Running a Server](#running-a-server)
         1. [Linux](#linux)
         2. [Windows](#windows)
-6. [Modding Stonecraft](#modding-stonecraft)
+7. [Modding Stonecraft](#modding-stonecraft)
     1. [Installing mods](#installing-mods)
     2. [Installing texture packs](#installing-texture-packs)
         1. [Server texture pack](#server-texture-pack)
@@ -211,6 +213,19 @@ And many more…
 | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Obsidian_shard.png) | Obsidian Shard | ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/48px-Obsidian_glass.png) | Obsidian Glass | 3s | Used as decoration or a building material. |
   
 And many more…
+
+# Mobs
+
+## Not So Simple Mobs
+
+**Not So Simple Mobs** are more complex mobs, for the purpose of increasing the difficulty of playing. There are more than 50 different mobs. They are divided in groups, each one who lives in a different biome.
+
+The mod also gives you many new objects, tools and special powerful weapons to defend yourself from the monsters.
+
+| Mob | Description | Health/Armor/Damage | Drops |
+| ------------- | ------------- | ------------- | ------------- |
+| Black Widow<br>![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/120px-Nssm_black_widow.png) | A black widow is a hostile medium sized spider with a big abdomen. They attack with small but powerful chelicerae. | 10/-/1½ | Life Energy<br>Spider Leg<br>Web |
+
 
 # Chat
 
