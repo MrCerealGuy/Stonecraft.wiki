@@ -153,7 +153,7 @@ Choose your desired skin.
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/skins3.png)
 
-Congratulations! Press 'F7' to switch in Third-Person to see your new skin!
+Congratulations! Press 'F7' to switch in third person mode to see your new skin!
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/skins4.png)
 
