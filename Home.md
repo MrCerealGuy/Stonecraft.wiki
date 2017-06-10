@@ -76,32 +76,46 @@ Note: Some settings need huge cpu consumption so it can be laggy for most player
 
 There are a number of different map generators. It is possible to choose between them when creating a map. Some mods may change them radically, also all map generators allow for a lot of configuration in the advanced settings menu.
 
-* **v5**: Generates landscapes based on 3D Perlin noise and is notable for its unique and somewhat strange terrain shape and occasional floating islands. The biomes have to defined by mods first, otherwise it will be a stone-only landscape.
+**v5**
+
+Generates landscapes based on 3D Perlin noise and is notable for its unique and somewhat strange terrain shape and occasional floating islands. The biomes have to defined by mods first, otherwise it will be a stone-only landscape.
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_v5.jpg)
 
-* **v6**: Generated entirely using 2D Perlin noise and has somewhat more “realistic” terrain than v5. The weirdness of v5 is gone. This map generator has predefined biomes: Grasslands/forest, jungle, desert, taiga, tundra and gravel. The biomes can't be modified by mods. Because of the nature of v6, the biomes are much simpler than in the other map generators, and a couple of blocks found in the other map generators can't be found in v6 maps (for example: Silver Sand, Acacia Tree, Orange Coral)
+**v6**
+
+Generated entirely using 2D Perlin noise and has somewhat more “realistic” terrain than v5. The weirdness of v5 is gone. This map generator has predefined biomes: Grasslands/forest, jungle, desert, taiga, tundra and gravel. The biomes can't be modified by mods. Because of the nature of v6, the biomes are much simpler than in the other map generators, and a couple of blocks found in the other map generators can't be found in v6 maps (for example: Silver Sand, Acacia Tree, Orange Coral)
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_v6.jpg)
 
-* **v7**: Some innovations over v7, uses 2D and 3D Perlin noise. It is the default selection since Minetest 0.4.15. This map generator is notable for many simple broad and deep “rivers” (or “ridges”) at Ocean level, but they can be disabled. Like in v5, the biome have to be defined by mods first
+**v7**
+
+Some innovations over v7, uses 2D and 3D Perlin noise. It is the default selection since Minetest 0.4.15. This map generator is notable for many simple broad and deep “rivers” (or “ridges”) at Ocean level, but they can be disabled. Like in v5, the biome have to be defined by mods first
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_v7.jpg)
 
-* **valleys**: Generates a landscape featuring many hills, mountains and valleys. The valleys often contain rivers with River Water. The rivers very different than in v7, since they are not at ocean level and actually flow downhill
+**valleys**
+
+Generates a landscape featuring many hills, mountains and valleys. The valleys often contain rivers with River Water. The rivers very different than in v7, since they are not at ocean level and actually flow downhill
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_valleys.jpg)
 
-* **flat**: This generates an (almost) entirely flat world with some biomes like in v7. Caves can still appear underground (if not disabled) and the map generator can be configured to add occasional hills and lakes.
+**flat**
+
+This generates an (almost) entirely flat world with some biomes like in v7. Caves can still appear underground (if not disabled) and the map generator can be configured to add occasional hills and lakes.
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_flat.jpg)
 
-* **fractal**: Generates a map based on a fractal. It creates by far the weirdest terrain shapes, but its results are mostly predictable. 
+**fractal**
+
+Generates a map based on a fractal. It creates by far the weirdest terrain shapes, but its results are mostly predictable. 
 It is possible to choose one of many fractals which are based on the Mandelbrot and Julia set, which is chosen in the advanced settings menu (technical setting name “mgfractal_fractal”).
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_fractals_fractal_1.jpg)
 
-* **singlenode**: By default, this produces a world with only air everywhere. To be precise, it produces only one type of block, air by default. 
+**singlenode**
+
+By default, this produces a world with only air everywhere. To be precise, it produces only one type of block, air by default. 
 It is useful for mapgen mods which define their own map generation: first, air is generated, then the mod applies its own functions which generates the terrain.
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_singlenode.jpg)
