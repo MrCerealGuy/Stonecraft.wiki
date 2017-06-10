@@ -1,8 +1,10 @@
 # Welcome to Stonecraft
 
-An InfiniMiner/Minecraft inspired game.
-
 Copyright © 2016-2017 Andreas "MrCerealGuy" Zahnleiter [mrcerealguy@gmx.de](mailto:mrcerealguy@gmx.de)
+
+Stonecraft is an InfiniMiner/Minecraft inspired game started in 2016 based on the Minetest open-source voxel game engine. It will be kept lightweight enough to run on fairly old hardware.
+
+Stonecraft is open-source and free, released under the GNU Lesser General Public License (LGPL). Thanks a lot to the minetest community, to "Notch" the creator of Minecraft and to Linus Torvalds, the creator of the free operating system Linux.
 
 Like in other block sandbox games, you can build and destroy blocks everywhere in a near infinite world. There are two game modes, in survival mode you can loose your life, so you have to fight against many creatures and hunger in a dangerous world with many dungeons and woods of spiders. In creative mode you have access to all blocks, items and tools to build all you can imagine. Choose if you want to play either as singleplayer or multiplayer on servers with your friends. If you like, you can run your own Stonecraft server.
 
@@ -12,14 +14,15 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
 
 1. [First steps](#first-steps)
     1. [Creating a world](#creating-a-world)
-    2. [Basic Controls](#basic-controls)
-    3. [Using blocks/items](#using-blocksitems)
+    2. [Map generator](#map-generator)
+    3. [Basic Controls](#basic-controls)
+    4. [Using blocks/items](#using-blocksitems)
         1. [Taking](#taking)
         2. [Dropping](#dropping)
         3. [Exchanging](#exchanging)
         4. [Throwing away](#throwing-away)
         5. [Automatic transfer](#automatic-transfer)
-    4. [Changing your skin](#changing-your-skin)
+    5. [Changing your skin](#changing-your-skin)
 2. [Crafting](#crafting)
     1. [Crafting grid and output slot](#crafting-grid-and-output-slot)
     2. [Shaped and shapeless recipes](#shaped-and-shapeless-recipes)
@@ -62,11 +65,46 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
 
 ## Creating a world
 
-First, before you can play, you have to create a world. In the world creation dialog you can select optional world generation settings.
+First, before you can play, you have to create a world. In the world creation dialog you can choose a map generator (default v7) which is responsible for the terrain generation. Then you can add additional biomes and choose other cool stuff.
 
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/createworld4.png)
 
 Note: Some settings need huge cpu consumption so it can be laggy for most players.
+
+## Map generator
+
+There are a number of different map generators. It is possible to choose between them when creating a map. Some mods may change them radically, also all map generators allow for a lot of configuration in the advanced settings menu.
+
+* **v5**: Generates landscapes based on 3D Perlin noise and is notable for its unique and somewhat strange terrain shape and occasional floating islands. The biomes have to defined by mods first, otherwise it will be a stone-only landscape.
+
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_v5.jpg)
+
+* **v6**: Generated entirely using 2D Perlin noise and has somewhat more “realistic” terrain than v5. The weirdness of v5 is gone. This map generator has predefined biomes: Grasslands/forest, jungle, desert, taiga, tundra and gravel. The biomes can't be modified by mods. Because of the nature of v6, the biomes are much simpler than in the other map generators, and a couple of blocks found in the other map generators can't be found in v6 maps (for example: Silver Sand, Acacia Tree, Orange Coral)
+
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_v6.jpg)
+
+* **v7**: Some innovations over v7, uses 2D and 3D Perlin noise. It is the default selection since Minetest 0.4.15. This map generator is notable for many simple broad and deep “rivers” (or “ridges”) at Ocean level, but they can be disabled. Like in v5, the biome have to be defined by mods first
+
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_v7.jpg)
+
+* **valleys**: Generates a landscape featuring many hills, mountains and valleys. The valleys often contain rivers with River Water. The rivers very different than in v7, since they are not at ocean level and actually flow downhill
+
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_valleys.jpg)
+
+* **flat**: This generates an (almost) entirely flat world with some biomes like in v7. Caves can still appear underground (if not disabled) and the map generator can be configured to add occasional hills and lakes.
+
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_flat.jpg)
+
+* **fractal**: Generates a map based on a fractal. It creates by far the weirdest terrain shapes, but its results are mostly predictable. 
+It is possible to choose one of many fractals which are based on the Mandelbrot and Julia set, which is chosen in the advanced settings menu (technical setting name “mgfractal_fractal”).
+
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_fractals_fractal_1.jpg)
+
+* **singlenode**: By default, this produces a world with only air everywhere. To be precise, it produces only one type of block, air by default. 
+It is useful for mapgen mods which define their own map generation: first, air is generated, then the mod applies its own functions which generates the terrain.
+
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_singlenode.jpg)
+
 
 ## Basic Controls
 
