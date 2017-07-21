@@ -118,6 +118,20 @@ It is possible to choose one of many fractals which are based on the Mandelbrot 
 By default, this produces a world with only air everywhere. To be precise, it produces only one type of block, air by default. 
 It is useful for mapgen mods which define their own map generation: first, air is generated, then the mod applies its own functions which generates the terrain.
 
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_Carpathian.jpg)
+
+**carpathian**
+
+A mapgen featuring a flat base terrain with three types of terrain variation - rolling hills, ridged and step (terraced) mountains. The aim was to create a mapgen with a flat base, somewhere where you can build a village, even a city. But to differentiate it from the flat mapgen, the flat areas are surrounded by hills and various mountain ranges.
+
+Features:
+* Vast plains, average y-level between 5-10
+* Rolling hills - small hills.
+* Ridged mountains - mountains of a similar height will connect with a ridge.
+* Step (terrace) mountains - mountains, sometimes a stair like effect.
+* Fjords - particularly where the larger mountains meet the sea. Rare.
+* Really big mountains - where two or even three mountain noise meet, spectacular and unpredictable peaks form.
+
 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_singlenode.jpg)
 
 ## Biomes
