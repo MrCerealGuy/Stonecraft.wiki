@@ -132,8 +132,6 @@ Features:
 * Fjords - particularly where the larger mountains meet the sea. Rare.
 * Really big mountains - where two or even three mountain noise meet, spectacular and unpredictable peaks form.
 
-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_Carpathian.jpg)
-
 ## Biomes
 
 Biomes are a part of the map generation. Biomes are areas with similar ground and underground and vegetation. The biomes depend on the map generator used. Most map generators have the same biomes, but v6 is different.
