@@ -68,7 +68,7 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
 
 First, before you can play, you have to create a world. In the world creation dialog you can choose a map generator (default v7) which is responsible for the terrain generation. Then you can add additional biomes and choose other cool stuff.
 
-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/createworld4.png)
+xxx
 
 Note: Some settings need huge cpu consumption so it can be laggy for most players.
 
