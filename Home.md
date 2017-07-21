@@ -118,7 +118,7 @@ It is possible to choose one of many fractals which are based on the Mandelbrot 
 By default, this produces a world with only air everywhere. To be precise, it produces only one type of block, air by default. 
 It is useful for mapgen mods which define their own map generation: first, air is generated, then the mod applies its own functions which generates the terrain.
 
-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_Carpathian.jpg)
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_singlenode.jpg)
 
 **carpathian**
 
@@ -132,7 +132,7 @@ Features:
 * Fjords - particularly where the larger mountains meet the sea. Rare.
 * Really big mountains - where two or even three mountain noise meet, spectacular and unpredictable peaks form.
 
-![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_singlenode.jpg)
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/400px-Mapgen_Carpathian.jpg)
 
 ## Biomes
 
