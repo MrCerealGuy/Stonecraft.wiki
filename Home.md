@@ -61,6 +61,8 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
     2. [Installing texture packs](#installing-texture-packs)
         1. [Server texture pack](#server-texture-pack)
     3. [Profiling mods](#profiling-mods)
+9. [Troubleshooting](#troubleshooting)
+    1. [Multiplayer/Network issues](#multiplayernetwork-issues)
 
 # First steps
 
@@ -1033,3 +1035,11 @@ Here you see the usage of the profiler command:
 ```
 
 Available save formats: txt, csv, lua, json, json_pretty
+
+# Troubleshooting
+
+## Multiplayer/Network issues
+
+Q: There are some online servers that can only run protocol 24 - 32.
+
+A: Please download stonecraft-1.2.4a-XXXX-old-net-proto.zip from https://mrcerealguy.itch.io/stonecraft and extract the binary in _&lt;YOUR/STONECRAFT/DIRECTORY&gt;/bin/_ folder. Start stonecraft-1.2.4a[.exe] and connect to your desired server.
