@@ -602,12 +602,12 @@ Become an engineer in Stonecraft! From simple water-wheel ore proccessing center
 
 [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/Technic_Screenshot.png]]
 
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_alloy_furnace_front.png]] [[Machines]]
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_compressor_front.png]] [[Consumers]]
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_hv_generator_front.png]] [[Generators]]
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mithril_chest_front.png]] [[Chests]]
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_uranium_ingot.png]] [[Resources]]
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_laser_mk3.png]] [[Tools]]
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_alloy_furnace_front.png]] [Machines](#machines)
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_compressor_front.png]] [Consumers](#consumers)
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_hv_generator_front.png]] [Generators](#generators)
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mithril_chest_front.png]] [Chests](#chests)
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_uranium_ingot.png]] [Resources](#resources)
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_laser_mk3.png]] [Tools](#tools)
 
 ## Machines
 
