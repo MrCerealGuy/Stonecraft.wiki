@@ -654,12 +654,12 @@ This is the list of all consumers avaible in technic mod:
 
 This is list of all generators available in technic mod:
 - Coal generator.
-- [[Geothermal-generator]].
-- [[Watermill]].
-- [[Solar-panel]].
-- LV [[solar-array]].
-- MV [[solar-array]].
-- HV [[solar-array]].
+- [Geothermal EU generator](#geothermal-eu-generator).
+- [Watermill](#watermill).
+- [Solar-panel](#solar-panel).
+- LV [solar-array](#solar-array).
+- MV [solar-array](#solar-array).
+- HV [solar-array](#solar-array).
 
 ## Chests
 
