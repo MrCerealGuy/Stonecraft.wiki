@@ -37,9 +37,44 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
     1. [Simple Mobs](#simple-mobs)
     2. [Not So Simple Mobs](#not-so-simple-mobs)
 4. [Farming](#farming)
-5. [Chat](#chat)
+5. [Technic](#technic)
+	1. [Machines](#machines)
+		1. [Machine details](#machine-details)
+		2. [Overview](#overview)
+		3. [Getting started](#getting-started)
+	2. [Consumers](#consumers)
+	3. [Generators](#generators)
+	4. [Chests](#chests)
+	5. [Resources](#resources)
+		1. [Latex](#latex)
+	6. [Tools](#tools)
+		1. [Chainsaw](#chainsaw)
+		2. [Flashlight](#flashlight)
+		3. [Lava can](#lava-can)
+		4. [Mining drill](#mining-drill)
+		5. [Mining laser](#mining-laser)
+		6. [Sonic screwdriver](#sonic-screwdriver)
+		7. [Tree tap](#tree-tap)
+		8. [Water can](#water-can)
+		9. [Wrench](#wrench)
+	7. [Digilines](#digilines)
+		1. [Switching Station](#switching-station)
+		2. [Supply Converter](#supply-converter)
+		3. [Battery Boxes](#battery-boxes)
+		4. [Forcefield Emitter](#forcefield-emitter)
+	8. [Reactors](#reactors)
+		1. [Nuclear Reactor](#nuclear-reactor)
+	9. [Geothermal EU generator](#geothermal-eu-generator)
+	10. [Other machines](#other-machines)
+		1. [Switching station](#switching-station)
+		2. [LV/MV/HV Battery Box](#lvmvhv-battery-box)
+		3. [Supply Converter](#supply-converter)
+	11. [Solar array](#solar-array)
+	12. [Solar panel](#solar-panel)
+	13. [Watermill](#watermill)
+6. [Chat](#chat)
     1. [Sending messages](#sending-messages)
-6. [Experienced players](#experienced-players)
+7. [Experienced players](#experienced-players)
     1. [Area protection](#area-protection)
     2. [Teleporters](#teleporters)
     3. [Special Controls](#special-controls)
@@ -52,16 +87,16 @@ Stonecraft is open-source and free, released under the GNU Lesser General Public
         2. [Privileges from mods](#privileges-from-mods)
         3. [Server configuration](#server-configuration)
     6. [Create and import a schematic file (.mts)](#create-and-import-a-schematic-file-mts)
-7. [Setting up a server](#setting-up-a-server)
+8. [Setting up a server](#setting-up-a-server)
     1. [Running a dedicated server](#running-a-dedicated-server)
         1. [Linux](#linux)
         2. [Windows](#windows)
-8. [Modding Stonecraft](#modding-stonecraft)
+9. [Modding Stonecraft](#modding-stonecraft)
     1. [Installing mods](#installing-mods)
     2. [Installing texture packs](#installing-texture-packs)
         1. [Server texture pack](#server-texture-pack)
     3. [Profiling mods](#profiling-mods)
-9. [Troubleshooting](#troubleshooting)
+10. [Troubleshooting](#troubleshooting)
     1. [Multiplayer/Network issues](#multiplayernetwork-issues)
 
 # First steps
@@ -561,6 +596,289 @@ Farmable blocks will spawn either new blocks or yield new items, when mined. All
 | Group:flora | Dirt with Grass | Yes, 13 or higher | 4 flora blocks of the same kind | 1/25 chance every 50 seconds | 50 × 25 = 1250 seconds ≈ 21 minutes | 1 |
 | Group:flora | Desert Sand | No | 1 ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/32px-Dry_Shrub.png) Dry Shrub | 1/25 chance every 50 seconds | 50 × 25 = 1250 seconds ≈ 21 minutes | 1 |
 
+# Technic
+
+Become an engineer in Stonecraft! From simple water-wheel ore proccessing centers, to massive nuclear-powered force-field networks!
+
+[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/Technic_Screenshot.png]]
+
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_alloy_furnace_front.png]] [[Machines]]
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_compressor_front.png]] [[Consumers]]
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_hv_generator_front.png]] [[Generators]]
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mithril_chest_front.png]] [[Chests]]
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_uranium_ingot.png]] [[Resources]]
+* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_laser_mk3.png]] [[Tools]]
+
+## Machines
+
+### Machine details
+- [[Generators]]
+- [[Consumers]]
+- [[Other machines]]
+
+### Overview
+Many of the important machines in Technic run on electricity, using wires to connect generators with the consuming machines. These electric circuits consist of a generator, a consumer, wiring, and a switching station. Every independent circuit requires all 4 of these elements to function. In general the machines are all connected on the bottom by wire. Machines should be placed first and then the wire placed under and around them. The wiring should automatically adjust itself to connect to each machine and adjacent wires. If the wiring looks incorrect, it's likely that it won't work so be sure to check this!
+
+Circuits are also grouped into 3 different categories based on how much power they transfer and the corresponding voltage: low voltage (LV), medium voltage (MV), and high voltage (HV). The base level for all electronics is low voltage, so if voltage isn't specified for a electrical component, you may safely assume it's low voltage. Most low-voltage components are upgradable to medium- and high-voltage through further crafting. To get started, you won't need to worry about any MV or HV components, and the basic low-voltage components are fine.
+
+### Getting started
+The first step to working with the more advanced machines are to get a basic electrical circuit set up for converting coal into power for other machines. This will rely on the following:
+
+[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/LV_Fuel_Fired_Generator_Crafting.png]]
+1x LV Fuel Fired Generator
+
+[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/Switching_station_crafting.png]]
+1x Switching station
+
+[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/LV_cable_Crafting.png]]
+2x LV Cable
+
+The generator and switching station should be placed side-by-side with the wire underneath connecting both of them. Once this is done, additional consumers can be added to the network. A grinder or extractor are both good choices to expand the capabilities of the coal-fired smelter and coal-fired alloy furnace that you already have.
+
+## Consumers
+
+Consumer is a machine which consume energy to do something. 
+
+This is the list of all consumers avaible in technic mod:
+- Alloy furnace.
+- MV Alloy furnace.
+- Grinder.
+- Electric Furnace.
+- MV - Electric Furnace. 
+- Force field emitter.
+- CNC machine.
+- Power radiator.
+- Tool workshop.
+
+## Generators
+
+This is list of all generators available in technic mod:
+- Coal generator.
+- [[Geothermal-generator]].
+- [[Watermill]].
+- [[Solar-panel]].
+- LV [[solar-array]].
+- MV [[solar-array]].
+- HV [[solar-array]].
+
+## Chests
+
+Technic extends the base chest from `technic_game` with 5 additional chests, each adding additional inventory slots.
+
+There are all types of chests from worst to best:
+  * ![Iron chest icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_iron_chest_front.png) Iron chest, 9x10 slots
+  * ![Copper chest icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_copper_chest_front.png) Copper chest, 10x10 slots
+  * ![Silver chest icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_silver_chest_front.png) Silver chest, 11x10 slots. Can also be named.
+  * ![Gold chest icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_gold_chest_front.png) Gold chest, 12x10 slots. Can be named and given a unique color.
+  * ![Mithril chest icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mithril_chest_front.png) Mithril chest, 13x10 slots. **Note:** The mithril chest is not implemented yet, but when implemented will allow for connecting chests around the world to a shared network.
+ 
+## Resources
+
+Technic provides additional resources for building these machines.
+
+### Latex ![latex icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_raw_latex.png)
+Latex is used for manufacturing rubber, which is heavily used for the medium- and high-voltage components within Technic. Latex can be harvested directly from rubber trees (look for the pale green/seafoam leaves) using the tree tap like any other tool. Rubber trees regenerate their latex supplies after about a day.
+
+## Tools
+
+Tools in Technic fall into two categories: manual and electric. Both sets of tools are unstackable in the inventory. Manual tools work similarly to the manual tools in `minetest`, they have limited durability that is reduced during use (they disappear after they hit 0 durability). Manual tools can be regenerated by using the Tool Workshop, so that valuable tools, such as mese or diamond tools can be preserved. Electric tools require charging in Battery Boxes (of any voltage) and will not be destroyed when they reach 0 charge. Higher levels of electric tools are more powerful and contain more charge so they work longer.
+
+### Chainsaw ![chainsaw icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_chainsaw.png)
+This electric tool speeds up harvesting of wood by allowing the harvesting of an entire tree in a single click. Just click on any part of a tree, and the wood and leaves of that tree at that point and above will be cut and dropped on the ground as blocks. It has enough charge to cut down about 5 trees before running out of power.
+
+**Note:** If you can't find the drops from using the chainsaw, dig around as they can be buried under neighbouring terrain blocks.
+
+### Flashlight ![flashlight icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_flashlight.png)
+This electric tool illumates the area in front of the player. While it is electric, and so requires charging, to use it one only needs to equip it. Punching with this tool does nothing.
+
+### Lava can ![lava can icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_lava_can.png)
+The lava can works similarly to the bucket tool and the water can, but instead of carrying water, it can carry lava source blocks (the ones that aren't animated), up to 8 at a time. To use, simply equip and click on lava source blocks (they will highlight in black). Then clicking anywhere where there isn't a lava source block will place them again.
+
+**Warning:** Be careful where you place these source blocks! Since you're placing lava source blocks, lava will flow out of them and may trap or burn you depending on where you are.
+
+### Mining drill ![mining drill mk1 icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_drill.png) ![mining drill mk2 icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_drill_mk2.png) ![mining drill mk3 icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_drill_mk3.png)
+This electric tool operates similarly to a pickaxe, though every block takes exactly one click to drill out. While the Mining Laser allows for faster collection of bulk minerals, it's cutting path can sometimes be undesirable, and the mining drill is useful in these instances.
+
+The higher levels of the mining drill allow for drilling more blocks at once, substantially reducing mining time. At mark-2, the mining drill can drill 3 blocks at once, either 3-deep, 3-wide, or 3-tall. At mark-3, the mining drill can drill 9-blocks at once in a 3x3 layout around the block selected. Switching between these modes can be done by shift-clicking.
+
+**Advice:** Since these tools require substantially more diamonds than the mining laser, and yet drills slower, it is suggested that a mining laser be built first.
+
+### Mining laser ![mining laser mk1 icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_laser_mk1.png) ![mining laser mk2 icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_laser_mk2.png) ![mining laser mk3 icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_laser_mk3.png)
+This electric tool is a substantial upgrade above the pickaxe that you start mining with. The laser works by drilling directly forward 7 blocks making a path that's roughly 1-block in diameter. The laser is electric, requiring charging in a battery box (any voltage). As soon as an LV electrical system is set up, this is a great next step.
+
+### Sonic screwdriver ![sonic screwdriver icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_sonic_screwdriver.png)
+This electric tool is used for rotating nodes, much like the default Screwdriver tool, but loses charge instead of durability. This is useful for any nodes which have a "front" direction, like stairs, machines, furniture, etc. Nodes are rotated around the Y-axes (vertical).
+
+### Tree tap ![tree tap icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_tree_tap.png)
+This manual tool allows for harvesting latex from rubber trees. Extracting latex can be done by hitting rubber trees with it yields for 1 latex. The rubber tree will regenerate its latex supply over the course of a day.
+
+### Water can ![water can icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_water_can.png)
+The water can works similarly to the bucket tool from minetest_game, but it can hold 16 `water_source` (the water blocks that don't look like they're flowing) blocks instead of 1. To use, simply equip the water can and click on water source blocks (they will highlight in black). Then clicking anywhere where there isn't a `water_source` block with the water can equipped will place them.
+
+**Warning:** Be careful where you place these source blocks! Since you're placing water source blocks, water will flow out of them and may trap or drown you depending on where you are.
+
+### Wrench ![wrench icon](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_wrench.png)
+The manual tool allows for moving blocks which contain an inventory, like chests. A shift-right-click on a machine/chest will immediately add it to the inventory.
+
+## Digilines
+You can control some machines with the [digilines](https://forum.minetest.net/viewtopic.php?t=5263) mod.
+
+### Switching Station
+There are two ways getting information from the switching station:
+1. Give it a mesecon signal (eg. with a lever) and it will send always when the supply or demand changes.
+
+2. Send to the switching station `"get"` or `"GET"` and it will send back.
+
+The sent message is always a table containing the supply and demand.
+
+### Supply Converter
+You can send the following to it:
+- `"get"`: It will send back a table containing the fields `"enabled"`, `"power"` and `"mesecon_mode"` which are all integers.
+- `"off"`: Deactivate the supply converter.
+- `"on"`: Activate the supply converter.
+- `"toggle"`: Activate or deactivate the supply converter depending on its current state.
+- `"power "..power`: Set the amount of the power, it shall convert.
+- `"mesecon_mode "..<int>`: Set the mesecon mode.
+
+### Battery Boxes
+Send to it `"get"` or `"GET"` and it will send a table back containing:
+- `demand`: A number.
+- `supply`: A number.
+- `input`: A number.
+- `charge`: A number.
+- `max_charge`: A number.
+- `src`: Itemstack made to table.
+- `dst`: Itemstack made to table.
+- `upgrade1`: Itemstack made to table.
+- `upgrade2`: Itemstack made to table.
+
+### Forcefield Emitter
+You should send a table to it containing the `command` and for some commands the `value` field.
+Some strings will automatically be made to tables:
+- `"get"` :arrow_right: `{command = "get"}`
+- `"off"` :arrow_right: `{command = "off"}`
+- `"on"` :arrow_right: `{command = "on"}`
+- `"toggle"` :arrow_right: `{command = "toggle"}`
+- `"range "..range` :arrow_right: `{command = "range", value = range}`
+- `"shape "..shape` :arrow_right: `{command = "shape", value = shape}`
+
+The commands:
+- `"get"`: The forcefield emitter sends back a table containing:
+  - `"enabled"`: `0` is off, `1` is on.
+  - `"range"`
+  - `"shape"`: `0` is spheric, `1` is cubic.
+- `"off"`: Deactivate the forcefield emitter.
+- `"on"`: Activate the forcefield emitter.
+- `"toggle"`: Activate or deactivate the forcefield emitter depending on its current state.
+- `"range"`: Set the range to `value`.
+- `"shape"`: `value` can be a number (`0` or `1`) or a string (`"sphere"` or `"cube"`).
+
+### Nuclear Reactor
+Since the nuclear reactor core can't be accessed by digiline wire because the water layer which mustn't have a hole, you need the [digiline_remote](https://forum.minetest.net/viewtopic.php?t=16608) mod to control it.
+You should send a table to it containing at least the `command` field and for some commands other fields.
+Some strings will automatically be made to tables:
+- `"get"` :arrow_right: `{command = "get"}`
+- `"self_destruct "..time` :arrow_right: `{command = "self_destruct", timer = time}`
+- `"start"` :arrow_right: `{command = "start"}`
+
+The commands:
+- `"get"`: The nuclear reactor sends back a table containing:
+  - `"burn_time"`: The time in seconds how long the reactor already runs. One week after start, when it reaches 7 * 24 * 60 * 60 (=604800), the fuel is completely used.
+  - `"enabled"`: A bool.
+  - `"siren"`: A bool.
+  - `"structure_accumulated_badness"`
+  - `"rods"`: A table with 6 numbers in it, one for each fuel slot.
+    -  A positive value is the count of fuel rods in the slot.
+    - `0` means the slot is empty.
+    -  A negative value means some other items are in the slot. The absolute value is the count of these items.
+- `"self_destruct"`: A setting has to be enabled to use this. The reactor will melt down after `timer` seconds or instantly.
+- `"start"`: Tries to start the reactor, `"Start successful"` is sent back on success, `"Error"` if something is wrong.
+
+If the automatic start is enabled, it will always send `"fuel used"` when it uses fuel.
+
+## Reactors
+
+### Nuclear Reactors
+
+If no amount of solar power is enough to sate your hunger for power, why not give reactors a try? Utilising the latest micro-fission technology, you can produce up to 100,000 EU per second!
+
+#### Setup
+
+
+    The standard reactor structure consists of a 9x9x9 cube.  A cross
+    section through the middle:
+	BBB BBB
+	BLL LLB
+	BLWWWLB
+	BLW#WLB
+	BLW|WLB
+	BLL|LLB
+	BBB|BBB
+	B = Blast-resistant concrete, L = Lead Block,
+	W = water node, # = reactor core, | = HV cable
+    The man-hole and the HV cable are only in the middle, and the man-hole
+    is optional.
+
+## Geothermal EU generator
+
+Using hot lava and water this device can create energy from steam
+
+The machine is only producing LV EUs and can thus not drive more advanced equipment
+
+The output is a little more than the coal burning generator (max 300EUs)
+
+## Other machines
+
+Some machines in Technic can not be classified as producers or consumers.
+
+This is a list of this machines:
+- Switching station.
+- LV Battery Box
+- MV Battery Box
+- HV Battery Box
+- Constructor.
+- Deployer.
+- Node Breaker.
+- Supply Converter.
+
+### Switching Station
+The Switching station is the most important part of any network, since without a switching station, no machine will operate!
+
+### LV/MV/HV Battery Box
+These peculiar machines can both generate *and* consume, depending on what's needed. Do note that higher tier machines will charge tools faster!
+
+### Supply Converter
+The Supply Converter can convert one voltage to the next highest or lowest. It will pull a load of 10,000 EU, but will waste it if the other side is unable to accept it. The top is the input voltage, and the bottom is the output. Both sides will require their own switching station!
+  
+## Solar array
+
+The solar array is an assembly of panels into a powerful array
+
+The assembly can deliver more energy than the individual panel because
+of the transformer unit which converts the panel output variations into
+a stable supply.
+
+Solar arrays are not able to store large amounts of energy.
+
+The LV arrays are used to make medium voltage arrays.
+
+
+## Solar Panel
+
+Solar panels are the building blocks of LV solar arrays
+
+They can however also be used separately but with reduced efficiency due to the missing transformer.
+
+Individual panels are less efficient than when the panels are combined into full arrays.
+
+## Watermill
+
+A water mill produces LV EUs by exploiting flowing water across it
+
+It is a LV EU supplyer and fairly low yield (max 120EUs)
+
+It is a little under half as good as the thermal generator.
+  
 # Chat
 
 The in-game chat functionality allows players to communicate with each other with short text messages inside a server.
