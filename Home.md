@@ -612,9 +612,9 @@ Become an engineer in Stonecraft! From simple water-wheel ore proccessing center
 ## Machines
 
 ### Machine details
-- [[Generators]]
-- [[Consumers]]
-- [[Other machines]]
+- [Generators](#generators)
+- [Consumers](#consumers)
+- [Other machines](#other-machines)
 
 ### Overview
 Many of the important machines in Technic run on electricity, using wires to connect generators with the consuming machines. These electric circuits consist of a generator, a consumer, wiring, and a switching station. Every independent circuit requires all 4 of these elements to function. In general the machines are all connected on the bottom by wire. Machines should be placed first and then the wire placed under and around them. The wiring should automatically adjust itself to connect to each machine and adjacent wires. If the wiring looks incorrect, it's likely that it won't work so be sure to check this!
@@ -721,7 +721,7 @@ The water can works similarly to the bucket tool from minetest_game, but it can 
 The manual tool allows for moving blocks which contain an inventory, like chests. A shift-right-click on a machine/chest will immediately add it to the inventory.
 
 ## Digilines
-You can control some machines with the [digilines](https://forum.minetest.net/viewtopic.php?t=5263) mod.
+You can control some machines with the digilines.
 
 ### Switching Station
 There are two ways getting information from the switching station:
@@ -774,7 +774,7 @@ The commands:
 - `"shape"`: `value` can be a number (`0` or `1`) or a string (`"sphere"` or `"cube"`).
 
 ### Nuclear Reactor
-Since the nuclear reactor core can't be accessed by digiline wire because the water layer which mustn't have a hole, you need the [digiline_remote](https://forum.minetest.net/viewtopic.php?t=16608) mod to control it.
+Since the nuclear reactor core can't be accessed by digiline wire because the water layer which mustn't have a hole, you need the digiline_remote to control it.
 You should send a table to it containing at least the `command` field and for some commands other fields.
 Some strings will automatically be made to tables:
 - `"get"` :arrow_right: `{command = "get"}`
