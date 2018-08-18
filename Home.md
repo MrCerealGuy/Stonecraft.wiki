@@ -629,14 +629,14 @@ Farmable blocks will spawn either new blocks or yield new items, when mined. All
 
 Become an engineer in Stonecraft! From simple water-wheel ore proccessing centers, to massive nuclear-powered force-field networks!
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/Technic_Screenshot.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Technic_Screenshot.png)
 
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_alloy_furnace_front.png]] [Machines](#machines)
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_compressor_front.png]] [Consumers](#consumers)
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_hv_generator_front.png]] [Generators](#generators)
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mithril_chest_front.png]] [Chests](#chests)
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_uranium_ingot.png]] [Resources](#resources)
-* [[https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_laser_mk3.png]] [Tools](#tools)
+* ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_alloy_furnace_front.png) [Machines](#machines)
+* ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mv_compressor_front.png) [Consumers](#consumers)
+* ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_hv_generator_front.png) [Generators](#generators)
+* ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mithril_chest_front.png) [Chests](#chests)
+* ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_uranium_ingot.png) [Resources](#resources)
+* ![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/technic_mining_laser_mk3.png) [Tools](#tools)
 
 ## Machines
 
@@ -653,13 +653,13 @@ Circuits are also grouped into 3 different categories based on how much power th
 ### Getting started
 The first step to working with the more advanced machines are to get a basic electrical circuit set up for converting coal into power for other machines. This will rely on the following:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/LV_Fuel_Fired_Generator_Crafting.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/LV_Fuel_Fired_Generator_Crafting.png)
 1x LV Fuel Fired Generator
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/Switching_station_crafting.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Switching_station_crafting.png)
 1x Switching station
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/LV_cable_Crafting.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/LV_cable_Crafting.png)
 2x LV Cable
 
 The generator and switching station should be placed side-by-side with the wire underneath connecting both of them. Once this is done, additional consumers can be added to the network. A grinder or extractor are both good choices to expand the capabilities of the coal-fired smelter and coal-fired alloy furnace that you already have.
@@ -914,7 +914,7 @@ It is a little under half as good as the thermal generator.
 
 Pipeworks is used for crafting and usage of pipes and tubes. In addition to providing pipes for transporting liquids and tubes for transporting items, it also contains a number of devices for working with them. Here's what it looks like:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/Pipeworks.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Pipeworks.png)
 
 Mesecons is recommended as well for the best possible experience.
 
@@ -922,7 +922,7 @@ Crafting recipes noted here apply only for plain Pipeworks. If Technic is instal
 
 ### Fluid transport
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/FluidTransport.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/FluidTransport.png)
 
 #### Pipes
 
@@ -936,17 +936,17 @@ Pipes "light up" when they contain liquid.
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftPipe.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftPipe.png)
 
 #### Straight-only pipes
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/StraightPipes.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/StraightPipes.png)
 
 In some cases, you may need to run several pipes in parallel, in a confined space.  If you tried to use normal pipes for this purpose, they'd just all connect to one another, which you likely didn't want.  To deal with this, use straight-only pipes.  Aside from only connecting at their ends, their main distinguishing mark is the gray line running the length of the pipe (i.e. a "straight" line).
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftStraightPipe.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftStraightPipe.png)
 
 #### Spigots
 
@@ -956,7 +956,7 @@ Spigots only connect from one side.
 
 Connecting a spigot to a pipe carrying water makes water flow out of the bottom of the spigot.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftSpigot.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftSpigot.png)
 
 #### Pumps
 
@@ -966,7 +966,7 @@ Pumps can be connected to pipes from above. Pipes do not connect to pumps from t
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftPump.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftPump.png)
 
 #### Valves
 
@@ -974,7 +974,7 @@ Valves control fluid flow. When active, valves allow liquids to flow through the
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftValve.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftValve.png)
 
 #### Storage Tanks
 
@@ -985,7 +985,7 @@ Storage tanks can be connected to pipes from above or below. Pipes do not connec
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftStorageTank.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftStorageTank.png)
 
 #### Gratings
 
@@ -993,7 +993,7 @@ Gratings are decorative items that appear similar to fine metal grids used as ba
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftGrating.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftGrating.png)
 
 #### Sealed/Airtight Pipe Entries
 
@@ -1003,7 +1003,7 @@ Sealed/airtight pipe entries can be connected to pipes from the sides, the top, 
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftPipeEntry.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftPipeEntry.png)
 
 #### Flow Sensors
 
@@ -1011,29 +1011,29 @@ Flow sensors output a Mesecons signal when liquid is present in it, and otherwis
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftFlowSensor.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftFlowSensor.png)
 
 ### Item Transport
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/ItemTransport.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/ItemTransport.png)
 
 #### Base materials/items
 
 The various tubes seen below are made from plastic sheeting, which is a three-step process to make and is an essential part of this mod.  First, craft some leaves (anything in the "leaves" group) to get oil:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/craft-oil.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/craft-oil.png)
 
 Then cook that into paraffin:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/oil-to-paraffin.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/oil-to-paraffin.png)
 
 Finally, cook the paraffin into plastic:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/paraffin-to-plastic.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/paraffin-to-plastic.png)
 
 A couple of objects in this mod require one or more gears.  Craft those with steel ingots and stone, like so:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftGear.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftGear.png)
 
 #### Tubes
 
@@ -1043,7 +1043,7 @@ Breaking a tube carrying items simply drops the items onto the ground.
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftTube.png)
 
 #### Chests
 
@@ -1061,7 +1061,7 @@ Locked chests from the default game connect to tubes and recieve items as ordina
 
 Ordinary furnaces found in the default game connect to tubes from every side except the front.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/Furnaces.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Furnaces.png)
 
 Fuel items can be added to furnaces from the bottom, and items to be smelted can be added from the back. Smelted items can be removed from them using filters/injectors.
 
@@ -1079,7 +1079,7 @@ Filters/injectors cannot be dug if they contain any items in their inventory.
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftFilter.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftFilter.png)
 
 #### Mese Filters/Injectors
 
@@ -1093,19 +1093,19 @@ Mese filters/injectors cannot be dug if they contain any items in their inventor
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseFilter.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseFilter.png)
 
 #### Mese Sorting Tubes
 
 Mese sorting tubes are special tubes that can be used to sort items or force them to move in a certain direction at junctions.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/SortingTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/SortingTube.png)
 
 When placed, each direction the tube has a connection to has a distinct color.
 
 Right clicking the tube brings up a form similar to the following:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/MeseSortingTubeForm.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/MeseSortingTubeForm.png)
 
 Each row is associated with the color on the left side.
 
@@ -1121,23 +1121,23 @@ When you place an item in these slots, you're placing ghosts only.  That is, onl
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseTube1.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseTube1.png)
 
 Or alternatively:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseTube2.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseTube2.png)
 
 #### Detector Tubes
 
 Detector tubes are special tubes that output a Mesecons signal when an item passes through them.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/DetectorTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/DetectorTube.png)
 
 The tubes turn off again when the item leaves.
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftDetectorTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftDetectorTube.png)
 
 #### Lua controlled Tubes
 
@@ -1159,23 +1159,23 @@ You can craft lua controlled tubes with a luacontroller and a sorting tube.
 
 Accelerator tubes are special tubes that transport items significantly faster than normal tubes. They appear similar to normal tubes, except with a greenish-blue tint.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/AcceleratorTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/AcceleratorTube.png)
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftAcceleratorTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftAcceleratorTube.png)
 
 #### Teleporter Tubes
 
 Teleporter tubes are special tubes that move items to other teleporter tubes, regardless of the distance separating them.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/TeleporterTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/TeleporterTube.png)
 
 Putting items into the tube via tube-related devices causes them to be teleported.
 
 Right clicking a teleporter tube brings up a form allowing entry of a channel string, similar to the following:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/TeleporterTubeForm.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/TeleporterTubeForm.png)
 
 Only teleporter tubes that have the same channel will be linked together and allow items to pass through.
 
@@ -1189,17 +1189,17 @@ If an item enters a teleporter tube, and there are multiple possible teleporter 
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftTeleporterTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftTeleporterTube.png)
 
 #### Autocrafters
 
 Autocrafters are devices that can automatically follow craft recipes to make new items.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/Autocrafter.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Autocrafter.png)
 
 Right clicking an autocrafter brings up a form similar to the following:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/AutocrafterForm.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/AutocrafterForm.png)
 
 The slots in the top left of the form represent a crafting grid, where items can be arranged in the pattern of a craft recipe. Like the Mese sorting tube, items placed in these slots are ghosts, i.e. copies of what you placed.  Removing an item simply deletes it.
 
@@ -1217,7 +1217,7 @@ When sufficient materials are present in the autocrafter's inventory to craft ac
 
 Here's how you build it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftAutocrafter.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftAutocrafter.png)
 
 #### Deployers
 
@@ -1225,11 +1225,11 @@ Deployers are devices that place blocks as a player would if one were standing a
 
 Deployers act only when activated via a Mesecons signal.  On receipt of a signal, they place the next item in their inventory, and if there's something in the way of the deployer's output, that object gets pushed aside first.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/Deployer.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/Deployer.png)
 
 Right clicking a deployer brings up a form similar to the following:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/DeployerForm.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/DeployerForm.png)
 
 The slots in the top of the form are the deployer's inventory, storing materials that are placed when the deployer activates. They are taken in order from left to right, top to bottom. New items can be added here using tube-related devices.
 
@@ -1239,7 +1239,7 @@ Upon activation, a deployer places a node from its inventory into the space dire
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftDeployer.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftDeployer.png)
 
 #### Node Breakers
 
@@ -1247,19 +1247,19 @@ Node breakers are devices that dig blocks as a player would if one were standing
 
 Node breakers act only when activated via a Mesecons signal.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/NodeBreaker.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/NodeBreaker.png)
 
 Upon activation, a node breaker digs the node in the space directly adjacent to its front side if and only if the node is non-liquid, diggable, and not air or unloaded. The front side is the face with the "mouth" with thin interleaved lines resembling a shredder.
 
 When you right-click on it, you get a form similar to the following:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/NodeBreaker-form.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/NodeBreaker-form.png)
 
 The single slot at the top is for you to add in a custom digging tool.  By default, the nodebreaker digs "by hand", but you could for example put a pick, shovel, tree tap, or whatever else you want here as long as it's a viable tool.
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftNodeBreaker.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftNodeBreaker.png)
 
 Note: in the past, one used a mese pick to construct a nodebreaker, which it also used as its default tool.  This is no longer the case.  Old nodebreakers that had nothing in the tool slot will automatically be populated with a mese pick.
 
@@ -1269,11 +1269,11 @@ Sand tubes are special tubes that vacuum up free items around them. When an item
 
 Sand tubes have an effective radius of 2 meters (nodes). Outside of this sphere, items are unaffected.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/SandTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/SandTube.png)
 
 Here's how you craft it:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftSandTube.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftSandTube.png)
 
 #### Mese Sand Vacuum Tubes
 
@@ -1283,15 +1283,15 @@ To change the range of a mese sand tube, change the distance specified in the fo
 
 The number entered here can be anywhere from 0 (the default) to 8; it represents a sort of cubic radius from the tube, thus the default is to only pick up items within the tube's 1x1x1 node, but, if one entered "5", the tube would pick up items in an 11x11x11 cube.
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/MeseSandTubeForm.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/MeseSandTubeForm.png)
 
 Crafts are similar to the mese sorting tube:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseSandTube1.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseSandTube1.png)
 
 ...or using mese crystal fragments and a regular sand tube:
 
-[[https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseSandTube2.png]]
+![](https://mrcerealguy.github.io/stonecraft/gfx/wiki/CraftMeseSandTube2.png)
 
 # Chat
 
