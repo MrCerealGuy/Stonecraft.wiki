@@ -1,6 +1,6 @@
 % Stonecraft Wiki
 % Andreas Zahnleiter
-% August 29, 2018
+% August 30, 2018
 
 # Welcome to Stonecraft
 
@@ -22,7 +22,12 @@ Stonecraft is open-source and free, released under the GNU General Public Licens
 	3. [Map generator](#map-generator)
 	4. [Biomes](#biomes)
 	5. [Underground realms](#underground-realms)
+		1. [Caverealms](#caverealms)
+		2. [Nether](#nether)
+		3. [Morlendor](#morlendor)
+		4. [Railway corridors](#railway-corridors)
 	6. [Basic Controls](#basic-controls)
+		1. [Boat](#boat)
 	7. [Using blocks/items](#using-blocksitems)
 		1. [Taking](#taking)
 		2. [Dropping](#dropping)
@@ -123,7 +128,9 @@ Stonecraft is open-source and free, released under the GNU General Public Licens
 		1. [Built-in privileges](#built-in-privileges)
 		2. [Privileges from mods](#privileges-from-mods)
 		3. [Server configuration](#server-configuration)
-	6. [WorldEdit Chat Commands](#worldedit-chat-commands)
+	6. [WorldEdit](#worldedit)
+		1. [WorldEdit Basics](#worldedit-basics)
+		2. [WorldEdit Chat Commands](#worldedit-chat-commands)
 	7. [Create and import a schematic file (.mts) with WorldEdit](#create-and-import-a-schematic-file-mts-with-worldedit)
 9. [Setting up a server](#setting-up-a-server)
 	1. [Running a dedicated server](#running-a-dedicated-server)
@@ -446,6 +453,14 @@ The Morlendor dimension can be reached by a Morlendor portal. The Morlendor dime
 
 [[/images/600px-Morlendor.png]]
 
+### Railway corridors
+
+Simple underground railway corridors with a few treasure chests. Cobwebs are added if the [Simple Mobs](#simple-mobs) world option is activated.
+
+Use the advanced settings to finetune the railway corridors.
+
+[[/images/Railwaycorridors.png]]
+
 ## Basic Controls
 
 Most of these can be changed in the "Change Keys" menu. The default and most important controls are:
@@ -468,6 +483,23 @@ Most of these can be changed in the "Change Keys" menu. The default and most imp
 |**Shift + F9**| Change minimap orientation|
 |**F12**| Take screenshot|
 |**Esc**| Pause menu/abort/exit (pauses only singleplayer game)|
+
+### Boat
+
+A boat is a wooden vehicle which floats on any water and can be used to travel on the surface of any water. Travelling by boat is slightly faster than walking.
+
+**Usage**
+
+To set the boat up, place it on top of water. After is has been placed, use (right-click) it to enter it. You are now on the boat. On the boat, the movement controls are slightly different than usual:
+
+  * **Forwards key**: Increase speed
+  * **Backwards key**: Decrease speed (you can have negative speed, meaning you can go backwards)
+  * **Left key**: Turn boat counter-clockwise
+  * **Right key**: Turn boat clockwise
+  * To leave the boat, simply use it again.
+
+[[/images/600px-Riding_a_boat.jpg]]
+
 
 ## Using blocks/items
 
@@ -683,16 +715,42 @@ Farmable blocks will spawn either new blocks or yield new items, when mined. All
 
 ## Saplings
 
-| Block | Grows on | Needs light? | Maximum profit | Theorical growth speed (evolution) | Expected growth speed (full) | Number of growth stages |
+Saplings are a group of blocks which grow into trees. They are dropped by leaf-type blocks with a chance of 1 in 20 for each leaf block. The sapling drop “replaces” the leaf block drop—you do not get the leaf block if you get a sapling.
+
+All saplings can be can be placed on any block.
+
+**Growth**
+
+Saplings will, provided they are under sunlight and are on placed on any dirt or another block that supports growth, will grow into trees after a while. They instantly go from sapling to full tree, there are no intermediate growth stages.
+
+Specifically, all saplings only grow on the following blocks:
+
+  * Dirt
+  * Dirt with Grass
+  * Dirt with Grass and Footsteps
+  * Dirt with Rainforest Litter
+  * Dirt with Dry Grass
+  * Soil
+  * Wet Soil
+  * Desert Sand (!)
+  * Desert Sand Soil
+  * Wet Desert Sand Soil
+
+**Types**
+
+There are different saplings, each sapling grows into a different tree.
+
+| Block | Grows on | Needs light? | Drops | Number of growth stages |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [[/images/32px-Jungle_Sapling.png]] Jungle Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | About 20 [[/images/32px-Jungle_Tree.png]] Jungle Trees and many [[/images/32px-Jungle_Leaves.png]] Jungle Leaves | 1/50 chance every 10 seconds | 10 x 50 = 500 seconds ~ 8 minutes | 2 |
-| [[/images/32px-Sapling.png]] Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | 5 [[/images/32px-Tree.png]] Trees, many [[/images/32px-Leaves.png]] Leaves and some [[/images/32px-Apple.png]] Apples | 1/50 chance every 10 seconds | 10 x 50 = 500 seconds ~ 8 minutes | 2 |
-| [[/images/32px-Acacia_Tree_Sapling.png]] Acacia Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | 13 [[/images/32px-Acacia_Tree.png]] Acacia Trees and ca. 75 [[/images/32px-Acacia_Leaves.png]] Acacia Leaves | 1/50 chance every 10 seconds | 10 x 50 = 500 seconds ~ 8 minutes | 2 |
-| [[/images/32px-Pine_Sapling.png]] Pine Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | Some [[/images/32px-Pine_Tree.png]] Pine Trees and many [[/images/32px-Pine_Needles.png]] Pine Needles | 1/50 chance every 10 seconds | 10 x 50 = 500 seconds ~ 8 minutes | 2 |
-| [[/images/32px-Cactus.png]] Cactus | Any kind of sand | No | 4 [[/images/32px-Cactus.png]] Cacti | 1/20 chance every 50 seconds | 50 x 20 = 1000 seconds ~ 17 minutes | 4 |
-| [[/images/32px-Papyrus.png]] Papyrus | Dirt, Dirt with Grass. (Water must be to 3 blocks away) | No | 4 [[/images/32px-Papyrus.png]] Papyri | 1/20 chance every 50 seconds | 50 x 20 = 1000 seconds ~ 17 minutes | 4 |
-| Group:flora | Dirt with Grass | Yes, 13 or higher | 4 flora blocks of the same kind | 1/25 chance every 50 seconds | 50 x 25 = 1250 seconds ~ 21 minutes | 1 |
-| Group:flora | Desert Sand | No | 1 [[/images/32px-Dry_Shrub.png]] Dry Shrub | 1/25 chance every 50 seconds | 50 x 25 = 1250 seconds ~ 21 minutes | 1 |
+| [[/images/32px-Sapling.png]] Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Tree.png]] Trees, [[/images/32px-Leaves.png]] Leaves and [[/images/32px-Apple.png]] Apples | 2 |
+| [[/images/32px-Jungle_Sapling.png]] Jungle Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Jungle_Tree.png]] Jungle Trees and [[/images/32px-Jungle_Leaves.png]] Jungle Leaves | 2 |
+| [[/images/32px-Acacia_Tree_Sapling.png]] Acacia Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Acacia_Tree.png]] Acacia Trees and [[/images/32px-Acacia_Leaves.png]] Acacia Leaves | 2 |
+| [[/images/32px-Pine_Sapling.png]] Pine Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Pine_Tree.png]] Pine Trees and [[/images/32px-Pine_Needles.png]] Pine Needles | 2 |
+| [[/images/32px-Aspen_Tree_Sapling.png]] Aspen Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Aspen_Tree.png]] Aspen Trees and [[/images/32px-Aspen_Leaves.png]] Aspen Leaves | 2 |
+| [[/images/32px-Cactus.png]] Cactus | Any kind of sand | No | [[/images/32px-Cactus.png]] Cacti | 4 |
+| [[/images/32px-Papyrus.png]] Papyrus | Dirt, Dirt with Grass. (Water must be to 3 blocks away) | No | [[/images/32px-Papyrus.png]] Papyri | 4 |
+| Group:flora | Dirt with Grass | Yes, 13 or higher | Flora blocks of the same kind | 1 |
+| Group:flora | Desert Sand | No | [[/images/32px-Dry_Shrub.png]] Dry Shrub | 1 |
 
 ## Plants, Food and Utensils
 
@@ -1757,9 +1815,133 @@ Privileges are stored in the _auth.txt_ file. The format of every line in that f
 
 The _auth.txt_ file is written periodically and at shutdown, so you should edit it only when the server is not running.
 
-## WorldEdit Chat Commands
+## WorldEdit
 
-For more information, see the [README](README.md).
+WorldEdit is an in-game world editor. Use it to repair griefing, or just create awesome buildings in seconds.
+
+[[/images/600px-WorldEdit.png]]
+
+### WorldEdit Basics
+
+This is a step-by-step tutorial outlining the basic usage of WorldEdit.
+
+**Overview**
+
+WorldEdit has a "region", which is simply a cuboid area defined by two markers, both of which the player can move around. Every player can have their own region with their own two markers.
+
+WorldEdit GUI buttons and chat commands generally work inside the region selected, or around the first marker.
+
+If you are using the chat commands, follow the steps under **Chat Commands**. If you are using the WorldEdit GUI, follow the steps under **WorldEdit GUI**.
+
+#### Step 1: Selecting a region
+
+
+It is very simple to select a region using the item "WorldEdit Wand Tool". By left-clicking on an existing stone, you can set the first mark, which is then visible as a number "1" on the block. The second mark is set by right-clicking on an existing block. The block then belongs to the marked area, the numbers on the blocks mark the corners of the rectangular area.
+
+Here are two examples:
+
+Left or right-click sets two marks, in which case the area with the sandstones is marked.
+
+[[/images/600px-MinetestWE1.png]]
+
+The marked area is always made visible with a check pattern. In the first example you can not see it, because it is in the ground.
+
+[[/images/600px-MinetestWE2.png]]
+
+
+**Chat Commands**
+
+In the chat prompt, enter `//p set`. In the chat, you are prompted to punch two nodes to set the positions of the two markers.
+
+Punch a nearby node. Be careful of breakable ones such as torches. A black cube reading "1" will appear around the node. This is the marker for WorldEdit position 1.
+
+Walk away from the node you just punched. Now, punch another node. A black cube reading "2" will appear around the node. This is the marker for WorldEdit position 2.
+
+**WorldEdit GUI**
+
+Open the main WorldEdit GUI from your inventory screen. The icon looks like a globe with a red dot in the center.
+
+Press the "Get/Set Positions" button. On the new screen, press the "Set Position 1" button. The inventory screen should close.
+
+Punch a nearby node. Be careful of breakable ones such as torches. A black cube reading "1" will appear around the node. This is the marker for WorldEdit position 1.
+
+Walk away from the node you just punched. Open your inventory again. It should be on the same page as it was before.
+
+Press the "Set Position 2" button. The inventory screen should close.
+
+Now, punch another node. A black cube reading "2" will appear around the node. This is the marker for WorldEdit position 2.
+
+#### Step 2: Region commands
+
+**Chat Commands**
+
+In the chat prompt, enter `//set mese`. In the chat, you will see a message showing the number of nodes set after a small delay.
+
+Look at the place between the two markers: it is now filled with MESE blocks!
+
+The `//set <node>` command fills the region with whatever node you want. It is a region-oriented command, which means it works inside the WorldEdit region only.
+
+Now, try a few different variations, such as `//set torch`, `//set cobble`, and `//set water`.
+
+**WorldEdit GUI**
+
+Open the main WorldEdit GUI from your inventory screen.
+
+Press the "Set Nodes" button. You should see a new screen with various options for setting nodes.
+
+Enter "mese" in the "Name" field. Press Search if you would like to see what the node you just entered looks like.
+
+Press the "Set Nodes" button on this screen. In the chat, you will see a message showing the number of nodes set after a small delay.
+
+Look at the place between the two markers: it is now filled with MESE blocks!
+
+The "Set Nodes" function fills the region with whatever node you want. It is a region-oriented command, which means it works inside the WorldEdit region only.
+
+Now, try a few different variations on the node name, such as "torch", "cobble", and "water".
+
+#### Step 3: Position commands
+
+**Chat Commands**
+
+In the chat prompt, enter `//hollowdome 30 glass`. In the chat, you will see a message showing the number of nodes set after a small delay.
+
+Look around marker 1: it is now surrounded by a hollow glass dome!
+
+The `//hollowdome <radius> <node>` command creates a hollow dome centered around marker 1, made of any node you want. It is a position-oriented command, which means it works around marker 1 and can go outside the WorldEdit region.
+
+**WorldEdit GUI**
+
+Open the main WorldEdit GUI from your inventory screen.
+
+Press the "Sphere/Dome" button. You should see a new screen with various options for making spheres or domes.
+
+Enter "glass" in the "Name" field. Press Search if you would like to see what the node you just entered looks like.
+
+Enter "30" in the "Radius" field.
+
+Press the "Hollow Dome" button on this screen. In the chat, you will see a message showing the number of nodes added after a small delay.
+
+Look around marker 1: it is now surrounded by a hollow glass dome!
+
+The "Hollow Dome" function creates a hollow dome centered around marker 1, made of any node you want. It is a position-oriented command, which means it works around marker 1 and can go outside the WorldEdit region.
+
+#### Step 4: Other commands
+
+**Chat Commands**
+
+There are many more commands than what is shown here. See the [WorldEdit Chat Commands](#worldedit-chat-commands) for a detailed list of them, along with descriptions and examples for every single one.
+
+If you're in-game and forgot how a command works, just use the `/help <command name>` command, without the first forward slash. For example, to see some information about the `//set <node>` command mentioned earlier, simply use `/help /set`.
+
+A very useful command to check out is the `//save <schematic>` command, which can save everything inside the WorldEdit region to a file, stored on the computer hosting the server (the player's computer, in single player mode). You can then later use `//load <schematic>` to load the data in a file into a world, even another world on another computer.
+
+**WorldEdit GUI**
+
+This only scratches the surface of what WorldEdit is capable of. Most of the functions in the WorldEdit GUI correspond to chat commands, and so the [WorldEdit Chat Commands](#worldedit-chat-commands) may be useful if you get stuck.
+
+It is helpful to explore the various buttons in the interface and check out what they do. Learning the chat command interface is also useful if you use WorldEdit intensively - an experienced chat command user can usually work faster than an experienced WorldEdit GUI user.
+
+### WorldEdit Chat Commands
 
 Many commands also have shorter names that can be typed faster. For example, if we wanted to use `//move ? 5`, we could instead type `//m ? 5`. All shortened names are listed below:
 
