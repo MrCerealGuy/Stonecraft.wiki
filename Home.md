@@ -741,7 +741,7 @@ Specifically, all saplings only grow on the following blocks:
 There are different saplings, each sapling grows into a different tree.
 
 | Block | Grows on | Needs light? | Drops | Number of growth stages |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | [[/images/32px-Sapling.png]] Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Tree.png]] Trees, [[/images/32px-Leaves.png]] Leaves and [[/images/32px-Apple.png]] Apples | 2 |
 | [[/images/32px-Jungle_Sapling.png]] Jungle Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Jungle_Tree.png]] Jungle Trees and [[/images/32px-Jungle_Leaves.png]] Jungle Leaves | 2 |
 | [[/images/32px-Acacia_Tree_Sapling.png]] Acacia Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Acacia_Tree.png]] Acacia Trees and [[/images/32px-Acacia_Leaves.png]] Acacia Leaves | 2 |
