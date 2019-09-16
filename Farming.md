@@ -6,7 +6,7 @@
 
 Farmable blocks will spawn either new blocks or yield new items, when mined. All farmable blocks have to be on top of another certain kind of block to grow. Some farmable blocks also need light. The “Maximum profit” column shows the maximum possible outcome a single block will yield, including itself. Please notice: Light level 13 on a farmable crop cannot be achieved at night!
 
-![](/doc/github-wiki/images/Farming_redo.jpg)
+[[/images/Farming_redo.jpg]]
 
 ## Saplings
 
@@ -37,15 +37,15 @@ There are different saplings, each sapling grows into a different tree.
 
 | Block | Grows on | Needs light? | Drops | Stages |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ![](/doc/github-wiki/images/32px-Sapling.png) Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | ![](/doc/github-wiki/images/32px-Tree.png) Trees, ![](/doc/github-wiki/images/32px-Leaves.png) Leaves and ![](/doc/github-wiki/images/32px-Apple.png) Apples | 2 |
-| ![](/doc/github-wiki/images/32px-Jungle_Sapling.png) Jungle Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | ![](/doc/github-wiki/images/32px-Jungle_Tree.png) Jungle Trees and ![](/doc/github-wiki/images/32px-Jungle_Leaves.png) Jungle Leaves | 2 |
-| ![](/doc/github-wiki/images/32px-Acacia_Tree_Sapling.png) Acacia Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | ![](/doc/github-wiki/images/32px-Acacia_Tree.png) Acacia Trees and ![](/doc/github-wiki/images/32px-Acacia_Leaves.png) Acacia Leaves | 2 |
-| ![](/doc/github-wiki/images/32px-Pine_Sapling.png) Pine Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | ![](/doc/github-wiki/images/32px-Pine_Tree.png) Pine Trees and ![](/doc/github-wiki/images/32px-Pine_Needles.png) Pine Needles | 2 |
-| ![](/doc/github-wiki/images/32px-Aspen_Tree_Sapling.png) Aspen Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | ![](/doc/github-wiki/images/32px-Aspen_Tree.png) Aspen Trees and ![](/doc/github-wiki/images/32px-Aspen_Leaves.png) Aspen Leaves | 2 |
-| ![](/doc/github-wiki/images/32px-Cactus.png) Cactus | Any kind of sand | No | ![](/doc/github-wiki/images/32px-Cactus.png) Cacti | 4 |
-| ![](/doc/github-wiki/images/32px-Papyrus.png) Papyrus | Dirt, Dirt with Grass. (Water must be to 3 blocks away) | No | ![](/doc/github-wiki/images/32px-Papyrus.png) Papyri | 4 |
+| [[/images/32px-Sapling.png]] Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Tree.png]] Trees, [[/images/32px-Leaves.png]] Leaves and [[/images/32px-Apple.png]] Apples | 2 |
+| [[/images/32px-Jungle_Sapling.png]] Jungle Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Jungle_Tree.png]] Jungle Trees and [[/images/32px-Jungle_Leaves.png]] Jungle Leaves | 2 |
+| [[/images/32px-Acacia_Tree_Sapling.png]] Acacia Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Acacia_Tree.png]] Acacia Trees and [[/images/32px-Acacia_Leaves.png]] Acacia Leaves | 2 |
+| [[/images/32px-Pine_Sapling.png]] Pine Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Pine_Tree.png]] Pine Trees and [[/images/32px-Pine_Needles.png]] Pine Needles | 2 |
+| [[/images/32px-Aspen_Tree_Sapling.png]] Aspen Sapling | Dirt, Dirt with Grass, Dirt with Grass and Footsteps, Dirt with Dry Grass, Dirt with Snow, Soil, Wet Soil, Desert Sand Soil, Wet Desert Sand Soil | No | [[/images/32px-Aspen_Tree.png]] Aspen Trees and [[/images/32px-Aspen_Leaves.png]] Aspen Leaves | 2 |
+| [[/images/32px-Cactus.png]] Cactus | Any kind of sand | No | [[/images/32px-Cactus.png]] Cacti | 4 |
+| [[/images/32px-Papyrus.png]] Papyrus | Dirt, Dirt with Grass. (Water must be to 3 blocks away) | No | [[/images/32px-Papyrus.png]] Papyri | 4 |
 | Group:flora | Dirt with Grass | Yes, 13 or higher | Flora blocks of the same kind | 1 |
-| Group:flora | Desert Sand | No | ![](/doc/github-wiki/images/32px-Dry_Shrub.png) Dry Shrub | 1 |
+| Group:flora | Desert Sand | No | [[/images/32px-Dry_Shrub.png]] Dry Shrub | 1 |
 
 ## Plants, Food and Utensils
 
@@ -99,28 +99,28 @@ There are different saplings, each sapling grows into a different tree.
 
 | Plant | Name | Stages | Item | Itemstring |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| ![](/doc/github-wiki/images/40px-Farming_barley_7_(farming_redo).png) | Barley | 7 | ![](/doc/github-wiki/images/40px-Farming_barley.png) | farming:barley |
-| ![](/doc/github-wiki/images/40px-Farming_beanpole_5_(farming_redo).png) | Beans (green) | 5 | ![](/doc/github-wiki/images/40px-Farming_beans_(farming_redo).png) | farming:beans |
-| ![](/doc/github-wiki/images/40px-Farming_beetroot_5_(farming_redo).png) | Beetroot | 5 | ![](/doc/github-wiki/images/40px-Farming_beetroot_(farming_redo).png) | farming:beetroot |
-| ![](/doc/github-wiki/images/40px-Farming_blueberry_4_(farming_redo).png) | Blueberries | 4 | ![](/doc/github-wiki/images/40px-Farming_blueberries_(farming_redo).png) | farming:blueberry |
-| ![](/doc/github-wiki/images/40px-Farming_carrot_8_(farming_redo).png) | Carrot | 8 | ![](/doc/github-wiki/images/40px-Farming_carrot_(farming_redo).png) | farming:carrot |
-| ![](/doc/github-wiki/images/40px-Farming_chili_8_(farming_redo).png) | Chili | 8 | ![](/doc/github-wiki/images/40px-Farming_chili_pepper_(farming_redo).png) | farming:chili |
-| ![](/doc/github-wiki/images/40px-Farming_cocoa_4_(farming_redo).png) | Cocoa | 4 | ![](/doc/github-wiki/images/40px-Farming_cocoa_beans_(farming_redo).png) | farming:cocoa |
-| ![](/doc/github-wiki/images/40px-Farming_coffee_5_(farming_redo).png) | Coffee | 5 | ![](/doc/github-wiki/images/40px-Farming_coffee_beans_(farming_redo).png) | farming:coffee |
-| ![](/doc/github-wiki/images/40px-Farming_corn_8_(farming_redo).png) | Corn | 8 | ![](/doc/github-wiki/images/40px-Farming_corn_(farming_redo).png) | farming:corn |
-| ![](/doc/github-wiki/images/40px-Farming_cotton_8_(farming_redo).png) | Cotton | 8 | ![](/doc/github-wiki/images/40px-Farming_cotton_(farming_redo).png) | farming:cotton |
-| ![](/doc/github-wiki/images/40px-Farming_cucumber_4_(farming_redo).png) | Cucumber | 4 | ![](/doc/github-wiki/images/40px-Farming_cucumber_(farming_redo)r.png) | farming:cucumber |
-| ![](/doc/github-wiki/images/40px-Crops_garlic_plant_5_(farming_redo).png) | Garlic | 5 | ![](/doc/github-wiki/images/40px-Crops_garlic_(farming_redo).png) | farming:garlic |
-| ![](/doc/github-wiki/images/40px-Farming_grapes_8_(farming_redo).png) | Grapes | 8 | ![](/doc/github-wiki/images/40px-Farming_grapes_(farming_redo).png) | farming:grapes |
-| ![](/doc/github-wiki/images/40px-Farming_hemp_8_(farming_redo).png) | Hemp | 8 | ![](/doc/github-wiki/images/40px-Farming_hemp_leaf_(farming_redo).png) | farming:hemp |
-| ![](/doc/github-wiki/images/40px-Farming_melon_top_(farming_redo).png) | Melon | 8 | ![](/doc/github-wiki/images/40px-Farming_melon_slice_(farming_redo).png) | farming:melon |
-| ![](/doc/github-wiki/images/40px-Crops_onion_plant_5_(farming_redo).png) | Onion | 5 | ![](/doc/github-wiki/images/40px-Crops_onion_(farming_redo).png) | farming:onion |
-| ![](/doc/github-wiki/images/40px-Crops_pepper_plant_5_(farming_redo).png) | Pepper | 5 | ![](/doc/github-wiki/images/40px-Crops_pepper_(farming_redo).png) | farming:pepper |
-| ![](/doc/github-wiki/images/40px-Farming_pineapple_8_(farming_redo).png) | Pineapple | 8 | ![](/doc/github-wiki/images/40px-Farming_pineapple_(farming_redo).png) | farming:pineapple |
-| ![](/doc/github-wiki/images/40px-Farming_potato_4_(farming_redo).png) | Potato | 4 | ![](/doc/github-wiki/images/40px-Farming_potato_(farming_redo).png) | farming:potato |
-| ![](/doc/github-wiki/images/40px-Farming_pea_5_(farming_redo).png) | Peas | 5 | ![](/doc/github-wiki/images/40px-Farming_pea_peas_(farming_redo).png) | farming:peas |
-| ![](/doc/github-wiki/images/40px-Farming_pumpkin_8_(farming_redo).png) | Pumpkin | 8 | ![](/doc/github-wiki/images/40px-Farming_pumpkin_top_(farming_redo).png) | farming:pumpkin |
-| ![](/doc/github-wiki/images/40px-Farming_raspberry_4_(farming_redo).png) | Raspberries | 4 | ![](/doc/github-wiki/images/40px-Farming_raspberries_(farming_redo).png) | farming:raspberry |
-| ![](/doc/github-wiki/images/40px-Farming_rhubarb_3_(farming_redo).png) | Rhubarb | 3 | ![](/doc/github-wiki/images/40px-Farming_rhubarb_(farming_redo).png) | farming:rhubarb |
-| ![](/doc/github-wiki/images/40px-Farming_tomato_(farming_redo).png) | Tomato | 8 | ![](/doc/github-wiki/images/40px-Farming_tomato_8_(farming_redo).png) | farming:tomato |
-| ![](/doc/github-wiki/images/40px-Farming_wheat_8_(farming_redo).png) | Wheat | 8 | ![](/doc/github-wiki/images/40px-Farming_wheat_(farming_redo).png) | farming:wheat |
+| [[/images/40px-Farming_barley_7_(farming_redo).png]] | Barley | 7 | [[/images/40px-Farming_barley.png]] | farming:barley |
+| [[/images/40px-Farming_beanpole_5_(farming_redo).png]] | Beans (green) | 5 | [[/images/40px-Farming_beans_(farming_redo).png]] | farming:beans |
+| [[/images/40px-Farming_beetroot_5_(farming_redo).png]] | Beetroot | 5 | [[/images/40px-Farming_beetroot_(farming_redo).png]] | farming:beetroot |
+| [[/images/40px-Farming_blueberry_4_(farming_redo).png]] | Blueberries | 4 | [[/images/40px-Farming_blueberries_(farming_redo).png]] | farming:blueberry |
+| [[/images/40px-Farming_carrot_8_(farming_redo).png]] | Carrot | 8 | [[/images/40px-Farming_carrot_(farming_redo).png]] | farming:carrot |
+| [[/images/40px-Farming_chili_8_(farming_redo).png]] | Chili | 8 | [[/images/40px-Farming_chili_pepper_(farming_redo).png]] | farming:chili |
+| [[/images/40px-Farming_cocoa_4_(farming_redo).png]] | Cocoa | 4 | [[/images/40px-Farming_cocoa_beans_(farming_redo).png]] | farming:cocoa |
+| [[/images/40px-Farming_coffee_5_(farming_redo).png]] | Coffee | 5 | [[/images/40px-Farming_coffee_beans_(farming_redo).png]] | farming:coffee |
+| [[/images/40px-Farming_corn_8_(farming_redo).png]] | Corn | 8 | [[/images/40px-Farming_corn_(farming_redo).png]] | farming:corn |
+| [[/images/40px-Farming_cotton_8_(farming_redo).png]] | Cotton | 8 | [[/images/40px-Farming_cotton_(farming_redo).png]] | farming:cotton |
+| [[/images/40px-Farming_cucumber_4_(farming_redo).png]] | Cucumber | 4 | [[/images/40px-Farming_cucumber_(farming_redo)r.png]] | farming:cucumber |
+| [[/images/40px-Crops_garlic_plant_5_(farming_redo).png]] | Garlic | 5 | [[/images/40px-Crops_garlic_(farming_redo).png]] | farming:garlic |
+| [[/images/40px-Farming_grapes_8_(farming_redo).png]] | Grapes | 8 | [[/images/40px-Farming_grapes_(farming_redo).png]] | farming:grapes |
+| [[/images/40px-Farming_hemp_8_(farming_redo).png]] | Hemp | 8 | [[/images/40px-Farming_hemp_leaf_(farming_redo).png]] | farming:hemp |
+| [[/images/40px-Farming_melon_top_(farming_redo).png]] | Melon | 8 | [[/images/40px-Farming_melon_slice_(farming_redo).png]] | farming:melon |
+| [[/images/40px-Crops_onion_plant_5_(farming_redo).png]] | Onion | 5 | [[/images/40px-Crops_onion_(farming_redo).png]] | farming:onion |
+| [[/images/40px-Crops_pepper_plant_5_(farming_redo).png]] | Pepper | 5 | [[/images/40px-Crops_pepper_(farming_redo).png]] | farming:pepper |
+| [[/images/40px-Farming_pineapple_8_(farming_redo).png]] | Pineapple | 8 | [[/images/40px-Farming_pineapple_(farming_redo).png]] | farming:pineapple |
+| [[/images/40px-Farming_potato_4_(farming_redo).png]] | Potato | 4 | [[/images/40px-Farming_potato_(farming_redo).png]] | farming:potato |
+| [[/images/40px-Farming_pea_5_(farming_redo).png]] | Peas | 5 | [[/images/40px-Farming_pea_peas_(farming_redo).png]] | farming:peas |
+| [[/images/40px-Farming_pumpkin_8_(farming_redo).png]] | Pumpkin | 8 | [[/images/40px-Farming_pumpkin_top_(farming_redo).png]] | farming:pumpkin |
+| [[/images/40px-Farming_raspberry_4_(farming_redo).png]] | Raspberries | 4 | [[/images/40px-Farming_raspberries_(farming_redo).png]] | farming:raspberry |
+| [[/images/40px-Farming_rhubarb_3_(farming_redo).png]] | Rhubarb | 3 | [[/images/40px-Farming_rhubarb_(farming_redo).png]] | farming:rhubarb |
+| [[/images/40px-Farming_tomato_(farming_redo).png]] | Tomato | 8 | [[/images/40px-Farming_tomato_8_(farming_redo).png]] | farming:tomato |
+| [[/images/40px-Farming_wheat_8_(farming_redo).png]] | Wheat | 8 | [[/images/40px-Farming_wheat_(farming_redo).png]] | farming:wheat |

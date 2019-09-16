@@ -34,7 +34,7 @@
 
 Pipeworks is used for crafting and usage of pipes and tubes. In addition to providing pipes for transporting liquids and tubes for transporting items, it also contains a number of devices for working with them. Here's what it looks like:
 
-![](/doc/github-wiki/images/Pipeworks.png)
+[[/images/Pipeworks.png]]
 
 Mesecons is recommended as well for the best possible experience.
 
@@ -42,7 +42,7 @@ Crafting recipes noted here apply only for plain Pipeworks. If Technic is instal
 
 ### Fluid transport
 
-![](/doc/github-wiki/images/FluidTransport.png)
+[[/images/FluidTransport.png]]
 
 #### Pipes
 
@@ -56,17 +56,17 @@ Pipes "light up" when they contain liquid.
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftPipe.png)
+[[/images/CraftPipe.png]]
 
 #### Straight-only pipes
 
-![](/doc/github-wiki/images/StraightPipes.png)
+[[/images/StraightPipes.png]]
 
 In some cases, you may need to run several pipes in parallel, in a confined space.  If you tried to use normal pipes for this purpose, they'd just all connect to one another, which you likely didn't want.  To deal with this, use straight-only pipes.  Aside from only connecting at their ends, their main distinguishing mark is the gray line running the length of the pipe (i.e. a "straight" line).
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftStraightPipe.png)
+[[/images/CraftStraightPipe.png]]
 
 #### Spigots
 
@@ -76,7 +76,7 @@ Spigots only connect from one side.
 
 Connecting a spigot to a pipe carrying water makes water flow out of the bottom of the spigot.
 
-![](/doc/github-wiki/images/CraftSpigot.png)
+[[/images/CraftSpigot.png]]
 
 #### Pumps
 
@@ -86,7 +86,7 @@ Pumps can be connected to pipes from above. Pipes do not connect to pumps from t
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftPump.png)
+[[/images/CraftPump.png]]
 
 #### Valves
 
@@ -94,7 +94,7 @@ Valves control fluid flow. When active, valves allow liquids to flow through the
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftValve.png)
+[[/images/CraftValve.png]]
 
 #### Storage Tanks
 
@@ -105,7 +105,7 @@ Storage tanks can be connected to pipes from above or below. Pipes do not connec
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftStorageTank.png)
+[[/images/CraftStorageTank.png]]
 
 #### Gratings
 
@@ -113,7 +113,7 @@ Gratings are decorative items that appear similar to fine metal grids used as ba
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftGrating.png)
+[[/images/CraftGrating.png]]
 
 #### Sealed/Airtight Pipe Entries
 
@@ -123,7 +123,7 @@ Sealed/airtight pipe entries can be connected to pipes from the sides, the top, 
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftPipeEntry.png)
+[[/images/CraftPipeEntry.png]]
 
 #### Flow Sensors
 
@@ -131,29 +131,29 @@ Flow sensors output a Mesecons signal when liquid is present in it, and otherwis
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftFlowSensor.png)
+[[/images/CraftFlowSensor.png]]
 
 ### Item Transport
 
-![](/doc/github-wiki/images/ItemTransport.png)
+[[/images/ItemTransport.png]]
 
 #### Base materials/items
 
 The various tubes seen below are made from plastic sheeting, which is a three-step process to make and is an essential part of pipeworks.  First, craft some leaves (anything in the "leaves" group) to get oil:
 
-![](/doc/github-wiki/images/craft-oil.png)
+[[/images/craft-oil.png]]
 
 Then cook that into paraffin:
 
-![](/doc/github-wiki/images/oil-to-paraffin.png)
+[[/images/oil-to-paraffin.png]]
 
 Finally, cook the paraffin into plastic:
 
-![](/doc/github-wiki/images/paraffin-to-plastic.png)
+[[/images/paraffin-to-plastic.png]]
 
 A couple of objects in pipeworks require one or more gears. Craft those with steel ingots and stone, like so:
 
-![](/doc/github-wiki/images/CraftGear.png)
+[[/images/CraftGear.png]]
 
 #### Tubes
 
@@ -163,7 +163,7 @@ Breaking a tube carrying items simply drops the items onto the ground.
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftTube.png)
+[[/images/CraftTube.png]]
 
 #### Chests
 
@@ -181,7 +181,7 @@ Locked chests from the default game connect to tubes and recieve items as ordina
 
 Ordinary furnaces found in the default game connect to tubes from every side except the front.
 
-![](/doc/github-wiki/images/Furnaces.png)
+[[/images/Furnaces.png]]
 
 Fuel items can be added to furnaces from the bottom, and items to be smelted can be added from the back. Smelted items can be removed from them using filters/injectors.
 
@@ -199,7 +199,7 @@ Filters/injectors cannot be dug if they contain any items in their inventory.
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftFilter.png)
+[[/images/CraftFilter.png]]
 
 #### Mese Filters/Injectors
 
@@ -213,19 +213,19 @@ Mese filters/injectors cannot be dug if they contain any items in their inventor
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftMeseFilter.png)
+[[/images/CraftMeseFilter.png]]
 
 #### Mese Sorting Tubes
 
 Mese sorting tubes are special tubes that can be used to sort items or force them to move in a certain direction at junctions.
 
-![](/doc/github-wiki/images/SortingTube.png)
+[[/images/SortingTube.png]]
 
 When placed, each direction the tube has a connection to has a distinct color.
 
 Right clicking the tube brings up a form similar to the following:
 
-![](/doc/github-wiki/images/MeseSortingTubeForm.png)
+[[/images/MeseSortingTubeForm.png]]
 
 Each row is associated with the color on the left side.
 
@@ -241,23 +241,23 @@ When you place an item in these slots, you're placing ghosts only.  That is, onl
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftMeseTube1.png)
+[[/images/CraftMeseTube1.png]]
 
 Or alternatively:
 
-![](/doc/github-wiki/images/CraftMeseTube2.png)
+[[/images/CraftMeseTube2.png]]
 
 #### Detector Tubes
 
 Detector tubes are special tubes that output a Mesecons signal when an item passes through them.
 
-![](/doc/github-wiki/images/DetectorTube.png)
+[[/images/DetectorTube.png]]
 
 The tubes turn off again when the item leaves.
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftDetectorTube.png)
+[[/images/CraftDetectorTube.png]]
 
 #### Lua controlled Tubes
 
@@ -279,23 +279,23 @@ You can craft lua controlled tubes with a luacontroller and a sorting tube.
 
 Accelerator tubes are special tubes that transport items significantly faster than normal tubes. They appear similar to normal tubes, except with a greenish-blue tint.
 
-![](/doc/github-wiki/images/AcceleratorTube.png)
+[[/images/AcceleratorTube.png]]
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftAcceleratorTube.png)
+[[/images/CraftAcceleratorTube.png]]
 
 #### Teleporter Tubes
 
 Teleporter tubes are special tubes that move items to other teleporter tubes, regardless of the distance separating them.
 
-![](/doc/github-wiki/images/TeleporterTube.png)
+[[/images/TeleporterTube.png]]
 
 Putting items into the tube via tube-related devices causes them to be teleported.
 
 Right clicking a teleporter tube brings up a form allowing entry of a channel string, similar to the following:
 
-![](/doc/github-wiki/images/TeleporterTubeForm.png)
+[[/images/TeleporterTubeForm.png]]
 
 Only teleporter tubes that have the same channel will be linked together and allow items to pass through.
 
@@ -309,17 +309,17 @@ If an item enters a teleporter tube, and there are multiple possible teleporter 
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftTeleporterTube.png)
+[[/images/CraftTeleporterTube.png]]
 
 #### Autocrafters
 
 Autocrafters are devices that can automatically follow craft recipes to make new items.
 
-![](/doc/github-wiki/images/Autocrafter.png)
+[[/images/Autocrafter.png]]
 
 Right clicking an autocrafter brings up a form similar to the following:
 
-![](/doc/github-wiki/images/AutocrafterForm.png)
+[[/images/AutocrafterForm.png]]
 
 The slots in the top left of the form represent a crafting grid, where items can be arranged in the pattern of a craft recipe. Like the Mese sorting tube, items placed in these slots are ghosts, i.e. copies of what you placed.  Removing an item simply deletes it.
 
@@ -337,7 +337,7 @@ When sufficient materials are present in the autocrafter's inventory to craft ac
 
 Here's how you build it:
 
-![](/doc/github-wiki/images/CraftAutocrafter.png)
+[[/images/CraftAutocrafter.png]]
 
 #### Deployers
 
@@ -345,11 +345,11 @@ Deployers are devices that place blocks as a player would if one were standing a
 
 Deployers act only when activated via a Mesecons signal.  On receipt of a signal, they place the next item in their inventory, and if there's something in the way of the deployer's output, that object gets pushed aside first.
 
-![](/doc/github-wiki/images/Deployer.png)
+[[/images/Deployer.png]]
 
 Right clicking a deployer brings up a form similar to the following:
 
-![](/doc/github-wiki/images/DeployerForm.png)
+[[/images/DeployerForm.png]]
 
 The slots in the top of the form are the deployer's inventory, storing materials that are placed when the deployer activates. They are taken in order from left to right, top to bottom. New items can be added here using tube-related devices.
 
@@ -359,7 +359,7 @@ Upon activation, a deployer places a node from its inventory into the space dire
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftDeployer.png)
+[[/images/CraftDeployer.png]]
 
 #### Node Breakers
 
@@ -367,19 +367,19 @@ Node breakers are devices that dig blocks as a player would if one were standing
 
 Node breakers act only when activated via a Mesecons signal.
 
-![](/doc/github-wiki/images/NodeBreaker.png)
+[[/images/NodeBreaker.png]]
 
 Upon activation, a node breaker digs the node in the space directly adjacent to its front side if and only if the node is non-liquid, diggable, and not air or unloaded. The front side is the face with the "mouth" with thin interleaved lines resembling a shredder.
 
 When you right-click on it, you get a form similar to the following:
 
-![](/doc/github-wiki/images/NodeBreaker-form.png)
+[[/images/NodeBreaker-form.png]]
 
 The single slot at the top is for you to add in a custom digging tool.  By default, the nodebreaker digs "by hand", but you could for example put a pick, shovel, tree tap, or whatever else you want here as long as it's a viable tool.
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftNodeBreaker.png)
+[[/images/CraftNodeBreaker.png]]
 
 Note: in the past, one used a mese pick to construct a nodebreaker, which it also used as its default tool.  This is no longer the case.  Old nodebreakers that had nothing in the tool slot will automatically be populated with a mese pick.
 
@@ -389,11 +389,11 @@ Sand tubes are special tubes that vacuum up free items around them. When an item
 
 Sand tubes have an effective radius of 2 meters (nodes). Outside of this sphere, items are unaffected.
 
-![](/doc/github-wiki/images/SandTube.png)
+[[/images/SandTube.png]]
 
 Here's how you craft it:
 
-![](/doc/github-wiki/images/CraftSandTube.png)
+[[/images/CraftSandTube.png]]
 
 #### Mese Sand Vacuum Tubes
 
@@ -403,12 +403,12 @@ To change the range of a mese sand tube, change the distance specified in the fo
 
 The number entered here can be anywhere from 0 (the default) to 8; it represents a sort of cubic radius from the tube, thus the default is to only pick up items within the tube's 1x1x1 node, but, if one entered "5", the tube would pick up items in an 11x11x11 cube.
 
-![](/doc/github-wiki/images/MeseSandTubeForm.png)
+[[/images/MeseSandTubeForm.png]]
 
 Crafts are similar to the mese sorting tube:
 
-![](/doc/github-wiki/images/CraftMeseSandTube1.png)
+[[/images/CraftMeseSandTube1.png]]
 
 ...or using mese crystal fragments and a regular sand tube:
 
-![](/doc/github-wiki/images/CraftMeseSandTube2.png)
+[[/images/CraftMeseSandTube2.png]]
