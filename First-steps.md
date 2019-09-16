@@ -32,7 +32,7 @@ Note: Some settings need huge cpu consumption so it can be laggy for most player
 
 In Stonecraft you can download and install addititonal content like mods or texture packs developed from the Stonecraft/Minetest community.
 
-![](/doc/github-wiki/images/600px-Mainmenu-Content.png)
+![](/images/600px-Mainmenu-Content.png)
 
 In the screenshot below I've installed the mod 'advtrains'. You can rename or uninstall the package if you want.
 
