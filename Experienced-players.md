@@ -21,11 +21,11 @@
 
 To protect your area from griefing by other player, choose the first corner on the ground of your area you want to protect. Then open the console with F10 and set the marker with **/area_pos1**.
 
-![](/doc/wiki-images/areapos1.jpg)
+![](/doc/github-wiki/images/areapos1.jpg)
 
 Now select the second corner in opposite direction of the first corner above the ground and set the marker with the command **/area_pos2**.
 
-![](/doc/wiki-images/areapos2.jpg)
+![](/doc/github-wiki/images/areapos2.jpg)
 
 Now it's time to protect your area with **/protect &lt;description&gt;**, eg. /protect "My Home".
 
@@ -37,23 +37,23 @@ Example:
 
 If you find an interesting location, then you can place a receiver pad.
 
-![](/doc/wiki-images/teleporter1.jpg)
+![](/doc/github-wiki/images/teleporter1.jpg)
 
 Do a right-click on the pad. You have enter a name and a optional description for your receiver pad. For servers you can make your receiver pad public for other players.
 
-![](/doc/wiki-images/teleporter2.jpg)
+![](/doc/github-wiki/images/teleporter2.jpg)
 
 Now your receiver pad is placed. At home you can place a teleporter pad.
 
-![](/doc/wiki-images/teleporter3.jpg)
+![](/doc/github-wiki/images/teleporter3.jpg)
 
 Do a right-click on the pad and select your receiver pad.
 
-![](/doc/wiki-images/teleporter4.jpg)
+![](/doc/github-wiki/images/teleporter4.jpg)
 
 Now you have linked the teleporter with the receiver pad.
 
-![](/doc/wiki-images/teleporter5.jpg)
+![](/doc/github-wiki/images/teleporter5.jpg)
 
 ## Special Controls
 
@@ -260,7 +260,7 @@ The _auth.txt_ file is written periodically and at shutdown, so you should edit 
 
 WorldEdit is an in-game world editor. Use it to repair griefing, or just create awesome buildings in seconds.
 
-![](/doc/wiki-images/600px-WorldEdit.png)
+![](/doc/github-wiki/images/600px-WorldEdit.png)
 
 ### WorldEdit Basics
 
@@ -283,11 +283,11 @@ Here are two examples:
 
 Left or right-click sets two marks, in which case the area with the sandstones is marked.
 
-![](/doc/wiki-images/600px-MinetestWE1.png)
+![](/doc/github-wiki/images/600px-MinetestWE1.png)
 
 The marked area is always made visible with a check pattern. In the first example you can not see it, because it is in the ground.
 
-![](/doc/wiki-images/600px-MinetestWE2.png)
+![](/doc/github-wiki/images/600px-MinetestWE2.png)
 
 
 **Chat Commands**

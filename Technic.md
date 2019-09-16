@@ -70,14 +70,14 @@
 
 Become an engineer in Stonecraft! From simple water-wheel ore proccessing centers, to massive nuclear-powered force-field networks!
 
-![](/doc/wiki-images/Technic_Screenshot.png)
+![](/doc/github-wiki/images/Technic_Screenshot.png)
 
-* ![](/doc/wiki-images/technic_mv_alloy_furnace_front.png) [Machines](#machines)
-* ![](/doc/wiki-images/technic_mv_compressor_front.png) [Consumers](#consumers)
-* ![](/doc/wiki-images/technic_hv_generator_front.png) [Generators](#generators)
-* ![](/doc/wiki-images/technic_mithril_chest_front.png) [Chests](#chests)
-* ![](/doc/wiki-images/technic_uranium_ingot.png) [Resources](#resources)
-* ![](/doc/wiki-images/technic_mining_laser_mk3.png) [Tools](#tools)
+* ![](/doc/github-wiki/images/technic_mv_alloy_furnace_front.png) [Machines](#machines)
+* ![](/doc/github-wiki/images/technic_mv_compressor_front.png) [Consumers](#consumers)
+* ![](/doc/github-wiki/images/technic_hv_generator_front.png) [Generators](#generators)
+* ![](/doc/github-wiki/images/technic_mithril_chest_front.png) [Chests](#chests)
+* ![](/doc/github-wiki/images/technic_uranium_ingot.png) [Resources](#resources)
+* ![](/doc/github-wiki/images/technic_mining_laser_mk3.png) [Tools](#tools)
 
 ## Machines
 
@@ -97,13 +97,13 @@ Circuits are also grouped into 3 different categories based on how much power th
 
 The first step to working with the more advanced machines are to get a basic electrical circuit set up for converting coal into power for other machines. This will rely on the following:
 
-![](/doc/wiki-images/LV_Fuel_Fired_Generator_Crafting.png)
+![](/doc/github-wiki/images/LV_Fuel_Fired_Generator_Crafting.png)
 1x LV Fuel Fired Generator
 
-![](/doc/wiki-images/Switching_station_crafting.png)
+![](/doc/github-wiki/images/Switching_station_crafting.png)
 1x Switching station
 
-![](/doc/wiki-images/LV_cable_Crafting.png)
+![](/doc/github-wiki/images/LV_cable_Crafting.png)
 2x LV Cable
 
 The generator and switching station should be placed side-by-side with the wire underneath connecting both of them. Once this is done, additional consumers can be added to the network. A grinder or extractor are both good choices to expand the capabilities of the coal-fired smelter and coal-fired alloy furnace that you already have.
@@ -472,7 +472,7 @@ Two forms of concrete are available as building blocks: ordinary "concrete" and 
 
 Concrete can also be used to make fences. They act just like wooden fences, but aren't flammable. Confusingly, the item that corresponds to a wooden "fence" is called "concrete post". Posts placed adjacently will implicitly create fence between them. Fencing also appears between a post and adjacent concrete block.
 
-### Latex ![](/doc/wiki-images/technic_raw_latex.png)
+### Latex ![](/doc/github-wiki/images/technic_raw_latex.png)
 
 Latex is used for manufacturing rubber, which is heavily used for the medium- and high-voltage components within Technic. Latex can be harvested directly from rubber trees (look for the pale green/seafoam leaves) using the tree tap like any other tool. Rubber trees regenerate their latex supplies after about a day.
 
@@ -554,11 +554,11 @@ When there are electrical networks of multiple tiers, it can be appealing to gen
 
 Technic, if activated, replaces the basic Stonecraft's single type of chest with a range of chests that have different sizes and features. The chest types are identified by the materials from which they are made; the better chests are made from more exotic materials. The chest types form a linear sequence, each being (with one exception noted below) strictly more powerful than the preceding one. The sequence begins with the wooden chest from the basic game, and each later chest type is built by upgrading a chest of the preceding type. The chest types are:
 
-* ![](/doc/wiki-images/technic_iron_chest_front.png) Iron chest, 9x10 slots
-* ![](/doc/wiki-images/technic_copper_chest_front.png) Copper chest, 10x10 slots
-* ![](/doc/wiki-images/technic_silver_chest_front.png) Silver chest, 11x10 slots. Can also be named.
-* ![](/doc/wiki-images/technic_gold_chest_front.png) Gold chest, 12x10 slots. Can be named and given a unique color.
-* ![](/doc/wiki-images/technic_mithril_chest_front.png) Mithril chest, 13x10 slots. **Note:** The mithril chest is not implemented yet, but when implemented will allow for connecting chests around the world to a shared network.
+* ![](/doc/github-wiki/images/technic_iron_chest_front.png) Iron chest, 9x10 slots
+* ![](/doc/github-wiki/images/technic_copper_chest_front.png) Copper chest, 10x10 slots
+* ![](/doc/github-wiki/images/technic_silver_chest_front.png) Silver chest, 11x10 slots. Can also be named.
+* ![](/doc/github-wiki/images/technic_gold_chest_front.png) Gold chest, 12x10 slots. Can be named and given a unique color.
+* ![](/doc/github-wiki/images/technic_mithril_chest_front.png) Mithril chest, 13x10 slots. **Note:** The mithril chest is not implemented yet, but when implemented will allow for connecting chests around the world to a shared network.
 
 The iron and later chests have the ability to sort their contents, when commanded by a button in their interaction forms. Item types are sorted in the same order used in the unified_inventory craft guide. The copper and later chests also have an auto-sorting facility that can be enabled from the interaction form. An auto-sorting chest automatically sorts its contents whenever a player closes the chest. The contents will then usually be in a sorted state when the chest is opened, but may not be if pneumatic tubes have operated on the chest while it was closed, or if two players have the chest open simultaneously.
 
@@ -574,23 +574,23 @@ As with the chest of the basic Stonecraft game, each chest type comes in both lo
 
 Tools in Technic fall into two categories: manual and electric. Both sets of tools are unstackable in the inventory. They have limited durability that is reduced during use (they disappear after they hit 0 durability). Manual tools can be regenerated by using the Tool Workshop, so that valuable tools, such as mese or diamond tools can be preserved. Electric tools require charging in Battery Boxes (of any voltage) and will not be destroyed when they reach 0 charge. Higher levels of electric tools are more powerful and contain more charge so they work longer.
 
-### Chainsaw ![](/doc/wiki-images/technic_chainsaw.png)
+### Chainsaw ![](/doc/github-wiki/images/technic_chainsaw.png)
 
 This electric tool speeds up harvesting of wood by allowing the harvesting of an entire tree in a single click. Just click on any part of a tree, and the wood and leaves of that tree at that point and above will be cut and dropped on the ground as blocks. It has enough charge to cut down about 5 trees before running out of power.
 
 **Note:** If you can't find the drops from using the chainsaw, dig around as they can be buried under neighbouring terrain blocks.
 
-### Flashlight ![](/doc/wiki-images/technic_flashlight.png)
+### Flashlight ![](/doc/github-wiki/images/technic_flashlight.png)
 
 This electric tool illumates the area in front of the player. While it is electric, and so requires charging, to use it one only needs to equip it. Punching with this tool does nothing.
 
-### Lava can ![](/doc/wiki-images/technic_lava_can.png)
+### Lava can ![](/doc/github-wiki/images/technic_lava_can.png)
 
 The lava can works similarly to the bucket tool and the water can, but instead of carrying water, it can carry lava source blocks (the ones that aren't animated), up to 8 at a time. To use, simply equip and click on lava source blocks (they will highlight in black). Then clicking anywhere where there isn't a lava source block will place them again.
 
 **Warning:** Be careful where you place these source blocks! Since you're placing lava source blocks, lava will flow out of them and may trap or burn you depending on where you are.
 
-### Mining drill ![](/doc/wiki-images/technic_mining_drill.png) ![](/doc/wiki-images/technic_mining_drill_mk2.png) ![](/doc/wiki-images/technic_mining_drill_mk3.png)
+### Mining drill ![](/doc/github-wiki/images/technic_mining_drill.png) ![](/doc/github-wiki/images/technic_mining_drill_mk2.png) ![](/doc/github-wiki/images/technic_mining_drill_mk3.png)
 
 This electric tool operates similarly to a pickaxe, though every block takes exactly one click to drill out. While the Mining Laser allows for faster collection of bulk minerals, it's cutting path can sometimes be undesirable, and the mining drill is useful in these instances.
 
@@ -598,25 +598,25 @@ The higher levels of the mining drill allow for drilling more blocks at once, su
 
 **Advice:** Since these tools require substantially more diamonds than the mining laser, and yet drills slower, it is suggested that a mining laser be built first.
 
-### Mining laser ![](/doc/wiki-images/technic_mining_laser_mk1.png) ![](/doc/wiki-images/technic_mining_laser_mk2.png) ![](/doc/wiki-images/technic_mining_laser_mk3.png)
+### Mining laser ![](/doc/github-wiki/images/technic_mining_laser_mk1.png) ![](/doc/github-wiki/images/technic_mining_laser_mk2.png) ![](/doc/github-wiki/images/technic_mining_laser_mk3.png)
 
 This electric tool is a substantial upgrade above the pickaxe that you start mining with. The laser works by drilling directly forward 7 blocks making a path that's roughly 1-block in diameter. The laser is electric, requiring charging in a battery box (any voltage). As soon as an LV electrical system is set up, this is a great next step.
 
-### Sonic screwdriver ![](/doc/wiki-images/technic_sonic_screwdriver.png)
+### Sonic screwdriver ![](/doc/github-wiki/images/technic_sonic_screwdriver.png)
 
 This electric tool is used for rotating nodes, much like the default Screwdriver tool, but loses charge instead of durability. This is useful for any nodes which have a "front" direction, like stairs, machines, furniture, etc. Nodes are rotated around the Y-axes (vertical).
 
-### Tree tap ![](/doc/wiki-images/technic_tree_tap.png)
+### Tree tap ![](/doc/github-wiki/images/technic_tree_tap.png)
 
 This manual tool allows for harvesting latex from rubber trees. Extracting latex can be done by hitting rubber trees with it yields for 1 latex. The rubber tree will regenerate its latex supply over the course of a day.
 
-### Water can ![](/doc/wiki-images/technic_water_can.png)
+### Water can ![](/doc/github-wiki/images/technic_water_can.png)
 
 The water can works similarly to the normal bucket tool, but it can hold 16 `water_source` (the water blocks that don't look like they're flowing) blocks instead of 1. To use, simply equip the water can and click on water source blocks (they will highlight in black). Then clicking anywhere where there isn't a `water_source` block with the water can equipped will place them.
 
 **Warning:** Be careful where you place these source blocks! Since you're placing water source blocks, water will flow out of them and may trap or drown you depending on where you are.
 
-### Wrench ![](/doc/wiki-images/technic_wrench.png)
+### Wrench ![](/doc/github-wiki/images/technic_wrench.png)
 
 The manual tool allows for moving blocks which contain an inventory, like chests. A shift-right-click on a machine/chest will immediately add it to the inventory.
 
@@ -724,55 +724,55 @@ For the reactor to operate and not melt down, it insists on the inner 7x7x7 port
 
 First we build the first layer consisting of 9x9 concrete blocks. If you don't want use concrete for your reactor, you can start with 7x7 blast-resistant concrete blocks.
 
-![](/doc/wiki-images/Nuclear_Reactor_1.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_1.png)
 
 Now we have to build a 7x7 layer consisting of blast-resistant concrete blocks. The outer reactor consists of normale concrete blocks.
 
-![](/doc/wiki-images/Nuclear_Reactor_2.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_2.png)
 
 The next inner layer consists of 5x5 lead blocks.
 
-![](/doc/wiki-images/Nuclear_Reactor_3.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_3.png)
 
 We fill the bottom of the lead layer with water nodes.
 
-![](/doc/wiki-images/Nuclear_Reactor_4.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_4.png)
 
 Now we build the next layer of lead, blast-resistant concrete blocks and normal concrete blocks. It's time to place some HV cable and the reactor core.
 
-![](/doc/wiki-images/Nuclear_Reactor_5.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_5.png)
 
 We place a new layer of of lead blocks, blast-resistant concrete blocks and normal concrete blocks and fill it with water nodes.
 
-![](/doc/wiki-images/Nuclear_Reactor_6.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_6.png)
 
 Now we can close the lead layer, the permitted gap in the middle is for our man-hole to reach our reactor core.
 
-![](/doc/wiki-images/Nuclear_Reactor_7.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_7.png)
 
 In the next stept we use again blast-resistant concrete blocks and normal concrete blocks.
 
-![](/doc/wiki-images/Nuclear_Reactor_8.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_8.png)
 
 Last but not least we build a layer of 9x9 concrete blocks. The reactor structure is now complete.
 
-![](/doc/wiki-images/Nuclear_Reactor_9.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_9.png)
 
 Now it's time to connect a switching station to our HV cable.
 
-![](/doc/wiki-images/Nuclear_Reactor_10.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_10.png)
 
 Through the man-hole we can reach the reactor core.
 
-![](/doc/wiki-images/Nuclear_Reactor_11.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_11.png)
 
 We fill the slots with uranium fuel and press the 'Start' button. If we did everything right, the reactor would have to be operational.
 
-![](/doc/wiki-images/Nuclear_Reactor_12.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_12.png)
 
 Yes! You can see we have an energy output of 10kEU!
 
-![](/doc/wiki-images/Nuclear_Reactor_13.png)
+![](/doc/github-wiki/images/Nuclear_Reactor_13.png)
 
 
 ## Geothermal EU generator
